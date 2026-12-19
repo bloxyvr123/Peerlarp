@@ -1,0 +1,6 @@
+/build/
+/inputs/
+__pycache__/
+*.pyc
+/dependencies/
+/.cache/

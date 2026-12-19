@@ -1,0 +1,6 @@
+<?xml version="1.0"?><xex>
+<version major="2" minor="0" build="14719" qfe="0"/>
+<titleid id="0xFFFF011D"/><privilege id="0"/><privilege id="6"/>
+<format><compressed/></format><baseaddr addr="0x92000000"/>
+<section file="INI_TEMPLATE" name="ini" memory="RO"/>
+</xex>

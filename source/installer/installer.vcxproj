@@ -1,0 +1,294 @@
+<ns0:Project xmlns:ns0="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="4.0">
+  <ns0:ItemGroup Label="ProjectConfigurations">
+    <ns0:ProjectConfiguration Include="Debug|Xbox 360">
+      <ns0:Configuration>Debug</ns0:Configuration>
+      <ns0:Platform>Xbox 360</ns0:Platform>
+    </ns0:ProjectConfiguration>
+    <ns0:ProjectConfiguration Include="Release|Xbox 360">
+      <ns0:Configuration>Release</ns0:Configuration>
+      <ns0:Platform>Xbox 360</ns0:Platform>
+    </ns0:ProjectConfiguration>
+    <ns0:ProjectConfiguration Include="Release_LTCG|Xbox 360">
+      <ns0:Configuration>Release_LTCG</ns0:Configuration>
+      <ns0:Platform>Xbox 360</ns0:Platform>
+    </ns0:ProjectConfiguration>
+  </ns0:ItemGroup>
+  <ns0:PropertyGroup Label="Globals">
+    <ns0:ProjectGuid>{2472A231-94DA-4F33-8BF8-6B863AFA658C}</ns0:ProjectGuid>
+    <ns0:Keyword>Xbox360Proj</ns0:Keyword>
+  </ns0:PropertyGroup>
+  <ns0:Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <ns0:PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'" Label="Configuration">
+    <ns0:ConfigurationType>Application</ns0:ConfigurationType>
+    <ns0:CharacterSet>MultiByte</ns0:CharacterSet>
+  </ns0:PropertyGroup>
+  <ns0:PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'" Label="Configuration">
+    <ns0:ConfigurationType>Application</ns0:ConfigurationType>
+    <ns0:CharacterSet>MultiByte</ns0:CharacterSet>
+  </ns0:PropertyGroup>
+  <ns0:PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'" Label="Configuration">
+    <ns0:ConfigurationType>Application</ns0:ConfigurationType>
+    <ns0:WholeProgramOptimization>true</ns0:WholeProgramOptimization>
+    <ns0:CharacterSet>MultiByte</ns0:CharacterSet>
+  </ns0:PropertyGroup>
+  <ns0:Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ns0:ImportGroup Label="ExtensionSettings">
+  </ns0:ImportGroup>
+  <ns0:ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">
+    <ns0:Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ns0:ImportGroup>
+  <ns0:ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">
+    <ns0:Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ns0:ImportGroup>
+  <ns0:ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">
+    <ns0:Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ns0:ImportGroup>
+  <ns0:PropertyGroup Label="UserMacros" />
+  <ns0:PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">
+    <ns0:LinkIncremental>true</ns0:LinkIncremental>
+    <ns0:PostBuildEventUseInBuild>false</ns0:PostBuildEventUseInBuild>
+  </ns0:PropertyGroup>
+  <ns0:PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">
+    <ns0:LinkIncremental>false</ns0:LinkIncremental>
+    <ns0:PreBuildEventUseInBuild>false</ns0:PreBuildEventUseInBuild>
+    <ns0:PostBuildEventUseInBuild>false</ns0:PostBuildEventUseInBuild>
+    <ns0:RemoteRoot>Hdd1:\Development\Dashlaunch\$(SolutionName)</ns0:RemoteRoot>
+  </ns0:PropertyGroup>
+  <ns0:PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">
+    <ns0:LinkIncremental>false</ns0:LinkIncremental>
+    <ns0:PreBuildEventUseInBuild>true</ns0:PreBuildEventUseInBuild>
+    <ns0:PostBuildEventUseInBuild>true</ns0:PostBuildEventUseInBuild>
+  </ns0:PropertyGroup>
+  <ns0:ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">
+    <ns0:ClCompile>
+      <ns0:PrecompiledHeader>NotUsing</ns0:PrecompiledHeader>
+      <ns0:WarningLevel>Level3</ns0:WarningLevel>
+      <ns0:DebugInformationFormat>ProgramDatabase</ns0:DebugInformationFormat>
+      <ns0:Optimization>Disabled</ns0:Optimization>
+      <ns0:ExceptionHandling>false</ns0:ExceptionHandling>
+      <ns0:MinimalRebuild>true</ns0:MinimalRebuild>
+      <ns0:BufferSecurityCheck>false</ns0:BufferSecurityCheck>
+      <ns0:PrecompiledHeaderOutputFile>$(OutDir)$(ProjectName).pch</ns0:PrecompiledHeaderOutputFile>
+      <ns0:RuntimeLibrary>MultiThreadedDebug</ns0:RuntimeLibrary>
+      <ns0:PreprocessorDefinitions>_DEBUG;_XBOX</ns0:PreprocessorDefinitions>
+      <ns0:CallAttributedProfiling>Disabled</ns0:CallAttributedProfiling>
+      <ns0:AdditionalIncludeDirectories>.\;Common;..\xkelib;Application;Util;ftpd;</ns0:AdditionalIncludeDirectories>
+    </ns0:ClCompile>
+    <ns0:Link>
+      <ns0:GenerateDebugInformation>true</ns0:GenerateDebugInformation>
+      <ns0:ProgramDatabaseFile>$(OutDir)$(ProjectName).pdb</ns0:ProgramDatabaseFile>
+      <ns0:AdditionalDependencies>xactd3.lib;xuirund.lib;xuirenderd.lib;xaudiod2.lib;xmcored.lib;xmediad2.lib;d3d9d.lib;d3dx9d.lib;xgraphicsd.lib;xapilibd.lib;x3daudiod.lib;xboxkrnl.lib;xnetd.lib;xbdm.lib</ns0:AdditionalDependencies>
+      <ns0:AdditionalLibraryDirectories>..\xkelib</ns0:AdditionalLibraryDirectories>
+      <ns0:AdditionalOptions>/ALIGN:128,4096 %(AdditionalOptions)</ns0:AdditionalOptions>
+    </ns0:Link>
+    <ns0:Deploy>
+      <ns0:DeploymentType>CopyToHardDrive</ns0:DeploymentType>
+      <ns0:DeploymentFiles>$(RemoteRoot)=$(ImagePath)</ns0:DeploymentFiles>
+    </ns0:Deploy>
+    <ns0:PreBuildEvent>
+      <ns0:Command>cd Media
+xresources.bat $(ProjectDir)Media\ $(ProjectDir)Media\skin.xzp $(ProjectDir)Media\xzp.txt
+cd..</ns0:Command>
+      <ns0:Message>Creating resources and xzp</ns0:Message>
+    </ns0:PreBuildEvent>
+    <ns0:PostBuildEvent>
+      <ns0:Command>xextool -r a -e d -o $(OutDir)default.xex $(OutDir)$(ProjectName).xex</ns0:Command>
+    </ns0:PostBuildEvent>
+    <ns0:PostBuildEvent>
+      <ns0:Message>copying release files</ns0:Message>
+    </ns0:PostBuildEvent>
+    <ns0:ImageXex>
+      <ns0:ConfigurationFile>xex.xml</ns0:ConfigurationFile>
+      <ns0:AdditionalSections>skin=$(ProjectDir)Media\skin.xzp,RO;ini=$(SolutionDir)ReadMe\info_launch.ini,RO</ns0:AdditionalSections>
+    </ns0:ImageXex>
+  </ns0:ItemDefinitionGroup>
+  <ns0:ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">
+    <ns0:ClCompile>
+      <ns0:WarningLevel>Level3</ns0:WarningLevel>
+      <ns0:PrecompiledHeader>NotUsing</ns0:PrecompiledHeader>
+      <ns0:Optimization>Full</ns0:Optimization>
+      <ns0:FunctionLevelLinking>true</ns0:FunctionLevelLinking>
+      <ns0:StringPooling>true</ns0:StringPooling>
+      <ns0:DebugInformationFormat>ProgramDatabase</ns0:DebugInformationFormat>
+      <ns0:FavorSizeOrSpeed>Size</ns0:FavorSizeOrSpeed>
+      <ns0:ExceptionHandling>false</ns0:ExceptionHandling>
+      <ns0:BufferSecurityCheck>false</ns0:BufferSecurityCheck>
+      <ns0:PrecompiledHeaderOutputFile>$(OutDir)$(ProjectName).pch</ns0:PrecompiledHeaderOutputFile>
+      <ns0:RuntimeLibrary>MultiThreaded</ns0:RuntimeLibrary>
+      <ns0:PreprocessorDefinitions>NDEBUG;_XBOX</ns0:PreprocessorDefinitions>
+      <ns0:AdditionalIncludeDirectories>.\;Common;..\xkelib;Application;Util;ftpd;</ns0:AdditionalIncludeDirectories>
+    </ns0:ClCompile>
+    <ns0:Link>
+      <ns0:GenerateDebugInformation>true</ns0:GenerateDebugInformation>
+      <ns0:EnableCOMDATFolding>true</ns0:EnableCOMDATFolding>
+      <ns0:OptimizeReferences>true</ns0:OptimizeReferences>
+      <ns0:ProgramDatabaseFile>$(OutDir)$(ProjectName).pdb</ns0:ProgramDatabaseFile>
+      <ns0:SetChecksum>true</ns0:SetChecksum>
+      <ns0:AdditionalDependencies>xact3.lib;xuirun.lib;xuirender.lib;xaudio2.lib;xmcore.lib;xmedia2.lib;d3d9.lib;d3dx9.lib;xgraphics.lib;xapilib.lib;x3daudio.lib;xnet.lib;xboxkrnl.lib</ns0:AdditionalDependencies>
+      <ns0:AdditionalLibraryDirectories>..\xkelib</ns0:AdditionalLibraryDirectories>
+      <ns0:AdditionalOptions>/ALIGN:128,4096 %(AdditionalOptions)</ns0:AdditionalOptions>
+    </ns0:Link>
+    <ns0:Deploy>
+      <ns0:DeploymentFiles>$(RemoteRoot)=$(ImagePath)</ns0:DeploymentFiles>
+      <ns0:DeploymentType>CopyToHardDrive</ns0:DeploymentType>
+      <ns0:ExcludedFromBuild>false</ns0:ExcludedFromBuild>
+      <ns0:Progress>true</ns0:Progress>
+    </ns0:Deploy>
+    <ns0:PreBuildEvent>
+      <ns0:Command>cd Media
+xresources.bat $(ProjectDir)Media\ $(ProjectDir)Media\skin.xzp $(ProjectDir)Media\xzp.txt
+cd..</ns0:Command>
+      <ns0:Message>Creating resources and xzp</ns0:Message>
+    </ns0:PreBuildEvent>
+    <ns0:ImageXex>
+      <ns0:ConfigurationFile>xex.xml</ns0:ConfigurationFile>
+      <ns0:AdditionalSections>skin=$(ProjectDir)Media\skin.xzp,RO;ini=$(SolutionDir)ReadMe\info_launch.ini,RO</ns0:AdditionalSections>
+      <ns0:TitleID>95126102</ns0:TitleID>
+    </ns0:ImageXex>
+    <ns0:PostBuildEvent>
+      <ns0:Command>xextool -r a -e d -o $(OutDir)default.xex $(OutDir)$(ProjectName).xex</ns0:Command>
+    </ns0:PostBuildEvent>
+    <ns0:PostBuildEvent>
+      <ns0:Message>copying release files</ns0:Message>
+    </ns0:PostBuildEvent>
+  </ns0:ItemDefinitionGroup>
+  <ns0:ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">
+    <ns0:ClCompile>
+      <ns0:WarningLevel>Level3</ns0:WarningLevel>
+      <ns0:PrecompiledHeader>NotUsing</ns0:PrecompiledHeader>
+      <ns0:Optimization>Full</ns0:Optimization>
+      <ns0:FunctionLevelLinking>true</ns0:FunctionLevelLinking>
+      <ns0:StringPooling>true</ns0:StringPooling>
+      <ns0:DebugInformationFormat>ProgramDatabase</ns0:DebugInformationFormat>
+      <ns0:FavorSizeOrSpeed>Size</ns0:FavorSizeOrSpeed>
+      <ns0:ExceptionHandling>false</ns0:ExceptionHandling>
+      <ns0:BufferSecurityCheck>false</ns0:BufferSecurityCheck>
+      <ns0:PrecompiledHeaderOutputFile>$(OutDir)$(ProjectName).pch</ns0:PrecompiledHeaderOutputFile>
+      <ns0:RuntimeLibrary>MultiThreaded</ns0:RuntimeLibrary>
+      <ns0:PreprocessorDefinitions>NDEBUG;_XBOX;LTCG</ns0:PreprocessorDefinitions>
+      <ns0:AdditionalIncludeDirectories>.\;Common;..\xkelib;Application;Util;ftpd;</ns0:AdditionalIncludeDirectories>
+    </ns0:ClCompile>
+    <ns0:Link>
+      <ns0:GenerateDebugInformation>true</ns0:GenerateDebugInformation>
+      <ns0:EnableCOMDATFolding>true</ns0:EnableCOMDATFolding>
+      <ns0:OptimizeReferences>true</ns0:OptimizeReferences>
+      <ns0:ProgramDatabaseFile>$(OutDir)$(ProjectName).pdb</ns0:ProgramDatabaseFile>
+      <ns0:SetChecksum>true</ns0:SetChecksum>
+      <ns0:AdditionalDependencies>xact3.lib;xuirunltcg.lib;xuirenderltcg.lib;xaudio2.lib;xmcore.lib;xmedia2.lib;d3d9ltcg.lib;d3dx9.lib;xgraphics.lib;xapilib.lib;x3daudioltcg.lib;xmcoreltcg.lib;xnet.lib;xboxkrnl.lib</ns0:AdditionalDependencies>
+      <ns0:AdditionalLibraryDirectories>..\xkelib</ns0:AdditionalLibraryDirectories>
+      <ns0:AdditionalOptions>/ALIGN:128,4096 %(AdditionalOptions)</ns0:AdditionalOptions>
+    </ns0:Link>
+    <ns0:Deploy>
+      <ns0:DeploymentType>CopyToHardDrive</ns0:DeploymentType>
+      <ns0:DeploymentFiles>$(RemoteRoot)=$(ImagePath);$(RemoteRoot)\media=$(OutDir)media</ns0:DeploymentFiles>
+      <ns0:ExcludedFromBuild>true</ns0:ExcludedFromBuild>
+    </ns0:Deploy>
+    <ns0:PreBuildEvent>
+      <ns0:Command>cd Media
+call xresources.bat $(ProjectDir)Media\ $(ProjectDir)Media\skin.xzp $(ProjectDir)Media\xzp.txt 1
+cd..</ns0:Command>
+      <ns0:Message>Creating resources and xzp</ns0:Message>
+    </ns0:PreBuildEvent>
+    <ns0:PostBuildEvent>
+      <ns0:Command>xextool -r a -e d -o $(SolutionDir)Release\Installer\default.xex $(OutDir)$(ProjectName).xex
+copy /Y /B $(ProjectDir)Media\skin_src.zip $(SolutionDir)Release\skin_src.zip
+copy /Y /B $(SolutionDir)ReadMe\info_launch.ini $(SolutionDir)Release\info_launch.ini
+copy /Y /B $(SolutionDir)ReadMe\readme.txt $(SolutionDir)Release\readme.txt
+copy /Y /B $(SolutionDir)ReadMe\launch_sysdll_exports.c $(SolutionDir)Release\launch_sysdll_exports_examples.c
+copy /Y /B $(SolutionDir)ReadMe\templog.py $(SolutionDir)Release\templog.py
+del /q  $(SolutionDir)Release\for_xxbuild.zip
+zip -j $(SolutionDir)Release\for_xxbuild.zip $(SolutionDir)embed\readme.txt $(SolutionDir)embed\launch.xex $(SolutionDir)embed\lhelper.xex
+</ns0:Command>
+    </ns0:PostBuildEvent>
+    <ns0:PostBuildEvent>
+      <ns0:Message>copying release files</ns0:Message>
+    </ns0:PostBuildEvent>
+    <ns0:ImageXex>
+      <ns0:ConfigurationFile>xex.xml</ns0:ConfigurationFile>
+      <ns0:AdditionalSections>skin=$(ProjectDir)Media\skin.xzp,RO;ini=$(SolutionDir)ReadMe\info_launch.ini,RO</ns0:AdditionalSections>
+    </ns0:ImageXex>
+  </ns0:ItemDefinitionGroup>
+  <ns0:ItemGroup>
+    <ns0:ClCompile Include="Application\FSDIApp.cpp" />
+    <ns0:ClCompile Include="Application\FSDIUIApp.cpp" />
+    <ns0:ClCompile Include="dashLaunch.cpp" />
+    <ns0:ClCompile Include="filerData.cpp" />
+    <ns0:ClCompile Include="filerList.cpp" />
+    <ns0:ClCompile Include="ftpd\permdb.cpp" />
+    <ns0:ClCompile Include="ftpd\SlimFTPd.cpp" />
+    <ns0:ClCompile Include="ftpd\tree.cpp" />
+    <ns0:ClCompile Include="ftpd\userdb.cpp" />
+    <ns0:ClCompile Include="ftpd\vfs.cpp" />
+    <ns0:ClCompile Include="iniData.cpp" />
+    <ns0:ClCompile Include="iniList.cpp" />
+    <ns0:ClCompile Include="installer.cpp" />
+    <ns0:ClCompile Include="main.cpp" />
+    <ns0:ClCompile Include="optionsData.cpp" />
+    <ns0:ClCompile Include="optionsList.cpp" />
+    <ns0:ClCompile Include="sysInfo.cpp" />
+    <ns0:ClCompile Include="updSvr.cpp" />
+    <ns0:ClCompile Include="Util\DataEntry.cpp" />
+    <ns0:ClCompile Include="Util\dlDrives.cpp" />
+    <ns0:ClCompile Include="Util\logging.cpp" />
+    <ns0:ClCompile Include="Util\Nand.cpp" />
+    <ns0:ClCompile Include="Util\Resource.cpp" />
+    <ns0:ClCompile Include="Util\Strings.cpp" />
+    <ns0:ClCompile Include="Util\XboxUtil.cpp" />
+  </ns0:ItemGroup>
+  <ns0:ItemGroup>
+    <ns0:ProjectReference Include="..\usvr\usvr.vcxproj">
+      <ns0:Project>{8fd07dac-c9ab-431c-9905-4c6edcd53008}</ns0:Project>
+      <ns0:Private>true</ns0:Private>
+      <ns0:ReferenceOutputAssembly>true</ns0:ReferenceOutputAssembly>
+      <ns0:CopyLocalSatelliteAssemblies>false</ns0:CopyLocalSatelliteAssemblies>
+      <ns0:LinkLibraryDependencies>false</ns0:LinkLibraryDependencies>
+      <ns0:UseLibraryDependencyInputs>false</ns0:UseLibraryDependencyInputs>
+    </ns0:ProjectReference>
+    <ns0:ProjectReference Include="..\xkelib\xkelib.vcxproj">
+      <ns0:Project>{83fef217-22ee-4768-80bf-9f48d5b4564c}</ns0:Project>
+      <ns0:Private>true</ns0:Private>
+      <ns0:ReferenceOutputAssembly>true</ns0:ReferenceOutputAssembly>
+      <ns0:CopyLocalSatelliteAssemblies>false</ns0:CopyLocalSatelliteAssemblies>
+      <ns0:LinkLibraryDependencies>false</ns0:LinkLibraryDependencies>
+      <ns0:UseLibraryDependencyInputs>false</ns0:UseLibraryDependencyInputs>
+    </ns0:ProjectReference>
+    <ns0:ProjectReference Include="Common\AtgFramework2010.vcxproj">
+      <ns0:Project>{91d208a6-9936-47fd-9659-67205c3eb0ab}</ns0:Project>
+    </ns0:ProjectReference>
+  </ns0:ItemGroup>
+  <ns0:ItemGroup>
+    <ns0:ClInclude Include="..\_common.h" />
+    <ns0:ClInclude Include="Application\FSDIApp.h" />
+    <ns0:ClInclude Include="Application\FSDIUIApp.h" />
+    <ns0:ClInclude Include="dashLaunch.h" />
+    <ns0:ClInclude Include="filerData.h" />
+    <ns0:ClInclude Include="filerList.h" />
+    <ns0:ClInclude Include="ftpd\permdb.h" />
+    <ns0:ClInclude Include="ftpd\SlimFTPd.h" />
+    <ns0:ClInclude Include="ftpd\tree.h" />
+    <ns0:ClInclude Include="ftpd\userdb.h" />
+    <ns0:ClInclude Include="ftpd\vfs.h" />
+    <ns0:ClInclude Include="iniData.h" />
+    <ns0:ClInclude Include="iniList.h" />
+    <ns0:ClInclude Include="installer.h" />
+    <ns0:ClInclude Include="optionsData.h" />
+    <ns0:ClInclude Include="optionsList.h" />
+    <ns0:ClInclude Include="sysInfo.h" />
+    <ns0:ClInclude Include="updSvr.h" />
+    <ns0:ClInclude Include="Util\DataEntry.h" />
+    <ns0:ClInclude Include="Util\dlDrives.h" />
+    <ns0:ClInclude Include="Util\logging.h" />
+    <ns0:ClInclude Include="Util\Nand.h" />
+    <ns0:ClInclude Include="Util\patchinfo.h" />
+    <ns0:ClInclude Include="Util\Resource.h" />
+    <ns0:ClInclude Include="Util\SimpleIni.h" />
+    <ns0:ClInclude Include="Util\Strings.h" />
+    <ns0:ClInclude Include="Util\XboxUtil.h" />
+  </ns0:ItemGroup>
+  <ns0:ItemGroup>
+    <ns0:None Include="xex.xml" />
+  </ns0:ItemGroup>
+  <ns0:Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ns0:ImportGroup Label="ExtensionTargets">
+  </ns0:ImportGroup>
+<ns0:ItemGroup><ns0:ClCompile Include="peer_settings.cpp" /><ns0:ClCompile Include="peer_ui.cpp" /><ns0:ClCompile Include="peer_release.cpp" /><ns0:ClCompile Include="peer_net/client.cpp" /><ns0:ClCompile Include="peer_net/certificates.cpp" /><ns0:ClCompile Include="Common/AtgApp.cpp" /><ns0:ClCompile Include="Common/AtgUtil.cpp" /><ns0:ClCompile Include="Common/AtgInput.cpp" /><ns0:ClCompile Include="Common/AtgDevice.cpp" /></ns0:ItemGroup></ns0:Project>

@@ -1,0 +1,1 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003"><ItemGroup><ClCompile Include="peer_release.cpp" /><ClCompile Include="../installer/peer_net/client.cpp" /><ClCompile Include="../installer/peer_net/certificates.cpp" /></ItemGroup></Project>

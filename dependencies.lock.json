@@ -1,0 +1,2991 @@
+[
+  {
+    "name": "DashLaunch",
+    "archive_url": "https://codeload.github.com/XeFreedom/DashLaunch/tar.gz/f57eca9ba6dbba15dbdb226059fa94ad0dfaee98",
+    "files": [
+      {
+        "source": "dll/empty.xml",
+        "target": "dll/empty.xml",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "dll/iniparse.h",
+        "target": "dll/iniparse.h",
+        "sha256": "2513d2d66737ef597e90d0940257ec8678d14764567251e85b905fa2f427969a"
+      },
+      {
+        "source": "dll/launch.vcxproj",
+        "target": "dll/launch.vcxproj",
+        "sha256": "cc38568af8ec1f63ec08c23a218869c3652f4d4a2a13157dce21b63058801c01"
+      },
+      {
+        "source": "dll/opts.h",
+        "target": "dll/opts.h",
+        "sha256": "1ef1fe6e95119ccb5627168afd60d191e3992fe4fb77dac935cb1653d6fed016"
+      },
+      {
+        "source": "dll/optsHandlers.c",
+        "target": "dll/optsHandlers.c",
+        "sha256": "14e4f92bab887895c75e2af4d33d0223a5e21441cd92bf319607c4fcca88bf90"
+      },
+      {
+        "source": "dll/optsHandlers.h",
+        "target": "dll/optsHandlers.h",
+        "sha256": "d44ab56f47db96e89ddf9205d408c0785e274843258f6cc8249c49b13498d6ce"
+      },
+      {
+        "source": "dll/utility.c",
+        "target": "dll/utility.c",
+        "sha256": "5832ebdaaded73dff30a6afff92d9a2103311122004bbffea26a3c00e41b0fdb"
+      },
+      {
+        "source": "dll/utility.h",
+        "target": "dll/utility.h",
+        "sha256": "2d721d5ceb8ef1bba660c2106c389cd1b9f37465723bf6a97751b88ac4d5205e"
+      },
+      {
+        "source": "dll/xex.xml",
+        "target": "dll/xex.xml",
+        "sha256": "430d3fdd4270c64adc1217a43907ae171d08c3c756b5b2c79b6a7a11b45055d9"
+      },
+      {
+        "source": "dll/hooks/except.c",
+        "target": "dll/hooks/except.c",
+        "sha256": "d97b555a5b817636fccecffe10adbc3b6c10597056c05e2b02b9e35466028edc"
+      },
+      {
+        "source": "dll/hooks/except.h",
+        "target": "dll/hooks/except.h",
+        "sha256": "a0021b34af63fe2c2ee4b87bf271ae58de9fde8ea8b126a9e3b55a45b6bb650e"
+      },
+      {
+        "source": "dll/hooks/genericPatches.c",
+        "target": "dll/hooks/genericPatches.c",
+        "sha256": "7a375eecfa29ee9b70ec466256c6385e8053dec89065946912c2bc965ddca3c3"
+      },
+      {
+        "source": "dll/hooks/genericPatches.h",
+        "target": "dll/hooks/genericPatches.h",
+        "sha256": "92ff240ad8203e89330cfbff950140fb6453745ac168b5783ac383578d07f906"
+      },
+      {
+        "source": "dll/hooks/HalReboot.c",
+        "target": "dll/hooks/HalReboot.c",
+        "sha256": "fbfa440b5c14175b10f40b093a711773090e34a9cfd150a56950fab05d21a80c"
+      },
+      {
+        "source": "dll/hooks/HalReboot.h",
+        "target": "dll/hooks/HalReboot.h",
+        "sha256": "dc3487d066f1ad67ca784067c60c059d8e4c4d4115e6e7a1231d21802287ff4f"
+      },
+      {
+        "source": "dll/hooks/LaunchTitleEx.h",
+        "target": "dll/hooks/LaunchTitleEx.h",
+        "sha256": "4ffe10436bb711a700df0ba93992d3b6de7b1de30c4d0fde78486ebea4cc5e89"
+      },
+      {
+        "source": "dll/hooks/loadPrep.h",
+        "target": "dll/hooks/loadPrep.h",
+        "sha256": "2b31cb1fe7eeb1b2ff7363b1e7de74258d35f6f36ccf9101bca4f07a8c9cf494"
+      },
+      {
+        "source": "dll/hooks/multidisk.c",
+        "target": "dll/hooks/multidisk.c",
+        "sha256": "065e25eb0a79a0b275464dfa3fe6e00baaedea35594ce6dbba7ca018530ed91b"
+      },
+      {
+        "source": "dll/hooks/multidisk.h",
+        "target": "dll/hooks/multidisk.h",
+        "sha256": "22a2b772355009abf40efbc79a100b46d6a4a38d40dbfce1c5187d1499095e16"
+      },
+      {
+        "source": "dll/hooks/privs.c",
+        "target": "dll/hooks/privs.c",
+        "sha256": "ccaf12241fdcef7f05ea202fb352f9361bceccf3ec3278d902f364c621e9968c"
+      },
+      {
+        "source": "dll/hooks/privs.h",
+        "target": "dll/hooks/privs.h",
+        "sha256": "1692c5f76bd43340e98298cc41fa81bda5c34c12f75b0f586bf4d4e8e861ff09"
+      },
+      {
+        "source": "dll/hooks/signin_state.c",
+        "target": "dll/hooks/signin_state.c",
+        "sha256": "2621f7a9e9252d1033c728386862b46895bf7773c2c5ab82649356dae74b7029"
+      },
+      {
+        "source": "dll/hooks/signin_state.h",
+        "target": "dll/hooks/signin_state.h",
+        "sha256": "03bab31f924869948b3ca741090e9575ed673742304914abff9b08827bd605a4"
+      },
+      {
+        "source": "dll/hooks/XamAppLoad.h",
+        "target": "dll/hooks/XamAppLoad.h",
+        "sha256": "20bfd3b4c7ea1b280cc4b74412020b56a126f40ae64b91df1123cde9cd5e3006"
+      },
+      {
+        "source": "dll/hooks/xamLicense.c",
+        "target": "dll/hooks/xamLicense.c",
+        "sha256": "8a73a90712d54bd9b23949f0211e574e36d1d3cea4a5a2bd0bd9c2afa75c0984"
+      },
+      {
+        "source": "dll/hooks/xamLicense.h",
+        "target": "dll/hooks/xamLicense.h",
+        "sha256": "9c23d57290f0204783571832b9939b0fdede2ecf3114e5289cfb33d754fc485a"
+      },
+      {
+        "source": "dll/hooks/XamObfuscate.c",
+        "target": "dll/hooks/XamObfuscate.c",
+        "sha256": "9d76de685a7b67a683459de3690d670f76ef6576073158672cefe2d7b220de18"
+      },
+      {
+        "source": "dll/hooks/XamObfuscate.h",
+        "target": "dll/hooks/XamObfuscate.h",
+        "sha256": "d7ca19f7ce8f8826381e27f8615ec2854487cfae80c0e93b6ce021a1ed1398c2"
+      },
+      {
+        "source": "dll/hooks/XexHook.h",
+        "target": "dll/hooks/XexHook.h",
+        "sha256": "ca523f45542483e854da238b31a358e532656b29ba290d9461480383db7a43c6"
+      },
+      {
+        "source": "dll/hooks/xnetDns.c",
+        "target": "dll/hooks/xnetDns.c",
+        "sha256": "dda57f0de06b6c22b305d6b6ca0d767574697b929f901d2d31ab1bb9b48d5bcf"
+      },
+      {
+        "source": "dll/hooks/xnetDns.h",
+        "target": "dll/hooks/xnetDns.h",
+        "sha256": "90a23ca67e7310a3def7c00230090c322d7efba0e7ce0a0b20d69a2b1c29fd82"
+      },
+      {
+        "source": "dll/hooks/XNotifyBroadcast.c",
+        "target": "dll/hooks/XNotifyBroadcast.c",
+        "sha256": "e6622ffb3bff0b13c8e66505627ad9661b450491415848e25cfebb09a90bae18"
+      },
+      {
+        "source": "dll/hooks/XNotifyBroadcast.h",
+        "target": "dll/hooks/XNotifyBroadcast.h",
+        "sha256": "2fec0a3dcca476656ca5d413bde0791eeb1e3044fdf122922c7a4368eca217c8"
+      },
+      {
+        "source": "dll/hooks/XSecurity.c",
+        "target": "dll/hooks/XSecurity.c",
+        "sha256": "0c9a657a963de60719b8358ad84f49f895161ff290be95be7c1f84c9a292a6c3"
+      },
+      {
+        "source": "dll/hooks/XSecurity.h",
+        "target": "dll/hooks/XSecurity.h",
+        "sha256": "054edd31e42926cbcb519473681531a42118877e49455f89a4d494c28d5fe185"
+      },
+      {
+        "source": "dll/hooks/_all_hooks.h",
+        "target": "dll/hooks/_all_hooks.h",
+        "sha256": "09178248fe88fa1ffdc361c4827991c032802c66147b50feca3c35937ee03fdb"
+      },
+      {
+        "source": "dll/hooks/_hook_includes.h",
+        "target": "dll/hooks/_hook_includes.h",
+        "sha256": "9547949313f47a8ed1cd1522ad4759f5edfb504e67d5a3c6a62b014e0ba1ac71"
+      },
+      {
+        "source": "dll/tasks/hdalive.c",
+        "target": "dll/tasks/hdalive.c",
+        "sha256": "e84a63cb10103f9ee7158379cba482acab07c95eaf76221764699a64675b0dd8"
+      },
+      {
+        "source": "dll/tasks/hdalive.h",
+        "target": "dll/tasks/hdalive.h",
+        "sha256": "b8478d57894f92a2f07dfded92118e2a8f7c5f7f0715e9cff89a3bd9095e8f74"
+      },
+      {
+        "source": "dll/tasks/tempbcast.c",
+        "target": "dll/tasks/tempbcast.c",
+        "sha256": "68f0cc92639fda04d46a581e13b924545dbdc9aafd2960b41752914efd919814"
+      },
+      {
+        "source": "dll/tasks/tempbcast.h",
+        "target": "dll/tasks/tempbcast.h",
+        "sha256": "e004f0231f401b53774c2fc33584954db2915dfe8c51d4c51b7d70136ba6c1da"
+      },
+      {
+        "source": "dll/tasks/_all_tasks.h",
+        "target": "dll/tasks/_all_tasks.h",
+        "sha256": "66117d8af9ddda468737c4fa4a1aa856e67ca3df86f750d41c5148fc243b97df"
+      },
+      {
+        "source": "dll/tasks/_task_includes.h",
+        "target": "dll/tasks/_task_includes.h",
+        "sha256": "00b3d4008d15dd741f7398dc63fe9679e89d966315b4d2b6a4e4ade1ab6d35e3"
+      },
+      {
+        "source": "lhelper/cprintf.h",
+        "target": "lhelper/cprintf.h",
+        "sha256": "220efab2538f9d1ac1f55c19bc54eb0f9c14e0727699bb9a7c8592a8ea8d4f75"
+      },
+      {
+        "source": "lhelper/lhelper.c",
+        "target": "lhelper/lhelper.c",
+        "sha256": "28575a8bf881d895564c0015b58c9b23bdce1a52ff4f5a8905ee4b7dac34ce47"
+      },
+      {
+        "source": "lhelper/lhelper.vcxproj",
+        "target": "lhelper/lhelper.vcxproj",
+        "sha256": "39c04dda656b764e6ffa2746300d2d4205a776862f8cbd4ca1b72df5aa661e16"
+      },
+      {
+        "source": "lhelper/xex.xml",
+        "target": "lhelper/xex.xml",
+        "sha256": "c0e898f8edfaa39f6e1933f1f498eeec7b997de7fec57e5aa8d1ce94295aec87"
+      },
+      {
+        "source": "usvr/logging.cpp",
+        "target": "usvr/logging.cpp",
+        "sha256": "8fb247514b4866e75abfade8b504264010f2c93910ad81895ba5e22b4e003c8f"
+      },
+      {
+        "source": "usvr/logging.h",
+        "target": "usvr/logging.h",
+        "sha256": "441bbfac7b9fa0d9b418d1855bcd6da3f76f4b6a33b889f787b91960d2f698d4"
+      },
+      {
+        "source": "usvr/main.cpp",
+        "target": "usvr/main.cpp",
+        "sha256": "591475c0018819a9c4c44deb143db1a3ebd1caeb87cbfb392fb82b94574fa1cf"
+      },
+      {
+        "source": "usvr/nand.cpp",
+        "target": "usvr/nand.cpp",
+        "sha256": "773eca0600cce7c99fc1a35057d21ebcad9f1a0d6d82e3eb0680fbb340a4cae0"
+      },
+      {
+        "source": "usvr/nand.h",
+        "target": "usvr/nand.h",
+        "sha256": "579609ae775af010383deba2f96f3892a583e052f0f04d38c99d651333e34979"
+      },
+      {
+        "source": "usvr/nandsvr.cpp",
+        "target": "usvr/nandsvr.cpp",
+        "sha256": "ebf39ee124576342ac1457ec6bc861b385020b74d653ef11857f428d7b353c1d"
+      },
+      {
+        "source": "usvr/nandsvr.h",
+        "target": "usvr/nandsvr.h",
+        "sha256": "4c76815304f10f69a9e28511da01b086f4e591eb1ec7f7a82d58ed8e81fbc853"
+      },
+      {
+        "source": "usvr/nsvrExp.h",
+        "target": "usvr/nsvrExp.h",
+        "sha256": "9602068955b96b5166971728727932a99292127e6003bbdfe2540e882333fea8"
+      },
+      {
+        "source": "usvr/sfcx.h",
+        "target": "usvr/sfcx.h",
+        "sha256": "a815a53480b6d48c8ad403a992da1bfce3b29d653ee13c8051a49a1ee6c9de8b"
+      },
+      {
+        "source": "usvr/svr.cpp",
+        "target": "usvr/svr.cpp",
+        "sha256": "d2fe3864817042fc2622438ec25ee97bce9a4728eff444659c93660baf15ea77"
+      },
+      {
+        "source": "usvr/svr.h",
+        "target": "usvr/svr.h",
+        "sha256": "4fcfc5b3b2840aabfb760c0715e2fdb65fd99c0920060299d35efa74e7549db3"
+      },
+      {
+        "source": "usvr/sysex.cpp",
+        "target": "usvr/sysex.cpp",
+        "sha256": "ff9487164dc6cbf916cd5e5bc68b9932f5c6feb345aa22cacd8c39a5489dc412"
+      },
+      {
+        "source": "usvr/sysex.h",
+        "target": "usvr/sysex.h",
+        "sha256": "0cea18ad9bbcd1a53bed35152cb589bee1745a929fa5563305ae60ebfe65ae71"
+      },
+      {
+        "source": "usvr/udpannc.cpp",
+        "target": "usvr/udpannc.cpp",
+        "sha256": "b8bb5fee801f0ce24cd500e65c50d34914fb250918b2e882e43a79c4170d03ce"
+      },
+      {
+        "source": "usvr/udpannc.h",
+        "target": "usvr/udpannc.h",
+        "sha256": "7b5547c01313de2adc1cce5e1c07cc4a1092e66762302aed4f623afe4493f648"
+      },
+      {
+        "source": "usvr/usvr.def",
+        "target": "usvr/usvr.def",
+        "sha256": "d35cd7c965329606a5a6775999b768a3fa89adff08bec785a410e5d4f9c8c46c"
+      },
+      {
+        "source": "usvr/usvr.vcxproj",
+        "target": "usvr/usvr.vcxproj",
+        "sha256": "0b8730c151c454b3611babcffb7656e0615b0c086ee1f2927763a441ee4f9da8"
+      },
+      {
+        "source": "usvr/util.cpp",
+        "target": "usvr/util.cpp",
+        "sha256": "ae746df8ca242cd50d6121fc589b6618849b61fef1a47334f25bc9b37424b9f7"
+      },
+      {
+        "source": "usvr/util.h",
+        "target": "usvr/util.h",
+        "sha256": "25c063d549c01642ef8355d6d1683e02e22c7094976d1b5615dd40612c89b123"
+      },
+      {
+        "source": "usvr/version.h",
+        "target": "usvr/version.h",
+        "sha256": "d47dd7554f9f77e647a089d6a0e809d57e324577ac07b4e08ee9a7a8ac4c7baf"
+      },
+      {
+        "source": "usvr/xex.xml",
+        "target": "usvr/xex.xml",
+        "sha256": "b6b5cf445aae791daeeec421b4b9eedcd334f8dc218acaae3b2199333dbed6f0"
+      },
+      {
+        "source": "xkelib/exttypes.h",
+        "target": "xkelib/exttypes.h",
+        "sha256": "d2a8304828b5b481e3c78f58e26849cf5162c7af77f49fb11877f1c4cd449446"
+      },
+      {
+        "source": "xkelib/readme.txt",
+        "target": "xkelib/readme.txt",
+        "sha256": "6ff8a2f6c996a6f225ecd18ba313a2c84b3dc23542733b52b18078b749293e23"
+      },
+      {
+        "source": "xkelib/syssock.h",
+        "target": "xkelib/syssock.h",
+        "sha256": "a99ef657e42e666a04c0ee1162851844177f8f6ba28d0d42e4bda8de45cb5083"
+      },
+      {
+        "source": "xkelib/xapiext.h",
+        "target": "xkelib/xapiext.h",
+        "sha256": "b0404967531d628fff53195da62f8545156540703018fc9566bd70843648de4c"
+      },
+      {
+        "source": "xkelib/xkelib.h",
+        "target": "xkelib/xkelib.h",
+        "sha256": "155efb91fe00668317edc8318ca8dada3343ed1473421e95eed7558fba201449"
+      },
+      {
+        "source": "xkelib/xkelib.vcxproj",
+        "target": "xkelib/xkelib.vcxproj",
+        "sha256": "bf48713032a6c17cd19d49799c6e915c30e81336146e8c272e5d1190782fb36a"
+      },
+      {
+        "source": "xkelib/kernel/console_type.h",
+        "target": "xkelib/kernel/console_type.h",
+        "sha256": "1ff6f681243f5dd3fe742f5f3ac5a16b03b118338201ff4a18b28147d1303107"
+      },
+      {
+        "source": "xkelib/kernel/keDriver.h",
+        "target": "xkelib/kernel/keDriver.h",
+        "sha256": "def9c72c59355abbd3f214c39afe79cbb6e142c921c3e77cac8187b7f61c0bdf"
+      },
+      {
+        "source": "xkelib/kernel/keFileInfo.h",
+        "target": "xkelib/kernel/keFileInfo.h",
+        "sha256": "c0b3998d0a3a3bf964764256d18626492e3d99d91c57b805623b3b8b539c2aea"
+      },
+      {
+        "source": "xkelib/kernel/keNand.h",
+        "target": "xkelib/kernel/keNand.h",
+        "sha256": "3f72de1639c584f2f1a66ecb19717ea18f31fa4f7748acb83f92c5777e286c54"
+      },
+      {
+        "source": "xkelib/kernel/kePrivateStructs.h",
+        "target": "xkelib/kernel/kePrivateStructs.h",
+        "sha256": "11980f63a64929af08456d2dbdbb20e1070b6767ad6b7a17e1cd7d2ae3c2e31c"
+      },
+      {
+        "source": "xkelib/kernel/kernelExpEnum.h",
+        "target": "xkelib/kernel/kernelExpEnum.h",
+        "sha256": "5ed3a83139032341a3eb6878d8f9bf9c8cdc8de0ad8334544a8f55934cc6e4b4"
+      },
+      {
+        "source": "xkelib/kernel/kernelext20871.0.def",
+        "target": "xkelib/kernel/kernelext20871.0.def",
+        "sha256": "1c06a62c7135cd8e6458b884c889d1c0248711126b96e9b8073db2aadd2b7b74"
+      },
+      {
+        "source": "xkelib/kernel/kernelext21119.0.def",
+        "target": "xkelib/kernel/kernelext21119.0.def",
+        "sha256": "313fe432183e94ca88f2c5fd62459f905ff93e8ffedc0e86e973444937153286"
+      },
+      {
+        "source": "xkelib/kernel/kernelext21173.0.def",
+        "target": "xkelib/kernel/kernelext21173.0.def",
+        "sha256": "0ccf2b1b6cd670b5b1732d3baf96b257ec1155f7fc5aedcee2465a7cc0ea348f"
+      },
+      {
+        "source": "xkelib/kernel/kernelext21250.0.def",
+        "target": "xkelib/kernel/kernelext21250.0.def",
+        "sha256": "b86793b222467a2fb85d7ae8ea6f32553be8b2dc0fa76e117368fcf1ec991d73"
+      },
+      {
+        "source": "xkelib/kernel/kernelext21256.0.def",
+        "target": "xkelib/kernel/kernelext21256.0.def",
+        "sha256": "0d6f514bb47c24732b68d29b80ee5bdb79e38b61e659a104e6281c665e60398a"
+      },
+      {
+        "source": "xkelib/kernel/keSmc.h",
+        "target": "xkelib/kernel/keSmc.h",
+        "sha256": "70c19dcfee1eaa0cffcdd9b7772b41fc5bc87c480387ec30c2f9b7067147ddc4"
+      },
+      {
+        "source": "xkelib/kernel/keXConfig.h",
+        "target": "xkelib/kernel/keXConfig.h",
+        "sha256": "6e77e362fc4009c9b96030711af0c830e98dcee5dc265158185373f8d87f7782"
+      },
+      {
+        "source": "xkelib/kernel/keXeCrypt.h",
+        "target": "xkelib/kernel/keXeCrypt.h",
+        "sha256": "2c306bc00afdc6c26d50986eb1d059ee6e4460c361e36ef57d534c88e21c568d"
+      },
+      {
+        "source": "xkelib/kernel/keXeKeys.h",
+        "target": "xkelib/kernel/keXeKeys.h",
+        "sha256": "cb4379f88e62c947ee24ba6fc34b74ce2d5aefc50a362708d79992f26cfede96"
+      },
+      {
+        "source": "xkelib/kernel/keXexInfo.h",
+        "target": "xkelib/kernel/keXexInfo.h",
+        "sha256": "7474164abd4efe2cabf3a689ebf500c67f25a92f179e4319b1f980ff19456eee"
+      },
+      {
+        "source": "xkelib/kernel/_kernelext.h",
+        "target": "xkelib/kernel/_kernelext.h",
+        "sha256": "343cbed68f9e16372b5728459a5ee5654e2be16c7a16c3f47f50b1eb12484815"
+      },
+      {
+        "source": "xkelib/xam/xamExpEnum.h",
+        "target": "xkelib/xam/xamExpEnum.h",
+        "sha256": "31ac372c5a12457df5f6b7f6c57b9d45e1dd33fada245fc79f440cf354de8117"
+      },
+      {
+        "source": "xkelib/xam/xamext20871.0.def",
+        "target": "xkelib/xam/xamext20871.0.def",
+        "sha256": "deda057b499c2c8795dd155d46d6a59e308b00e288e3a57824025be8f3d16401"
+      },
+      {
+        "source": "xkelib/xam/xamext21119.0.def",
+        "target": "xkelib/xam/xamext21119.0.def",
+        "sha256": "306d662bd136a293449459eb303b510df7819ba4d24d7b1ae3a65291614e24b5"
+      },
+      {
+        "source": "xkelib/xam/xamext21173.0.def",
+        "target": "xkelib/xam/xamext21173.0.def",
+        "sha256": "ea2b25ce4176f1c2ea58075b4d8fc63e31df1251058071066b45ad31950b7d33"
+      },
+      {
+        "source": "xkelib/xam/xamext21250.0.def",
+        "target": "xkelib/xam/xamext21250.0.def",
+        "sha256": "ff34fa098c9642a4a089ed4438a4f68c62c9f0a38da34e556eab6e514bd3dc90"
+      },
+      {
+        "source": "xkelib/xam/xamext21256.0.def",
+        "target": "xkelib/xam/xamext21256.0.def",
+        "sha256": "e3bfe219ca9e9084cc603c379b7dc0ab54ba68827dada8a480c248eb4073dae3"
+      },
+      {
+        "source": "xkelib/xam/xamNet.h",
+        "target": "xkelib/xam/xamNet.h",
+        "sha256": "dd01254e15e85a90e07e8f6427199bafdd9ad49ed881ef2f443613e872a3579b"
+      },
+      {
+        "source": "xkelib/xam/xamTask.h",
+        "target": "xkelib/xam/xamTask.h",
+        "sha256": "3f7bafb10b2248378d92a792e43bfdef47f224d5ac867f0762462af78fcf2b08"
+      },
+      {
+        "source": "xkelib/xam/xamXContent.h",
+        "target": "xkelib/xam/xamXContent.h",
+        "sha256": "ab24c708703ea485867ef2d8a42530e9dc74be42a6051b9840729a32b276fca5"
+      },
+      {
+        "source": "xkelib/xam/_xamext.h",
+        "target": "xkelib/xam/_xamext.h",
+        "sha256": "158a0a2a5b903e5050bc0cbcff4472a67355e8ec791c6103c9c1f591cc367aa2"
+      }
+    ]
+  },
+  {
+    "name": "DashLaunch-BadUpdate",
+    "archive_url": "https://codeload.github.com/951261/dashLaunch-for-BadUpdate/tar.gz/757e3d6c08b9c05690438a671988bc673fd9c346",
+    "files": [
+      {
+        "source": "installer/Arial_12.xpr",
+        "target": "installer/Arial_12.xpr",
+        "sha256": "0049c10155af8bcda26e68bc40014d9a1a24f275f505661b57d19c5231401114"
+      },
+      {
+        "source": "installer/dashLaunch.h",
+        "target": "installer/dashLaunch.h",
+        "sha256": "5786f511bd7ee8c9b0e8c1ff5784be1c1cd1e8e54e94466e9e39b890fcc07230"
+      },
+      {
+        "source": "installer/filerData.h",
+        "target": "installer/filerData.h",
+        "sha256": "8e862bee888914678cb441ff6a46c7f991297159c8fa3230edc3847f68d3a7d5"
+      },
+      {
+        "source": "installer/filerList.cpp",
+        "target": "installer/filerList.cpp",
+        "sha256": "b2f880c2fa2cfd58c7313a4d81eda9632fea45aa72f1fa559887c857a8cdc3b5"
+      },
+      {
+        "source": "installer/filerList.h",
+        "target": "installer/filerList.h",
+        "sha256": "2d3b0e01e365549b153a81e5a930b545d18bc7f5ab035d7737345b5da860d9f5"
+      },
+      {
+        "source": "installer/iniData.h",
+        "target": "installer/iniData.h",
+        "sha256": "21fb021de692ed27857b89e74ea0b69a22202f79d102172f27e7025ffee3a085"
+      },
+      {
+        "source": "installer/iniList.cpp",
+        "target": "installer/iniList.cpp",
+        "sha256": "353f5c5a3b6881ea2ccd6495ae3d9a9a3447105bc6d9838cbcfc3bb306f404b3"
+      },
+      {
+        "source": "installer/iniList.h",
+        "target": "installer/iniList.h",
+        "sha256": "ad755e728af26c0c88ebd15e299a9a8f4cf65947e42062ded1a9a3f43d5b6653"
+      },
+      {
+        "source": "installer/main.cpp",
+        "target": "installer/main.cpp",
+        "sha256": "88b34603ed1809bd60a3cb7faf8067c7b5129efbf80fed375e5b64a623c24eba"
+      },
+      {
+        "source": "installer/optionsData.h",
+        "target": "installer/optionsData.h",
+        "sha256": "4bc4d8c7326040d6fcd4dea5b5f478ad95c1fe4570b8ba139d990f39129b9d4b"
+      },
+      {
+        "source": "installer/optionsList.cpp",
+        "target": "installer/optionsList.cpp",
+        "sha256": "f54d715ff70a47c5dc31dee59c2903eba9000053f6f792f4f6f307c281aad416"
+      },
+      {
+        "source": "installer/optionsList.h",
+        "target": "installer/optionsList.h",
+        "sha256": "c32dcdce87cb533acfbcb2f094acfaed69fdffe312f384709ad694d24c30e9e8"
+      },
+      {
+        "source": "installer/sysInfo.cpp",
+        "target": "installer/sysInfo.cpp",
+        "sha256": "46c6c8ba295f1d74fa2814f6d53427c1628ba12d0f5a7d85b7c8aea33ac61313"
+      },
+      {
+        "source": "installer/sysInfo.h",
+        "target": "installer/sysInfo.h",
+        "sha256": "c427c120a100a90cd972b4420688607319b8575b3f0c581497e1e9436afd338d"
+      },
+      {
+        "source": "installer/updSvr.cpp",
+        "target": "installer/updSvr.cpp",
+        "sha256": "61bacb908b009d62a65b2f320e90ccc25e0eca5b6f83108df8e90878cda11992"
+      },
+      {
+        "source": "installer/updSvr.h",
+        "target": "installer/updSvr.h",
+        "sha256": "123f4e4b791899b0b44c47e8918a115a748cce6f9231657c856b2366dc888954"
+      },
+      {
+        "source": "installer/xex.xml",
+        "target": "installer/xex.xml",
+        "sha256": "3b1ace711b611a53001812008dd427e03562d53f67395082eecda2ddbff12229"
+      },
+      {
+        "source": "installer/_Release_script_info.txt",
+        "target": "installer/_Release_script_info.txt",
+        "sha256": "8814f494f31ad9a4b58ce5ef8c54f4869df514bb0017a2f4f7753a54661a39a2"
+      },
+      {
+        "source": "installer/Application/FSDIApp.cpp",
+        "target": "installer/Application/FSDIApp.cpp",
+        "sha256": "60068a5e2d159eaf88e11d1256f107b7950f8dfa74554a7a104056c41f9454e6"
+      },
+      {
+        "source": "installer/Application/FSDIApp.h",
+        "target": "installer/Application/FSDIApp.h",
+        "sha256": "542fbbfa93d5f45be229dae496018b7f2fbec33fc9d6395061657e115cc83725"
+      },
+      {
+        "source": "installer/Application/FSDIUIApp.cpp",
+        "target": "installer/Application/FSDIUIApp.cpp",
+        "sha256": "936d97e69ad78b1a589aa97a86ab41c48b7b1897a81a9383254a79b085a52f62"
+      },
+      {
+        "source": "installer/Application/FSDIUIApp.h",
+        "target": "installer/Application/FSDIUIApp.h",
+        "sha256": "a159d10fd19753e52e7d3fa271fe9dcd70be166f56690af22459fde47be9177e"
+      },
+      {
+        "source": "installer/Common/AtgApp.cpp",
+        "target": "installer/Common/AtgApp.cpp",
+        "sha256": "f5a5ca5621face4a85a92d40d1e80c10da1899d150e84d5d4387a77be0267c10"
+      },
+      {
+        "source": "installer/Common/AtgApp.h",
+        "target": "installer/Common/AtgApp.h",
+        "sha256": "7fe95ce0d864d64f02de3057f5f9c65d7fc62a0be50367742f2a469ae4b5cbe8"
+      },
+      {
+        "source": "installer/Common/AtgBound.h",
+        "target": "installer/Common/AtgBound.h",
+        "sha256": "f364c7714d428719413509dfcc9ba2f1f3f7f7d2957b2ce5420b0764a5a0a93c"
+      },
+      {
+        "source": "installer/Common/AtgCollision.h",
+        "target": "installer/Common/AtgCollision.h",
+        "sha256": "9203666c675b52764c630df19812dd48aa4a752650260fcaef7f0593f54386b0"
+      },
+      {
+        "source": "installer/Common/AtgDebugDraw.h",
+        "target": "installer/Common/AtgDebugDraw.h",
+        "sha256": "d4b693b41903f74d1d980c9f3618b79a5c25149a90eca06fee7f0cce82de70d2"
+      },
+      {
+        "source": "installer/Common/AtgDevice.cpp",
+        "target": "installer/Common/AtgDevice.cpp",
+        "sha256": "4931907dfaa88c51c60de38560af4fd6b40f5a9451dadf3c92d637e2cc2aa520"
+      },
+      {
+        "source": "installer/Common/AtgDevice.h",
+        "target": "installer/Common/AtgDevice.h",
+        "sha256": "17d6a1c2bebe7c72e44b1767732673c32c5dd9e05bcdf3a1defeab5213c69098"
+      },
+      {
+        "source": "installer/Common/AtgFont.h",
+        "target": "installer/Common/AtgFont.h",
+        "sha256": "f33b79732e5846d1dc5451d9a2152e4f5fef6beb5205d243534e117bb55f0906"
+      },
+      {
+        "source": "installer/Common/AtgFramework2010.vcxproj",
+        "target": "installer/Common/AtgFramework2010.vcxproj",
+        "sha256": "51736bd93a433f55a150740644c8b27f1154d35e8a0b269032745f30da377dc6"
+      },
+      {
+        "source": "installer/Common/AtgInput.cpp",
+        "target": "installer/Common/AtgInput.cpp",
+        "sha256": "504459eb77a32f5f943693ab8a2710ebf24cc148a14aa7549cb1c0e4c2de05c6"
+      },
+      {
+        "source": "installer/Common/AtgInput.h",
+        "target": "installer/Common/AtgInput.h",
+        "sha256": "28d70ede86a490e2deedfead319f359b15541b6188b9e923bbe0ab1dd0b6ec7e"
+      },
+      {
+        "source": "installer/Common/AtgMesh.h",
+        "target": "installer/Common/AtgMesh.h",
+        "sha256": "3fdab26c46096b53b377689fcb8e162056a5e9bf965ed22b23abb77fbf936671"
+      },
+      {
+        "source": "installer/Common/AtgResource.h",
+        "target": "installer/Common/AtgResource.h",
+        "sha256": "63e019df54363ea7f46785828ebc237b7b0f0624c2a61b6f39c4e737b827a7a2"
+      },
+      {
+        "source": "installer/Common/AtgUtil.cpp",
+        "target": "installer/Common/AtgUtil.cpp",
+        "sha256": "8cf0bf7912545093f660c279677723eea2083949105def3676663fd8877a58ce"
+      },
+      {
+        "source": "installer/Common/AtgUtil.h",
+        "target": "installer/Common/AtgUtil.h",
+        "sha256": "f58e3776e6bf4779cc35dc1c08cf8b16caeacea727400e1d37759347d8d7a26c"
+      },
+      {
+        "source": "installer/Common/stdafx.h",
+        "target": "installer/Common/stdafx.h",
+        "sha256": "7b0bd5f40d73b38eeb781bbb361f4a7f0cb6e054aa6f57a63c28e494e9a77803"
+      },
+      {
+        "source": "installer/ftpd/permdb.cpp",
+        "target": "installer/ftpd/permdb.cpp",
+        "sha256": "9179c7bb7b3ef45d0527fa8a995513764bcc164ea1e041a8c76d5958e8515d77"
+      },
+      {
+        "source": "installer/ftpd/permdb.h",
+        "target": "installer/ftpd/permdb.h",
+        "sha256": "19c36e5d40da98745969028db54325d90f2c6e1a10aaaa467de52de3126ca1df"
+      },
+      {
+        "source": "installer/ftpd/SlimFTPd.h",
+        "target": "installer/ftpd/SlimFTPd.h",
+        "sha256": "aec5f3d78e80bdd082cc3dc0e22e46be6beaf83c60933568ebf9e206f1342cb7"
+      },
+      {
+        "source": "installer/ftpd/tree.cpp",
+        "target": "installer/ftpd/tree.cpp",
+        "sha256": "58091689a8a9faf4e228f4333d07ac40efc2db8d8d79572d24e54c9f0c5a5e00"
+      },
+      {
+        "source": "installer/ftpd/tree.h",
+        "target": "installer/ftpd/tree.h",
+        "sha256": "59158f7bb17ad9c6a6d31d7f5faec1f1b7a085caf85a70e297c52bcf8f506164"
+      },
+      {
+        "source": "installer/ftpd/userdb.cpp",
+        "target": "installer/ftpd/userdb.cpp",
+        "sha256": "7bf4df3a2fa9761555812c4d636897c77e1eb7bf48e9095ddf335a212dff8858"
+      },
+      {
+        "source": "installer/ftpd/userdb.h",
+        "target": "installer/ftpd/userdb.h",
+        "sha256": "89520499ecebe41c72e67c5698a6201ba758018e11d6e7726b0cd281f006465d"
+      },
+      {
+        "source": "installer/ftpd/vfs.cpp",
+        "target": "installer/ftpd/vfs.cpp",
+        "sha256": "e4e0f00c8dee130dc3f6cbac8a782fc887d30d53b1db6dd51aaec82330396047"
+      },
+      {
+        "source": "installer/ftpd/vfs.h",
+        "target": "installer/ftpd/vfs.h",
+        "sha256": "e19ae44f38af6cf83ac769558333c32673239331481f9694cf2c4903b38a4ee0"
+      },
+      {
+        "source": "installer/Media/A.png",
+        "target": "installer/Media/A.png",
+        "sha256": "9c2c908ef229aca5bc545507714526f42e819b90318fabca7468e768ffeaa779"
+      },
+      {
+        "source": "installer/Media/B.png",
+        "target": "installer/Media/B.png",
+        "sha256": "e2bb4b8898e87e40dd278b26a79ec89b8390a4c3b44c21f5f01047f91816409f"
+      },
+      {
+        "source": "installer/Media/back.png",
+        "target": "installer/Media/back.png",
+        "sha256": "fe17108e2f9c5d315cb73cfe0356ea9ae1e511821c3661b0000283294a968707"
+      },
+      {
+        "source": "installer/Media/background.png",
+        "target": "installer/Media/background.png",
+        "sha256": "a3bf790e1956aa76722f6c587afc38bdd04f4153a60bd0815b93d3fb8402465a"
+      },
+      {
+        "source": "installer/Media/check.png",
+        "target": "installer/Media/check.png",
+        "sha256": "d06acfef73ae32de2c8ba29f8bcef9a1f0a1b3862be91200b0edf833ec276724"
+      },
+      {
+        "source": "installer/Media/elf.png",
+        "target": "installer/Media/elf.png",
+        "sha256": "4e47fcbcb9043034948c487fb4a1add81451e8728a3e5ecc56f4164c2ab0aa2a"
+      },
+      {
+        "source": "installer/Media/ex.png",
+        "target": "installer/Media/ex.png",
+        "sha256": "f1d1d3a96a8ce0fe0ae60394be63a3b1b1946742299565d40a4b55491c717143"
+      },
+      {
+        "source": "installer/Media/filer_folder.png",
+        "target": "installer/Media/filer_folder.png",
+        "sha256": "27602181fdcfebc414f0c54dec415fa2cd404d131add06b02d01ba626bd3ce13"
+      },
+      {
+        "source": "installer/Media/font.ttf",
+        "target": "installer/Media/font.ttf",
+        "sha256": "59f8bbc3ab6ea7c60d279745b0a4cebe619fa3ec9982e65430cb6d86ebf456f2"
+      },
+      {
+        "source": "installer/Media/font_orig.ttf",
+        "target": "installer/Media/font_orig.ttf",
+        "sha256": "20af3ec1feaaa94accfeec2de593ef77e5416d40c8fdd7d6a15cbc82eb53bc9e"
+      },
+      {
+        "source": "installer/Media/ini_curini.png",
+        "target": "installer/Media/ini_curini.png",
+        "sha256": "d43ef6942c2050a7589010c054c51b408528730f17afb83365b3677d10b9f7d4"
+      },
+      {
+        "source": "installer/Media/ini_hasini.png",
+        "target": "installer/Media/ini_hasini.png",
+        "sha256": "73a5798e3e33eec414343a46b531a3d623486eb84d9c27d486a9a2c02bae8f78"
+      },
+      {
+        "source": "installer/Media/ini_nodisk.png",
+        "target": "installer/Media/ini_nodisk.png",
+        "sha256": "a3281236679b6c2cd787a69b547b8723cc779c50401db39e9ce9ee345622337a"
+      },
+      {
+        "source": "installer/Media/ini_noini.png",
+        "target": "installer/Media/ini_noini.png",
+        "sha256": "c93c02b2f3c7fd9a0edd5c61538432a3200c13205d2e7ea484f459cae08e851c"
+      },
+      {
+        "source": "installer/Media/lb.png",
+        "target": "installer/Media/lb.png",
+        "sha256": "176c835f1c84cd27d9749e0dc838c9262e0a6c5bf2f8568056311e475b359172"
+      },
+      {
+        "source": "installer/Media/make_skin.bat",
+        "target": "installer/Media/make_skin.bat",
+        "sha256": "cc3c6e181b548f67e40f37200cecdeb28488bc0a7c497f533c440611bff619a3"
+      },
+      {
+        "source": "installer/Media/minus.png",
+        "target": "installer/Media/minus.png",
+        "sha256": "0cf2d6e4b3788abbb745781ddeca35d60a3d55263c17240bee597b324c3cdf2e"
+      },
+      {
+        "source": "installer/Media/optionInfo.resx",
+        "target": "installer/Media/optionInfo.resx",
+        "sha256": "8b32559dfb99fa89fa8c2939a8426f7ab05ce96fe84be3e409e90ad400dcf07d"
+      },
+      {
+        "source": "installer/Media/plus.png",
+        "target": "installer/Media/plus.png",
+        "sha256": "4c19e9fa1ee3e018ec9f7818d7bb4fcd8f8bf27f010a74f06bcddb012bf7ae0d"
+      },
+      {
+        "source": "installer/Media/rb.png",
+        "target": "installer/Media/rb.png",
+        "sha256": "ca1c3483229ec46d9f2c23fd1cf502139e388b4d377d6141380e51352949e01e"
+      },
+      {
+        "source": "installer/Media/strings.resx",
+        "target": "installer/Media/strings.resx",
+        "sha256": "e24c84b23fb9708d465fdda4da3b89a393768d67ee4e90da20865a0158ba09df"
+      },
+      {
+        "source": "installer/Media/X.png",
+        "target": "installer/Media/X.png",
+        "sha256": "e0c69aa8c9395ae21e829102627ea02e1e4ae8acb70e75743a086e4426eff3bd"
+      },
+      {
+        "source": "installer/Media/XenonCLatin.ttf",
+        "target": "installer/Media/XenonCLatin.ttf",
+        "sha256": "1afd1be9afef50fda9d989e252193c321835244c9636cb0d761396d6ea294841"
+      },
+      {
+        "source": "installer/Media/xex.png",
+        "target": "installer/Media/xex.png",
+        "sha256": "1d0d92630024a43b252ecb44d09643927dab041856b85cb7cd289080cc50961b"
+      },
+      {
+        "source": "installer/Media/xresources.bat",
+        "target": "installer/Media/xresources.bat",
+        "sha256": "71dfc287d9570ff5627536cf493566cb9020fcb683f5099b8a97610ace3bbc4b"
+      },
+      {
+        "source": "installer/Media/xskinsrcr.bat",
+        "target": "installer/Media/xskinsrcr.bat",
+        "sha256": "10840fca407e0c140cadd8d353c5cc23260f189bc1ec955749481435c24c2e2f"
+      },
+      {
+        "source": "installer/Media/xzp.txt",
+        "target": "installer/Media/xzp.txt",
+        "sha256": "3ea3a7267f96c3d85348b5589b288678b61558cad1a6510c0e29ad3a85a69b46"
+      },
+      {
+        "source": "installer/Media/Y.png",
+        "target": "installer/Media/Y.png",
+        "sha256": "b52bdca7f6d03704acd2d4491cba394b6c2400b977212ce778e32890f18ed0a7"
+      },
+      {
+        "source": "installer/Util/DataEntry.cpp",
+        "target": "installer/Util/DataEntry.cpp",
+        "sha256": "c5b536e88248b4309090c60fa128418d6261402ee42cf87fac16b2b845f7f4cd"
+      },
+      {
+        "source": "installer/Util/DataEntry.h",
+        "target": "installer/Util/DataEntry.h",
+        "sha256": "a59cdbdc5d1cb32df0b3a0a373fcab35a52cb36e3b5cbd1042fb00479d15cf91"
+      },
+      {
+        "source": "installer/Util/dlDrives.cpp",
+        "target": "installer/Util/dlDrives.cpp",
+        "sha256": "95ad7e09dc81c40c1fe874ec8dc7ef6b3fc7dd34dd7d24e7fcef466b9c5c3684"
+      },
+      {
+        "source": "installer/Util/dlDrives.h",
+        "target": "installer/Util/dlDrives.h",
+        "sha256": "fd850085168bcffc9e458822b85b3c347f4f8e5407e02827352d90cf03470e4b"
+      },
+      {
+        "source": "installer/Util/logging.cpp",
+        "target": "installer/Util/logging.cpp",
+        "sha256": "505f2058b085295d15e4b69d69be6e6bc1dd7cb9ef73f81a0e07e222193f90b0"
+      },
+      {
+        "source": "installer/Util/logging.h",
+        "target": "installer/Util/logging.h",
+        "sha256": "c0c371fba7b9620a9d78cb44d9d89408b11867c4042956b8a743be51900e685f"
+      },
+      {
+        "source": "installer/Util/Nand.h",
+        "target": "installer/Util/Nand.h",
+        "sha256": "177cec1fd80b2761924f0858b603ca605f2929b604957098a695321b0adf627f"
+      },
+      {
+        "source": "installer/Util/patchinfo.h",
+        "target": "installer/Util/patchinfo.h",
+        "sha256": "4d6e3678bfc44d2f1f971d2a21d97db07e9fa577ac07883ebcb2404586d2f821"
+      },
+      {
+        "source": "installer/Util/Resource.cpp",
+        "target": "installer/Util/Resource.cpp",
+        "sha256": "2b3f1fc40478c71870b439de3e3400f42194399f09e2ecb1986d330883c43b43"
+      },
+      {
+        "source": "installer/Util/Resource.h",
+        "target": "installer/Util/Resource.h",
+        "sha256": "bceca1255dd5fa7412db221f921cd7cdaabf2e4b5b9fcef6d638608bc767e367"
+      },
+      {
+        "source": "installer/Util/SimpleIni.h",
+        "target": "installer/Util/SimpleIni.h",
+        "sha256": "6a87a30f2e7dedfed0f027d220a8a356871aef2b92646e413d0207e159fd0185"
+      },
+      {
+        "source": "installer/Util/Strings.cpp",
+        "target": "installer/Util/Strings.cpp",
+        "sha256": "40cd30343dd136e7e2d3fc3b0c9813465cf96348fd5ecaff09ca43054c8a3965"
+      },
+      {
+        "source": "installer/Util/Strings.h",
+        "target": "installer/Util/Strings.h",
+        "sha256": "0a9a728043cc8a5f77a3c47de068eaa86c598316aab332698facb2584325d900"
+      },
+      {
+        "source": "installer/Util/XboxUtil.cpp",
+        "target": "installer/Util/XboxUtil.cpp",
+        "sha256": "d78c161de52ba277c83202c7fab2232200ccbea06cedde6a31f4bfc286e3ad0f"
+      },
+      {
+        "source": "installer/Util/XboxUtil.h",
+        "target": "installer/Util/XboxUtil.h",
+        "sha256": "9667f7524e0b6e07b210601ecef2bd169c1e7a5e9bace4b703dc6dcb0ae91bcd"
+      },
+      {
+        "source": "installer/_blueSkin/A.png",
+        "target": "installer/_blueSkin/A.png",
+        "sha256": "e0dea9b61afc858d057df94f373915977c01518834d76ff0cd6c4dcb618a33b9"
+      },
+      {
+        "source": "installer/_blueSkin/B.png",
+        "target": "installer/_blueSkin/B.png",
+        "sha256": "d7de7eb3af1feb7f9a127c033ba16bd8d25decac94f41b55f58efbad22052d74"
+      },
+      {
+        "source": "installer/_blueSkin/background.png",
+        "target": "installer/_blueSkin/background.png",
+        "sha256": "864790aa1aa59e51e4a1258d072b4141a28b473d4ae77a4b1ce28462ae864735"
+      },
+      {
+        "source": "installer/_blueSkin/check.png",
+        "target": "installer/_blueSkin/check.png",
+        "sha256": "d06acfef73ae32de2c8ba29f8bcef9a1f0a1b3862be91200b0edf833ec276724"
+      },
+      {
+        "source": "installer/_blueSkin/elf.png",
+        "target": "installer/_blueSkin/elf.png",
+        "sha256": "4e47fcbcb9043034948c487fb4a1add81451e8728a3e5ecc56f4164c2ab0aa2a"
+      },
+      {
+        "source": "installer/_blueSkin/ex.png",
+        "target": "installer/_blueSkin/ex.png",
+        "sha256": "f1d1d3a96a8ce0fe0ae60394be63a3b1b1946742299565d40a4b55491c717143"
+      },
+      {
+        "source": "installer/_blueSkin/filer_folder.png",
+        "target": "installer/_blueSkin/filer_folder.png",
+        "sha256": "b473e0ccad61ab0f0ead78ee7e99edf4bbef137a5551084a2b5bd8c0bccba892"
+      },
+      {
+        "source": "installer/_blueSkin/font.ttf",
+        "target": "installer/_blueSkin/font.ttf",
+        "sha256": "59f8bbc3ab6ea7c60d279745b0a4cebe619fa3ec9982e65430cb6d86ebf456f2"
+      },
+      {
+        "source": "installer/_blueSkin/ini_curini.png",
+        "target": "installer/_blueSkin/ini_curini.png",
+        "sha256": "c71ea9767b0e68b983738a789f01747cefede280ec70174794574ee2dbc3a564"
+      },
+      {
+        "source": "installer/_blueSkin/ini_hasini.png",
+        "target": "installer/_blueSkin/ini_hasini.png",
+        "sha256": "9d7963be1bd72bcb502c6f71166652d7152d739cff926a54bf32bbec6c1f6324"
+      },
+      {
+        "source": "installer/_blueSkin/ini_nodisk.png",
+        "target": "installer/_blueSkin/ini_nodisk.png",
+        "sha256": "fae065c3b3132fe99ffff4ef36ebd3dd4a82b8a4dab4711e7bc55805d2382a72"
+      },
+      {
+        "source": "installer/_blueSkin/ini_noini.png",
+        "target": "installer/_blueSkin/ini_noini.png",
+        "sha256": "e03ed5174f96eea1eb136086bd3edb5746a1af0f528f726d23c96fec7a092db4"
+      },
+      {
+        "source": "installer/_blueSkin/lb.png",
+        "target": "installer/_blueSkin/lb.png",
+        "sha256": "76e3ed54b066012e8d7eb974370874ad39d856858f5749d613dec48b7286fb11"
+      },
+      {
+        "source": "installer/_blueSkin/main.xui",
+        "target": "installer/_blueSkin/main.xui",
+        "sha256": "9502d990a5bfbe27acd2989f59fefc9a4f89bc84947a4564bdf3cd49c8dfdb56"
+      },
+      {
+        "source": "installer/_blueSkin/make_skin.bat",
+        "target": "installer/_blueSkin/make_skin.bat",
+        "sha256": "cc3c6e181b548f67e40f37200cecdeb28488bc0a7c497f533c440611bff619a3"
+      },
+      {
+        "source": "installer/_blueSkin/minus.png",
+        "target": "installer/_blueSkin/minus.png",
+        "sha256": "4b55865145846b13faa3748d295b621bb3bce4b092ac4e95247e8d95064226e8"
+      },
+      {
+        "source": "installer/_blueSkin/optionInfo.resx",
+        "target": "installer/_blueSkin/optionInfo.resx",
+        "sha256": "82b94fbf7b0c3cbeb3235a604acfb13f4e520f0b13d4f2828bf46ee9a47ea211"
+      },
+      {
+        "source": "installer/_blueSkin/plus.png",
+        "target": "installer/_blueSkin/plus.png",
+        "sha256": "14b1602d5892a8d08d135d7f2cfb666d1d1ad89b21e19e378af04e6afdfa477e"
+      },
+      {
+        "source": "installer/_blueSkin/rb.png",
+        "target": "installer/_blueSkin/rb.png",
+        "sha256": "0c97ed241122639ab699176eadb575d34063d88fd0dd7684f03f29b5118402c3"
+      },
+      {
+        "source": "installer/_blueSkin/skin.xui",
+        "target": "installer/_blueSkin/skin.xui",
+        "sha256": "f86a5149c11185f267a38f763666ad2e2943f9a7fb30d147f9bfd9717e3921c5"
+      },
+      {
+        "source": "installer/_blueSkin/strings.resx",
+        "target": "installer/_blueSkin/strings.resx",
+        "sha256": "e24c84b23fb9708d465fdda4da3b89a393768d67ee4e90da20865a0158ba09df"
+      },
+      {
+        "source": "installer/_blueSkin/X.png",
+        "target": "installer/_blueSkin/X.png",
+        "sha256": "2056063e72e2b614f8ee7859d171b4f89976ad11dd5f0b6d478593781e7e23e7"
+      },
+      {
+        "source": "installer/_blueSkin/xex.png",
+        "target": "installer/_blueSkin/xex.png",
+        "sha256": "1d0d92630024a43b252ecb44d09643927dab041856b85cb7cd289080cc50961b"
+      },
+      {
+        "source": "installer/_blueSkin/xskinsrcr.bat",
+        "target": "installer/_blueSkin/xskinsrcr.bat",
+        "sha256": "10840fca407e0c140cadd8d353c5cc23260f189bc1ec955749481435c24c2e2f"
+      },
+      {
+        "source": "installer/_blueSkin/xzp.txt",
+        "target": "installer/_blueSkin/xzp.txt",
+        "sha256": "35718a6de8743a5f4cb00054e7e721cdea4364b23340c392c2f607cd1520dd3a"
+      },
+      {
+        "source": "installer/_blueSkin/Y.png",
+        "target": "installer/_blueSkin/Y.png",
+        "sha256": "33adde5f80333ad32c6b67840e9a770f4e72fb610d464f08b7bec31a4804648d"
+      },
+      {
+        "source": "installer/Media/de-de/GERMAN.txt",
+        "target": "installer/Media/de-de/GERMAN.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/de-de/optionInfo.resx",
+        "target": "installer/Media/de-de/optionInfo.resx",
+        "sha256": "52bbec661b26331f0667d06edce907d67ffbaf269524bd4796f480473cbd549d"
+      },
+      {
+        "source": "installer/Media/de-de/strings.resx",
+        "target": "installer/Media/de-de/strings.resx",
+        "sha256": "9d409e560266e7e150c2ad9191b8c51bd7f142657451683c262577f1c05e64e3"
+      },
+      {
+        "source": "installer/Media/es-es/optionInfo.resx",
+        "target": "installer/Media/es-es/optionInfo.resx",
+        "sha256": "0080deb9dc7326c60cd12dc68de1d2ab828b87114072ce2e4d34b9028770748d"
+      },
+      {
+        "source": "installer/Media/es-es/SPANISH.txt",
+        "target": "installer/Media/es-es/SPANISH.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/es-es/strings.resx",
+        "target": "installer/Media/es-es/strings.resx",
+        "sha256": "512f8da69e6d326fbb068c3ba276d4da851fba61ef2c9e327fc4cfd7cede1e28"
+      },
+      {
+        "source": "installer/Media/fr-fr/FRENCH.txt",
+        "target": "installer/Media/fr-fr/FRENCH.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/fr-fr/optionInfo.resx",
+        "target": "installer/Media/fr-fr/optionInfo.resx",
+        "sha256": "034c28d3bf23753c37929bd57f756d1f590273f06b6dc8a783c31e75837e86c8"
+      },
+      {
+        "source": "installer/Media/fr-fr/strings.resx",
+        "target": "installer/Media/fr-fr/strings.resx",
+        "sha256": "febdd064b777b35be86e287396a81a12aa68adea5c65e11f533e7e3841a3d3d4"
+      },
+      {
+        "source": "installer/Media/icons/controller_360_diagram_1.jpg",
+        "target": "installer/Media/icons/controller_360_diagram_1.jpg",
+        "sha256": "66f1391eb3ed34509b45c35e26da581b3f5fd0277088defd263dde14a423d43b"
+      },
+      {
+        "source": "installer/Media/it-it/ITALIAN.txt",
+        "target": "installer/Media/it-it/ITALIAN.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/it-it/optionInfo.resx",
+        "target": "installer/Media/it-it/optionInfo.resx",
+        "sha256": "e45cd4d441ed659f7f200b714001e96cd01c2b5aef6ac78049dafc80a884a0d3"
+      },
+      {
+        "source": "installer/Media/it-it/strings.resx",
+        "target": "installer/Media/it-it/strings.resx",
+        "sha256": "09bbec9d33178d24c2d7c3ed21d41c0a81a626a4a429d06379ac5f202d4da247"
+      },
+      {
+        "source": "installer/Media/ja-jp/JAPANESE.txt",
+        "target": "installer/Media/ja-jp/JAPANESE.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/ja-jp/optionInfo.resx",
+        "target": "installer/Media/ja-jp/optionInfo.resx",
+        "sha256": "0e9e0f982bb73952ed65429876b68f971a032281402a00446da7f51855c852fd"
+      },
+      {
+        "source": "installer/Media/ja-jp/strings.resx",
+        "target": "installer/Media/ja-jp/strings.resx",
+        "sha256": "f7dd20397d56ffbda4402dffc4f734fae6a935ba1d68bac0ebb32501ef1be85d"
+      },
+      {
+        "source": "installer/Media/ko-kr/KOREAN.txt",
+        "target": "installer/Media/ko-kr/KOREAN.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/ko-kr/optionInfo.resx",
+        "target": "installer/Media/ko-kr/optionInfo.resx",
+        "sha256": "0e9e0f982bb73952ed65429876b68f971a032281402a00446da7f51855c852fd"
+      },
+      {
+        "source": "installer/Media/ko-kr/strings.resx",
+        "target": "installer/Media/ko-kr/strings.resx",
+        "sha256": "c8604f3003a4334e55926ae10ac4045b9679d644ccb593ffb51f89400dd54336"
+      },
+      {
+        "source": "installer/Media/pl-pl/optionInfo.resx",
+        "target": "installer/Media/pl-pl/optionInfo.resx",
+        "sha256": "cf890bc2c2a09004d94d3fa529c03d4fa77159bc485fe674665fcd0fffd95d00"
+      },
+      {
+        "source": "installer/Media/pl-pl/POLISH.txt",
+        "target": "installer/Media/pl-pl/POLISH.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/pl-pl/strings.resx",
+        "target": "installer/Media/pl-pl/strings.resx",
+        "sha256": "4b588fed03f579749bc5c93c8004c870954a2072b2103e59600a2984e872089a"
+      },
+      {
+        "source": "installer/Media/pt-br/optionInfo.resx",
+        "target": "installer/Media/pt-br/optionInfo.resx",
+        "sha256": "895bd7d61fb4426a5b800355e76489b7b77150e697aa3199458059183abb819e"
+      },
+      {
+        "source": "installer/Media/pt-br/PORTUGESE.txt",
+        "target": "installer/Media/pt-br/PORTUGESE.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/pt-br/strings.resx",
+        "target": "installer/Media/pt-br/strings.resx",
+        "sha256": "375ff46568d79b7b5cd36d2dcbe8e972184b00d5bd1251891ccf96a3e8ca2be6"
+      },
+      {
+        "source": "installer/Media/ru-ru/optionInfo.resx",
+        "target": "installer/Media/ru-ru/optionInfo.resx",
+        "sha256": "a199d51a837fcf8d5bdf52cbc216f858dfb51e8b7daa9a885c6122a09eaaaaf9"
+      },
+      {
+        "source": "installer/Media/ru-ru/RUSSIAN.txt",
+        "target": "installer/Media/ru-ru/RUSSIAN.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/ru-ru/strings.resx",
+        "target": "installer/Media/ru-ru/strings.resx",
+        "sha256": "6a4901ef2a14d19bc409f7633114042493196ec6c69a3c0ab437e6aad1291e44"
+      },
+      {
+        "source": "installer/Media/zh-chs/CHINESE_simplified.txt",
+        "target": "installer/Media/zh-chs/CHINESE_simplified.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/zh-chs/optionInfo.resx",
+        "target": "installer/Media/zh-chs/optionInfo.resx",
+        "sha256": "0e9e0f982bb73952ed65429876b68f971a032281402a00446da7f51855c852fd"
+      },
+      {
+        "source": "installer/Media/zh-chs/strings.resx",
+        "target": "installer/Media/zh-chs/strings.resx",
+        "sha256": "aab4c65f660932e9c2edd99810b2030298c41668f55ade6446c3c58d09e840cd"
+      },
+      {
+        "source": "installer/Media/zh-cht/CHINESE_traditional.txt",
+        "target": "installer/Media/zh-cht/CHINESE_traditional.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/Media/zh-cht/optionInfo.resx",
+        "target": "installer/Media/zh-cht/optionInfo.resx",
+        "sha256": "0e9e0f982bb73952ed65429876b68f971a032281402a00446da7f51855c852fd"
+      },
+      {
+        "source": "installer/Media/zh-cht/strings.resx",
+        "target": "installer/Media/zh-cht/strings.resx",
+        "sha256": "bcb97273431f765501a0a0a2cdc0ec1b555cdb91731756fbb168d10f2bb370aa"
+      },
+      {
+        "source": "installer/_blueSkin/de-de/GERMAN.txt",
+        "target": "installer/_blueSkin/de-de/GERMAN.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/de-de/optionInfo.resx",
+        "target": "installer/_blueSkin/de-de/optionInfo.resx",
+        "sha256": "52bbec661b26331f0667d06edce907d67ffbaf269524bd4796f480473cbd549d"
+      },
+      {
+        "source": "installer/_blueSkin/de-de/strings.resx",
+        "target": "installer/_blueSkin/de-de/strings.resx",
+        "sha256": "9d409e560266e7e150c2ad9191b8c51bd7f142657451683c262577f1c05e64e3"
+      },
+      {
+        "source": "installer/_blueSkin/es-es/optionInfo.resx",
+        "target": "installer/_blueSkin/es-es/optionInfo.resx",
+        "sha256": "681432920b43c0b66c77792afed3de999349f6f3b92278e82ba438e0e8d1a6e7"
+      },
+      {
+        "source": "installer/_blueSkin/es-es/SPANISH.txt",
+        "target": "installer/_blueSkin/es-es/SPANISH.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/es-es/strings.resx",
+        "target": "installer/_blueSkin/es-es/strings.resx",
+        "sha256": "512f8da69e6d326fbb068c3ba276d4da851fba61ef2c9e327fc4cfd7cede1e28"
+      },
+      {
+        "source": "installer/_blueSkin/fr-fr/FRENCH.txt",
+        "target": "installer/_blueSkin/fr-fr/FRENCH.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/fr-fr/optionInfo.resx",
+        "target": "installer/_blueSkin/fr-fr/optionInfo.resx",
+        "sha256": "034c28d3bf23753c37929bd57f756d1f590273f06b6dc8a783c31e75837e86c8"
+      },
+      {
+        "source": "installer/_blueSkin/fr-fr/strings.resx",
+        "target": "installer/_blueSkin/fr-fr/strings.resx",
+        "sha256": "febdd064b777b35be86e287396a81a12aa68adea5c65e11f533e7e3841a3d3d4"
+      },
+      {
+        "source": "installer/_blueSkin/icons_junk/Close.png",
+        "target": "installer/_blueSkin/icons_junk/Close.png",
+        "sha256": "929828c927127a3ac3004b6c655791bcf4ccb2cea4ff043958898d9526bf356a"
+      },
+      {
+        "source": "installer/_blueSkin/icons_junk/document_text_edit_32.png",
+        "target": "installer/_blueSkin/icons_junk/document_text_edit_32.png",
+        "sha256": "626a88b7146ab07039da6337bd0b75f954c90f74adab4886cf5c658ade0ac122"
+      },
+      {
+        "source": "installer/_blueSkin/icons_junk/harddisk_sans_security_32.png",
+        "target": "installer/_blueSkin/icons_junk/harddisk_sans_security_32.png",
+        "sha256": "440fb7d3e487592d2e3bda1bd7d8d6f5c463dd4a5b7dd935b732892d73033126"
+      },
+      {
+        "source": "installer/_blueSkin/icons_junk/harddisk_sans_settings_32.png",
+        "target": "installer/_blueSkin/icons_junk/harddisk_sans_settings_32.png",
+        "sha256": "69d4fb4aa06f1f76b5469a585f0aa193e845ce6bd9ca59257fe6e6f59220b604"
+      },
+      {
+        "source": "installer/_blueSkin/icons_junk/hdd.png",
+        "target": "installer/_blueSkin/icons_junk/hdd.png",
+        "sha256": "2a2b84ae11fc5e56d8f855a12cc2beb1d0f2f8c8b40b83092e2034d220c016ec"
+      },
+      {
+        "source": "installer/_blueSkin/it-it/ITALIAN.txt",
+        "target": "installer/_blueSkin/it-it/ITALIAN.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/it-it/optionInfo.resx",
+        "target": "installer/_blueSkin/it-it/optionInfo.resx",
+        "sha256": "e45cd4d441ed659f7f200b714001e96cd01c2b5aef6ac78049dafc80a884a0d3"
+      },
+      {
+        "source": "installer/_blueSkin/it-it/strings.resx",
+        "target": "installer/_blueSkin/it-it/strings.resx",
+        "sha256": "09bbec9d33178d24c2d7c3ed21d41c0a81a626a4a429d06379ac5f202d4da247"
+      },
+      {
+        "source": "installer/_blueSkin/ja-jp/JAPANESE.txt",
+        "target": "installer/_blueSkin/ja-jp/JAPANESE.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/ja-jp/optionInfo.resx",
+        "target": "installer/_blueSkin/ja-jp/optionInfo.resx",
+        "sha256": "e72a3d346f04c5352237f83e38fc44b2763f51361a3b9cc21a7dd8dc7e3f9406"
+      },
+      {
+        "source": "installer/_blueSkin/ja-jp/strings.resx",
+        "target": "installer/_blueSkin/ja-jp/strings.resx",
+        "sha256": "f7dd20397d56ffbda4402dffc4f734fae6a935ba1d68bac0ebb32501ef1be85d"
+      },
+      {
+        "source": "installer/_blueSkin/ko-kr/KOREAN.txt",
+        "target": "installer/_blueSkin/ko-kr/KOREAN.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/ko-kr/optionInfo.resx",
+        "target": "installer/_blueSkin/ko-kr/optionInfo.resx",
+        "sha256": "97528fd97c4553aa115a0bb690323872efc7154268fe859bda51c4928deabfbb"
+      },
+      {
+        "source": "installer/_blueSkin/ko-kr/strings.resx",
+        "target": "installer/_blueSkin/ko-kr/strings.resx",
+        "sha256": "c8604f3003a4334e55926ae10ac4045b9679d644ccb593ffb51f89400dd54336"
+      },
+      {
+        "source": "installer/_blueSkin/pl-pl/optionInfo.resx",
+        "target": "installer/_blueSkin/pl-pl/optionInfo.resx",
+        "sha256": "cf890bc2c2a09004d94d3fa529c03d4fa77159bc485fe674665fcd0fffd95d00"
+      },
+      {
+        "source": "installer/_blueSkin/pl-pl/POLISH.txt",
+        "target": "installer/_blueSkin/pl-pl/POLISH.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/pl-pl/strings.resx",
+        "target": "installer/_blueSkin/pl-pl/strings.resx",
+        "sha256": "4b588fed03f579749bc5c93c8004c870954a2072b2103e59600a2984e872089a"
+      },
+      {
+        "source": "installer/_blueSkin/pt-br/optionInfo.resx",
+        "target": "installer/_blueSkin/pt-br/optionInfo.resx",
+        "sha256": "48019b2b8a8b5a3ac855628a9a17e23dde82e9e48f1f9c0ab17fb23502cce615"
+      },
+      {
+        "source": "installer/_blueSkin/pt-br/PORTUGESE.txt",
+        "target": "installer/_blueSkin/pt-br/PORTUGESE.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/pt-br/strings.resx",
+        "target": "installer/_blueSkin/pt-br/strings.resx",
+        "sha256": "375ff46568d79b7b5cd36d2dcbe8e972184b00d5bd1251891ccf96a3e8ca2be6"
+      },
+      {
+        "source": "installer/_blueSkin/ru-ru/optionInfo.resx",
+        "target": "installer/_blueSkin/ru-ru/optionInfo.resx",
+        "sha256": "a199d51a837fcf8d5bdf52cbc216f858dfb51e8b7daa9a885c6122a09eaaaaf9"
+      },
+      {
+        "source": "installer/_blueSkin/ru-ru/RUSSIAN.txt",
+        "target": "installer/_blueSkin/ru-ru/RUSSIAN.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/ru-ru/strings.resx",
+        "target": "installer/_blueSkin/ru-ru/strings.resx",
+        "sha256": "6a4901ef2a14d19bc409f7633114042493196ec6c69a3c0ab437e6aad1291e44"
+      },
+      {
+        "source": "installer/_blueSkin/zh-chs/CHINESE_simplified.txt",
+        "target": "installer/_blueSkin/zh-chs/CHINESE_simplified.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/zh-chs/optionInfo.resx",
+        "target": "installer/_blueSkin/zh-chs/optionInfo.resx",
+        "sha256": "e72a3d346f04c5352237f83e38fc44b2763f51361a3b9cc21a7dd8dc7e3f9406"
+      },
+      {
+        "source": "installer/_blueSkin/zh-chs/strings.resx",
+        "target": "installer/_blueSkin/zh-chs/strings.resx",
+        "sha256": "aab4c65f660932e9c2edd99810b2030298c41668f55ade6446c3c58d09e840cd"
+      },
+      {
+        "source": "installer/_blueSkin/zh-cht/CHINESE_traditional.txt",
+        "target": "installer/_blueSkin/zh-cht/CHINESE_traditional.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "source": "installer/_blueSkin/zh-cht/optionInfo.resx",
+        "target": "installer/_blueSkin/zh-cht/optionInfo.resx",
+        "sha256": "e72a3d346f04c5352237f83e38fc44b2763f51361a3b9cc21a7dd8dc7e3f9406"
+      },
+      {
+        "source": "installer/_blueSkin/zh-cht/strings.resx",
+        "target": "installer/_blueSkin/zh-cht/strings.resx",
+        "sha256": "bcb97273431f765501a0a0a2cdc0ec1b555cdb91731756fbb168d10f2bb370aa"
+      },
+      {
+        "source": "installer/_blueSkin/__images/mushroom-blue-light-pattern.jpg",
+        "target": "installer/_blueSkin/__images/mushroom-blue-light-pattern.jpg",
+        "sha256": "7a37ed5f97c0ea6bfb2748533e113bc4b633f428a2994871527eaee9c0c44585"
+      }
+    ]
+  },
+  {
+    "name": "bearssl-0.6",
+    "archive_url": "https://bearssl.org/bearssl-0.6.tar.gz",
+    "files": [
+      {
+        "source": "LICENSE.txt",
+        "target": "peer_crypto/LICENSE.txt",
+        "sha256": "771bf18c8633ea69ec9b07d2e604c4b99b7bef41b0f5ce6385d24df4448f61ca"
+      },
+      {
+        "source": "inc/bearssl.h",
+        "target": "peer_crypto/inc/bearssl.h",
+        "sha256": "5e73cb64005a5efd5082932bb9b7a3301a748969841c45d7f61123006e9ca5fe"
+      },
+      {
+        "source": "inc/bearssl_aead.h",
+        "target": "peer_crypto/inc/bearssl_aead.h",
+        "sha256": "9d90afbc65535335517c028817ac0704af6b58971f2c262a65eb26e0b4099201"
+      },
+      {
+        "source": "inc/bearssl_block.h",
+        "target": "peer_crypto/inc/bearssl_block.h",
+        "sha256": "a00b4a48c42c824f2ec4ee775672df9cec86ad455b08cb8ae7eb8c89e63d082a"
+      },
+      {
+        "source": "inc/bearssl_ec.h",
+        "target": "peer_crypto/inc/bearssl_ec.h",
+        "sha256": "3ee566b317361828cce70a96ce22d34d865b8dea73e65de55a6f511076bab766"
+      },
+      {
+        "source": "inc/bearssl_hash.h",
+        "target": "peer_crypto/inc/bearssl_hash.h",
+        "sha256": "adfe3039fe48962c7fd74a1031f6d9dde951fb12a6acdae65a39f4d8537d2ef9"
+      },
+      {
+        "source": "inc/bearssl_hmac.h",
+        "target": "peer_crypto/inc/bearssl_hmac.h",
+        "sha256": "a40c14a7a71d5b4fa21f8485d7ad3975d3a37b9cd8b9f72cd0fa032af8105614"
+      },
+      {
+        "source": "inc/bearssl_kdf.h",
+        "target": "peer_crypto/inc/bearssl_kdf.h",
+        "sha256": "dee68113a97743febd0fee22d545c9548d81a6448e5b28311fa8ce384ee48bd8"
+      },
+      {
+        "source": "inc/bearssl_pem.h",
+        "target": "peer_crypto/inc/bearssl_pem.h",
+        "sha256": "ef36260e8568e5927178e92c2aab849be71bc07414c01baeb1d12a3a51a82c3e"
+      },
+      {
+        "source": "inc/bearssl_prf.h",
+        "target": "peer_crypto/inc/bearssl_prf.h",
+        "sha256": "0162e674d6c49425bfa0e8e9c79b3d850530e7928288930284fb7ac940a12b17"
+      },
+      {
+        "source": "inc/bearssl_rand.h",
+        "target": "peer_crypto/inc/bearssl_rand.h",
+        "sha256": "968335e8a2957e5bf64cb0b6b1f916e53bc330e8c66d5f2d2f658f415a56dd44"
+      },
+      {
+        "source": "inc/bearssl_rsa.h",
+        "target": "peer_crypto/inc/bearssl_rsa.h",
+        "sha256": "1d9538cb78269cd02ca9ec118f67930ba88730eece4427f973fda2cb7122f9ff"
+      },
+      {
+        "source": "inc/bearssl_ssl.h",
+        "target": "peer_crypto/inc/bearssl_ssl.h",
+        "sha256": "52ea66d52eac903661865d99a05b5621e743a4acb227d7faf154bb5ce1ea48f3"
+      },
+      {
+        "source": "inc/bearssl_x509.h",
+        "target": "peer_crypto/inc/bearssl_x509.h",
+        "sha256": "92a1674630209ee2a35d078990f7d8a1bf98753b4ec97db9aa9c288f7c294ab1"
+      },
+      {
+        "source": "src/config.h",
+        "target": "peer_crypto/src/config.h",
+        "sha256": "785d0cea25a7bbcb2b6d32e096072ac00b12f4d0b4819aa95ca28816a0e484d0"
+      },
+      {
+        "source": "src/inner.h",
+        "target": "peer_crypto/src/inner.h",
+        "sha256": "05a4c5b30599a00deda2648fbb842c07eb783bc5a62589ba90c3fada36ad732a"
+      },
+      {
+        "source": "src/settings.c",
+        "target": "peer_crypto/src/settings.c",
+        "sha256": "ec2bb487fb0c4207f3f11cf1eeeb22e1ef541dac2c02975903f67d82f4e0a520"
+      },
+      {
+        "source": "src/aead/ccm.c",
+        "target": "peer_crypto/src/aead/ccm.c",
+        "sha256": "8d01f56e1542cb3962d54da514685aac0926789d7b4ee0d034ed78a6297d8542"
+      },
+      {
+        "source": "src/aead/eax.c",
+        "target": "peer_crypto/src/aead/eax.c",
+        "sha256": "ac06dacf3229c9a83f1caaae409451e5958c9b10d5b5c9efb48c4b2af97e74ee"
+      },
+      {
+        "source": "src/aead/gcm.c",
+        "target": "peer_crypto/src/aead/gcm.c",
+        "sha256": "1bea4df57ed57cdcd3dc2a44e7dbbe5866ccf045e0722fb68a2801dffa2f640f"
+      },
+      {
+        "source": "src/codec/ccopy.c",
+        "target": "peer_crypto/src/codec/ccopy.c",
+        "sha256": "5163871149faa35a4ba026a915743065238fc94cc4312f02867a4f50ff2631f8"
+      },
+      {
+        "source": "src/codec/dec16be.c",
+        "target": "peer_crypto/src/codec/dec16be.c",
+        "sha256": "5538c3181136c61fde4118d90c90a8c40e4e77b59d2bd338ecad53c54715e564"
+      },
+      {
+        "source": "src/codec/dec16le.c",
+        "target": "peer_crypto/src/codec/dec16le.c",
+        "sha256": "fd20817fb65a30cf0c7a443360104e8aba0252a4b31ff6b0b3e91fc5dd6e354e"
+      },
+      {
+        "source": "src/codec/dec32be.c",
+        "target": "peer_crypto/src/codec/dec32be.c",
+        "sha256": "ebd7bf469655a9e4de4b3d1d01d4c54f19117def3e3b918242629c150979bd9c"
+      },
+      {
+        "source": "src/codec/dec32le.c",
+        "target": "peer_crypto/src/codec/dec32le.c",
+        "sha256": "fb45ce9e370d72c495dfbb08267e2fd32dcf5215c28df5d2db24f842b2d2d43a"
+      },
+      {
+        "source": "src/codec/dec64be.c",
+        "target": "peer_crypto/src/codec/dec64be.c",
+        "sha256": "7197b141800ed2748550c274d2539147a1fd0ce50f25b848dd7bf41c5a9d826e"
+      },
+      {
+        "source": "src/codec/dec64le.c",
+        "target": "peer_crypto/src/codec/dec64le.c",
+        "sha256": "4cce8fda962a1fd18176d7a52d69e0c269502e401f1c68d79b7fcb5ac9cd3409"
+      },
+      {
+        "source": "src/codec/enc16be.c",
+        "target": "peer_crypto/src/codec/enc16be.c",
+        "sha256": "868a5407b71a065f4cb9e7551637830135205abf60f0381993cfa6555593135d"
+      },
+      {
+        "source": "src/codec/enc16le.c",
+        "target": "peer_crypto/src/codec/enc16le.c",
+        "sha256": "2543412d0f934156d4fd3d718148dbca54a4e09c58d0207474e1242dfe6160b6"
+      },
+      {
+        "source": "src/codec/enc32be.c",
+        "target": "peer_crypto/src/codec/enc32be.c",
+        "sha256": "8090b5bd6959586e769814e9d3698ac1c454e31ee4dfd5a2b2eb95a805063ae4"
+      },
+      {
+        "source": "src/codec/enc32le.c",
+        "target": "peer_crypto/src/codec/enc32le.c",
+        "sha256": "7faa71643fc74570fd4c550974a075ec05485a0b3805cbdc826d662cb347e79b"
+      },
+      {
+        "source": "src/codec/enc64be.c",
+        "target": "peer_crypto/src/codec/enc64be.c",
+        "sha256": "a80ad043abcdee0f156c04add94819a1b25a27d58d71d5bcc19ebb5cc24143a3"
+      },
+      {
+        "source": "src/codec/enc64le.c",
+        "target": "peer_crypto/src/codec/enc64le.c",
+        "sha256": "404faa50058d1da349810bd6d8035f5e1258d4b601b4cb7b98d81250a97942f5"
+      },
+      {
+        "source": "src/codec/pemdec.c",
+        "target": "peer_crypto/src/codec/pemdec.c",
+        "sha256": "78f4b3edddcd415a52ff0087f88b665de00852478191a0830f0a9748d7a0f5cc"
+      },
+      {
+        "source": "src/codec/pemenc.c",
+        "target": "peer_crypto/src/codec/pemenc.c",
+        "sha256": "4893f8ce2f39868fa5c68302ae790f11436f567604be04210165992ead6964ff"
+      },
+      {
+        "source": "src/ec/ecdsa_atr.c",
+        "target": "peer_crypto/src/ec/ecdsa_atr.c",
+        "sha256": "08497b6e6c543ce2f39f5a7c5194cd7a583b5334d3c9ac49a59bb07b2c68f018"
+      },
+      {
+        "source": "src/ec/ecdsa_default_sign_asn1.c",
+        "target": "peer_crypto/src/ec/ecdsa_default_sign_asn1.c",
+        "sha256": "3e88127e655f6080373840dcc0e5b2792ba38850dcb46f847c93232c8aa43d22"
+      },
+      {
+        "source": "src/ec/ecdsa_default_sign_raw.c",
+        "target": "peer_crypto/src/ec/ecdsa_default_sign_raw.c",
+        "sha256": "4075233b9ce169c51f6ef7a2daeb6c69b31f47c0a5c93d04954b2038045642c9"
+      },
+      {
+        "source": "src/ec/ecdsa_default_vrfy_asn1.c",
+        "target": "peer_crypto/src/ec/ecdsa_default_vrfy_asn1.c",
+        "sha256": "7c93ba15f1e6dbe857dfec6ff32fb9c7563e7d72d583be2624a47eabafbd2dd0"
+      },
+      {
+        "source": "src/ec/ecdsa_default_vrfy_raw.c",
+        "target": "peer_crypto/src/ec/ecdsa_default_vrfy_raw.c",
+        "sha256": "8c9adb387e121df1d6b3f6c315bfcf5d54dc3c006976782c560015e559303fa3"
+      },
+      {
+        "source": "src/ec/ecdsa_i15_bits.c",
+        "target": "peer_crypto/src/ec/ecdsa_i15_bits.c",
+        "sha256": "2b98875912d76fafb73da660cfb80fb3775e3551b95bc5b502f590ee74054f79"
+      },
+      {
+        "source": "src/ec/ecdsa_i15_sign_asn1.c",
+        "target": "peer_crypto/src/ec/ecdsa_i15_sign_asn1.c",
+        "sha256": "548638bef4c3f0ea09979b7afdbd17078a87e79acaf35d15ba1a47843dd88ba6"
+      },
+      {
+        "source": "src/ec/ecdsa_i15_sign_raw.c",
+        "target": "peer_crypto/src/ec/ecdsa_i15_sign_raw.c",
+        "sha256": "89eb793a507e5c5186320a14456e703bc3bf2dbd2860446743eba2a608511c5e"
+      },
+      {
+        "source": "src/ec/ecdsa_i15_vrfy_asn1.c",
+        "target": "peer_crypto/src/ec/ecdsa_i15_vrfy_asn1.c",
+        "sha256": "1978f778083b1a1d5666e39bd300c49ce96c5de2d3f155398b05056f5bc96125"
+      },
+      {
+        "source": "src/ec/ecdsa_i15_vrfy_raw.c",
+        "target": "peer_crypto/src/ec/ecdsa_i15_vrfy_raw.c",
+        "sha256": "f49e72f8122cac1061dfdc9bf5c109a1f4be17acce577ab7c8d216a45a62bd1a"
+      },
+      {
+        "source": "src/ec/ecdsa_i31_bits.c",
+        "target": "peer_crypto/src/ec/ecdsa_i31_bits.c",
+        "sha256": "5913bbb45341b94fcf523c72c5505e180a9e60036cbfcc904abb37caf8c7003c"
+      },
+      {
+        "source": "src/ec/ecdsa_i31_sign_asn1.c",
+        "target": "peer_crypto/src/ec/ecdsa_i31_sign_asn1.c",
+        "sha256": "40e6acfd919f06d7bb393525f5528900bd1d73172bd2f42672a7f5ad6662c0a9"
+      },
+      {
+        "source": "src/ec/ecdsa_i31_sign_raw.c",
+        "target": "peer_crypto/src/ec/ecdsa_i31_sign_raw.c",
+        "sha256": "5dc1ad3c98172c7dab7d0cc4255d4ad3b2819ee7bb38479f7114233df8f9dfeb"
+      },
+      {
+        "source": "src/ec/ecdsa_i31_vrfy_asn1.c",
+        "target": "peer_crypto/src/ec/ecdsa_i31_vrfy_asn1.c",
+        "sha256": "44b68c0bb9faa78de3cdd7dda9a4ee8c45640d9953450eb339114ae9ed1b5494"
+      },
+      {
+        "source": "src/ec/ecdsa_i31_vrfy_raw.c",
+        "target": "peer_crypto/src/ec/ecdsa_i31_vrfy_raw.c",
+        "sha256": "cd927f4a3d4c417fcf8418e7be1ff4c28c4f32b749581c9841ad1c8f8fe2bc20"
+      },
+      {
+        "source": "src/ec/ecdsa_rta.c",
+        "target": "peer_crypto/src/ec/ecdsa_rta.c",
+        "sha256": "22411934a14c6e9bfbfe97a028157f67e317a8684be49cf9de4df23f30454d84"
+      },
+      {
+        "source": "src/ec/ec_all_m15.c",
+        "target": "peer_crypto/src/ec/ec_all_m15.c",
+        "sha256": "220c5a78b563c020384eac97757fc8845cfb8fed296fbeae6565f88579e39533"
+      },
+      {
+        "source": "src/ec/ec_all_m31.c",
+        "target": "peer_crypto/src/ec/ec_all_m31.c",
+        "sha256": "4e4a0cacecc54e4ae39c9700dc41f146364af1dcf63d44901b87140870a5d562"
+      },
+      {
+        "source": "src/ec/ec_c25519_i15.c",
+        "target": "peer_crypto/src/ec/ec_c25519_i15.c",
+        "sha256": "5b10cb2ca24812ce9b499b7d951e97d7212e53974ff69acefff56d6b4caad7d4"
+      },
+      {
+        "source": "src/ec/ec_c25519_i31.c",
+        "target": "peer_crypto/src/ec/ec_c25519_i31.c",
+        "sha256": "2bf3f6ec2447e5de8b4ca788fdb61afec6533a0f0a2c93def97ed33cd8dae014"
+      },
+      {
+        "source": "src/ec/ec_c25519_m15.c",
+        "target": "peer_crypto/src/ec/ec_c25519_m15.c",
+        "sha256": "1cad1e8ec560cf5e27c8b64f1c80ac944f5839b6014702e62af4cd24b6cba3b2"
+      },
+      {
+        "source": "src/ec/ec_c25519_m31.c",
+        "target": "peer_crypto/src/ec/ec_c25519_m31.c",
+        "sha256": "4464d0071c554bb60a78c561497ec685b74e54b68848b074c2db9ec9b7cde92f"
+      },
+      {
+        "source": "src/ec/ec_curve25519.c",
+        "target": "peer_crypto/src/ec/ec_curve25519.c",
+        "sha256": "bd29f0b5750397a713ac967419e3c70877a3ca4e00a7721578a951480b282581"
+      },
+      {
+        "source": "src/ec/ec_default.c",
+        "target": "peer_crypto/src/ec/ec_default.c",
+        "sha256": "cf4cc1c8d0c2e84cd71f484d4fc0670f9a3428720475585c47bb745b9e45fb90"
+      },
+      {
+        "source": "src/ec/ec_keygen.c",
+        "target": "peer_crypto/src/ec/ec_keygen.c",
+        "sha256": "df7558f603b4bf461ed08401064f62d27e6078eda6498c21fa3371ffd597e1dd"
+      },
+      {
+        "source": "src/ec/ec_p256_m15.c",
+        "target": "peer_crypto/src/ec/ec_p256_m15.c",
+        "sha256": "50b72af254fd5d898dc4f1dd2d82d87a6453eec6fcc182b6eaf696dbd70c5d26"
+      },
+      {
+        "source": "src/ec/ec_p256_m31.c",
+        "target": "peer_crypto/src/ec/ec_p256_m31.c",
+        "sha256": "eb48f849dab1338a755a167113b0d75795b50b5802318e37c3dddefecca193c2"
+      },
+      {
+        "source": "src/ec/ec_prime_i15.c",
+        "target": "peer_crypto/src/ec/ec_prime_i15.c",
+        "sha256": "4339fd6cc8a291107e10403bf105d7af94b1412fe06289003230dd6bebeda93b"
+      },
+      {
+        "source": "src/ec/ec_prime_i31.c",
+        "target": "peer_crypto/src/ec/ec_prime_i31.c",
+        "sha256": "2fbdc4b6c97efee814e22e35e881b84ebc7b43f91f06d08425072b69f1f38032"
+      },
+      {
+        "source": "src/ec/ec_pubkey.c",
+        "target": "peer_crypto/src/ec/ec_pubkey.c",
+        "sha256": "ca262076095b77560622a0458d705043709899996472c82ff57b914adbb89aa4"
+      },
+      {
+        "source": "src/ec/ec_secp256r1.c",
+        "target": "peer_crypto/src/ec/ec_secp256r1.c",
+        "sha256": "0f32c1c8f0f85b9ef544eb92139d175848d394ad608d640a34be2b98d2779906"
+      },
+      {
+        "source": "src/ec/ec_secp384r1.c",
+        "target": "peer_crypto/src/ec/ec_secp384r1.c",
+        "sha256": "b77f73eef6d35cf22c19af04fef4716db014e5d540d1d35ec3115e2486c866c1"
+      },
+      {
+        "source": "src/ec/ec_secp521r1.c",
+        "target": "peer_crypto/src/ec/ec_secp521r1.c",
+        "sha256": "3c742e21eb986d900ec34e7f64e676c1c94a5b84a47eb09e7ff88e17028a4dda"
+      },
+      {
+        "source": "src/hash/dig_oid.c",
+        "target": "peer_crypto/src/hash/dig_oid.c",
+        "sha256": "5e1ab3cb28b1b8bc838021ef6ee03d215e91a7232b4af0eb4845654c026a2402"
+      },
+      {
+        "source": "src/hash/dig_size.c",
+        "target": "peer_crypto/src/hash/dig_size.c",
+        "sha256": "7325302fb4f0de56ec2a6c9b5b5e470c0cae884e07d20da437005f4471051bd2"
+      },
+      {
+        "source": "src/hash/ghash_ctmul.c",
+        "target": "peer_crypto/src/hash/ghash_ctmul.c",
+        "sha256": "b8d49da3cadf9c93140b82c66736c9861664919b206f6e013d37ce201aabf9d1"
+      },
+      {
+        "source": "src/hash/ghash_ctmul32.c",
+        "target": "peer_crypto/src/hash/ghash_ctmul32.c",
+        "sha256": "06d2862b8b5cc24f9322ca9cb8f53f71c3628457c130514e70144af7209d58c3"
+      },
+      {
+        "source": "src/hash/ghash_ctmul64.c",
+        "target": "peer_crypto/src/hash/ghash_ctmul64.c",
+        "sha256": "a5a5986e621de05735fdfd257fd39f313400ff53631d575232c230d3184bc4b9"
+      },
+      {
+        "source": "src/hash/ghash_pclmul.c",
+        "target": "peer_crypto/src/hash/ghash_pclmul.c",
+        "sha256": "3d7e2458ca4cfd9a8a1612dc56334b08b20d5b7ebc660ef60df715a2f5c75a8b"
+      },
+      {
+        "source": "src/hash/ghash_pwr8.c",
+        "target": "peer_crypto/src/hash/ghash_pwr8.c",
+        "sha256": "382d457eedfbba3aea5e6a6964c842114ed7cdca7f2198e8ec269f0567553bde"
+      },
+      {
+        "source": "src/hash/md5.c",
+        "target": "peer_crypto/src/hash/md5.c",
+        "sha256": "f5000426ffef7d696027f7ddc558822fef2d280bedf8bce73b8295a1d0fdd39e"
+      },
+      {
+        "source": "src/hash/md5sha1.c",
+        "target": "peer_crypto/src/hash/md5sha1.c",
+        "sha256": "2f327162cd200b3801e20759544f168c14d541dce650d66021e22202f0b56885"
+      },
+      {
+        "source": "src/hash/mgf1.c",
+        "target": "peer_crypto/src/hash/mgf1.c",
+        "sha256": "0069974c8081d6f42e644e89cd47bda74450240ac48e2820bea376875c0bbda2"
+      },
+      {
+        "source": "src/hash/multihash.c",
+        "target": "peer_crypto/src/hash/multihash.c",
+        "sha256": "7e82f09627a08fa57312587e1324b66876ccdef1cbe08271738b7bbcf9b1c5fc"
+      },
+      {
+        "source": "src/hash/sha1.c",
+        "target": "peer_crypto/src/hash/sha1.c",
+        "sha256": "42393b67d65319ba384120b49e1ad102aa5cc59cd9fdbaf2ed69b33d6f96826a"
+      },
+      {
+        "source": "src/hash/sha2big.c",
+        "target": "peer_crypto/src/hash/sha2big.c",
+        "sha256": "96c2210689e0fa3725ceb6eb562feee81d5658d1371bf65d184d71b257c90329"
+      },
+      {
+        "source": "src/hash/sha2small.c",
+        "target": "peer_crypto/src/hash/sha2small.c",
+        "sha256": "9e54f88610a5cc3adc92ab5a91cd21989695566d792a439c84ff176e5c6c0b0f"
+      },
+      {
+        "source": "src/int/i15_add.c",
+        "target": "peer_crypto/src/int/i15_add.c",
+        "sha256": "d9622baeeb48b437fcbda5a120d3e61f5ffe4ab2d7795a43d6a05cabdcd308e3"
+      },
+      {
+        "source": "src/int/i15_bitlen.c",
+        "target": "peer_crypto/src/int/i15_bitlen.c",
+        "sha256": "d000c1ed549e3bf7c45eb7522ce90969d057d2d4b36191bc6ce406f1d8de0d92"
+      },
+      {
+        "source": "src/int/i15_decmod.c",
+        "target": "peer_crypto/src/int/i15_decmod.c",
+        "sha256": "9561b86c5c925fdc834d75a6eb989b2dd2002cb78f166a4ebba81fae70c85b7a"
+      },
+      {
+        "source": "src/int/i15_decode.c",
+        "target": "peer_crypto/src/int/i15_decode.c",
+        "sha256": "8a2d644bde9ce3d42ae22831ce7ce3e0bee15bd5fe19e65b8d4d95a9c925a115"
+      },
+      {
+        "source": "src/int/i15_decred.c",
+        "target": "peer_crypto/src/int/i15_decred.c",
+        "sha256": "b753dde82fa57d28da015d9609af97f71d9670cca95ad9614a1b9fefa44927f8"
+      },
+      {
+        "source": "src/int/i15_encode.c",
+        "target": "peer_crypto/src/int/i15_encode.c",
+        "sha256": "57d1c9ee6f9ec673721e720c6a4e7483933180fcaf9706b6e350ad109a446402"
+      },
+      {
+        "source": "src/int/i15_fmont.c",
+        "target": "peer_crypto/src/int/i15_fmont.c",
+        "sha256": "57f31b0d23a9d913c15dd263630993c79ba7fd21dac4e13d11b761f7eae6555c"
+      },
+      {
+        "source": "src/int/i15_iszero.c",
+        "target": "peer_crypto/src/int/i15_iszero.c",
+        "sha256": "56a5acdba3a070e9decfaa4132d3a0a6b6b476fe1de7a15f7f572fdd46ef2426"
+      },
+      {
+        "source": "src/int/i15_moddiv.c",
+        "target": "peer_crypto/src/int/i15_moddiv.c",
+        "sha256": "5272302657bed53bb30dfa682e4e3609145d8623cd494910aa4a017be00c1d4a"
+      },
+      {
+        "source": "src/int/i15_modpow.c",
+        "target": "peer_crypto/src/int/i15_modpow.c",
+        "sha256": "cd4340238c702d36886cfd6997821b86d14115cb10eca2b42ff16ae9ab6ca74e"
+      },
+      {
+        "source": "src/int/i15_modpow2.c",
+        "target": "peer_crypto/src/int/i15_modpow2.c",
+        "sha256": "f02c166cf9661f86a6ad8f93d828fd9d5f22d9133c2454ade95fd21905946baf"
+      },
+      {
+        "source": "src/int/i15_montmul.c",
+        "target": "peer_crypto/src/int/i15_montmul.c",
+        "sha256": "e608a92982a3fae7c591533567e7db9c885a51a6d5040721290cec474a288c48"
+      },
+      {
+        "source": "src/int/i15_mulacc.c",
+        "target": "peer_crypto/src/int/i15_mulacc.c",
+        "sha256": "cf5aad17d0ae60f8184df2d34bf0a89cca38054d294002d2d05c49ccf45da5d5"
+      },
+      {
+        "source": "src/int/i15_muladd.c",
+        "target": "peer_crypto/src/int/i15_muladd.c",
+        "sha256": "035f6498473f538bfb2f75bf5283fe49daae4f2519895998e49401249943f9a4"
+      },
+      {
+        "source": "src/int/i15_ninv15.c",
+        "target": "peer_crypto/src/int/i15_ninv15.c",
+        "sha256": "839475b185a2b474f4724798e2f3fc3be93b18be89d54336ad9eb834cce38359"
+      },
+      {
+        "source": "src/int/i15_reduce.c",
+        "target": "peer_crypto/src/int/i15_reduce.c",
+        "sha256": "dc3ea9df64f5ba1d3bfb063c3de2475a8015a8d86422e5097ff9752f3694f500"
+      },
+      {
+        "source": "src/int/i15_rshift.c",
+        "target": "peer_crypto/src/int/i15_rshift.c",
+        "sha256": "c43b1c37ad0743daea922e8e73de1066d1680964ed90f0638750daccf2880c4a"
+      },
+      {
+        "source": "src/int/i15_sub.c",
+        "target": "peer_crypto/src/int/i15_sub.c",
+        "sha256": "a7dc1290759fd58744a571164ffe847880d00dfc93dd1a5b7692fbcabe7ec634"
+      },
+      {
+        "source": "src/int/i15_tmont.c",
+        "target": "peer_crypto/src/int/i15_tmont.c",
+        "sha256": "1ec90e8c8097361e81df68d3c4362dc821588b07d4dba1d81dcb5ed792596db6"
+      },
+      {
+        "source": "src/int/i31_add.c",
+        "target": "peer_crypto/src/int/i31_add.c",
+        "sha256": "d8b364d686757e2ea87e900930f84cc1ed6991e67ee454c3c4edbede745762dc"
+      },
+      {
+        "source": "src/int/i31_bitlen.c",
+        "target": "peer_crypto/src/int/i31_bitlen.c",
+        "sha256": "c0bb679941783edf36ef941e11258ffa9261255ec1095e916f3b43c87b28a044"
+      },
+      {
+        "source": "src/int/i31_decmod.c",
+        "target": "peer_crypto/src/int/i31_decmod.c",
+        "sha256": "654e982c3fefbd874effb816646159f08340291c4805df9a28aba29f1c8eb12c"
+      },
+      {
+        "source": "src/int/i31_decode.c",
+        "target": "peer_crypto/src/int/i31_decode.c",
+        "sha256": "93690aeb61b5986c2bed451e6fb9dadd893b7caf132d21dd10d980ae6c47eb92"
+      },
+      {
+        "source": "src/int/i31_decred.c",
+        "target": "peer_crypto/src/int/i31_decred.c",
+        "sha256": "99ccf4b5c0d7c88ae4f233801ba6e4ce7363bf58d8d3eed0f4693f0a70dacb4a"
+      },
+      {
+        "source": "src/int/i31_encode.c",
+        "target": "peer_crypto/src/int/i31_encode.c",
+        "sha256": "4235d5bb38695e8296603682c84a1b1959fd3e6a44fe9d26f6c1e320c110f923"
+      },
+      {
+        "source": "src/int/i31_fmont.c",
+        "target": "peer_crypto/src/int/i31_fmont.c",
+        "sha256": "2d327ab832882c41ebd7be305883e48d7b7c1ddc25a84ae1894914ec7429201d"
+      },
+      {
+        "source": "src/int/i31_iszero.c",
+        "target": "peer_crypto/src/int/i31_iszero.c",
+        "sha256": "a479041e88dfc813e1560442b31c4e6a4b1f40ce1c0c50335a52dfd5205c47f2"
+      },
+      {
+        "source": "src/int/i31_moddiv.c",
+        "target": "peer_crypto/src/int/i31_moddiv.c",
+        "sha256": "e930db501f7c400ed036e2e9054216afc8c4d4bb0701563e97520f96dea3131b"
+      },
+      {
+        "source": "src/int/i31_modpow.c",
+        "target": "peer_crypto/src/int/i31_modpow.c",
+        "sha256": "484c22d19397cda93be1b349683a3128e5f51fb8fb408ddc6a7bbdf96ee53993"
+      },
+      {
+        "source": "src/int/i31_modpow2.c",
+        "target": "peer_crypto/src/int/i31_modpow2.c",
+        "sha256": "9f1996dc8e0fbeee66d9535a44d4f89836848206cac44cee01db52191e79c008"
+      },
+      {
+        "source": "src/int/i31_montmul.c",
+        "target": "peer_crypto/src/int/i31_montmul.c",
+        "sha256": "c2a8a366679fc13ce77e207f11f627d3f1e6cae2b57610215774eb5c5058064e"
+      },
+      {
+        "source": "src/int/i31_mulacc.c",
+        "target": "peer_crypto/src/int/i31_mulacc.c",
+        "sha256": "f08baed7329c5fd66d5c2272ea977e697c8ea16daf8e08c6d85cd94ed9d43171"
+      },
+      {
+        "source": "src/int/i31_muladd.c",
+        "target": "peer_crypto/src/int/i31_muladd.c",
+        "sha256": "243f4587f7eb443e2844d7e3ccd7b5177187a7c4d1707344d085599ba28fe192"
+      },
+      {
+        "source": "src/int/i31_ninv31.c",
+        "target": "peer_crypto/src/int/i31_ninv31.c",
+        "sha256": "6e8cb090af5052252253597338b7b1c3b5f1c34a31b7b9668cfb512b9c5854eb"
+      },
+      {
+        "source": "src/int/i31_reduce.c",
+        "target": "peer_crypto/src/int/i31_reduce.c",
+        "sha256": "7dab79ac842ef8fbf45441a1453e2661049b2166dd76e220dffade5621cdea27"
+      },
+      {
+        "source": "src/int/i31_rshift.c",
+        "target": "peer_crypto/src/int/i31_rshift.c",
+        "sha256": "0e9b7fbbd45c6ed7d4647cbd84afa9a8ff51d3c3b7033e8c103de630c17b1ef0"
+      },
+      {
+        "source": "src/int/i31_sub.c",
+        "target": "peer_crypto/src/int/i31_sub.c",
+        "sha256": "08e82e7fbb042081b6b37e882f05e4611e8c9502f0acb19234520a6f8b8e22c8"
+      },
+      {
+        "source": "src/int/i31_tmont.c",
+        "target": "peer_crypto/src/int/i31_tmont.c",
+        "sha256": "a16cd1f0b8a1658b6db2b4ea3d6423dab0da9294ce2a146fa7bc46de5dd84798"
+      },
+      {
+        "source": "src/int/i32_add.c",
+        "target": "peer_crypto/src/int/i32_add.c",
+        "sha256": "ba680690c89f57fec2fdb5b3f92a78f8d035897fda50011ac36647d11b0ee151"
+      },
+      {
+        "source": "src/int/i32_bitlen.c",
+        "target": "peer_crypto/src/int/i32_bitlen.c",
+        "sha256": "f2d18fbd97f735d0da884b9908edf4cc58f7ea87eb185bbb12b8ee3e6e2e94b5"
+      },
+      {
+        "source": "src/int/i32_decmod.c",
+        "target": "peer_crypto/src/int/i32_decmod.c",
+        "sha256": "ae0ef8b6461a6199f6a3d53e29224604fa9bd32601e8bdb2f5ee235fc11e81ce"
+      },
+      {
+        "source": "src/int/i32_decode.c",
+        "target": "peer_crypto/src/int/i32_decode.c",
+        "sha256": "43694e124f07cc3392495f301b49b9e43ba3738fa05944fab0ae91e3abaedc5a"
+      },
+      {
+        "source": "src/int/i32_decred.c",
+        "target": "peer_crypto/src/int/i32_decred.c",
+        "sha256": "9f3e9486191b8bb78726f82de08621f7a1f63c37aa411eb9553e6e255386417f"
+      },
+      {
+        "source": "src/int/i32_div32.c",
+        "target": "peer_crypto/src/int/i32_div32.c",
+        "sha256": "f0ade1999953e879c5cdb2ae66fd00438d09cab3099ed1143288cbeaaad40295"
+      },
+      {
+        "source": "src/int/i32_encode.c",
+        "target": "peer_crypto/src/int/i32_encode.c",
+        "sha256": "65916e4206e7f07ce9ecf68fe70b5371d9f4ab26111ca82ac116c70bf836633e"
+      },
+      {
+        "source": "src/int/i32_fmont.c",
+        "target": "peer_crypto/src/int/i32_fmont.c",
+        "sha256": "718d33ccaf1f2804ac15acc983dbbb2222b3b7c0c321177cfff019c32870d6d9"
+      },
+      {
+        "source": "src/int/i32_iszero.c",
+        "target": "peer_crypto/src/int/i32_iszero.c",
+        "sha256": "9005c1c37437dd984b1a3353edd10bafd2a3f6efbf03f57475286e99dcadc77c"
+      },
+      {
+        "source": "src/int/i32_modpow.c",
+        "target": "peer_crypto/src/int/i32_modpow.c",
+        "sha256": "d139cf23974678c8d51ea9bb37ed676ec05bf59d6d04c5e82006f6d1a92c5938"
+      },
+      {
+        "source": "src/int/i32_montmul.c",
+        "target": "peer_crypto/src/int/i32_montmul.c",
+        "sha256": "142985637bb5b09278301b7aa31efaae9a3cfd4a477a43869ec36d6e08c0e328"
+      },
+      {
+        "source": "src/int/i32_mulacc.c",
+        "target": "peer_crypto/src/int/i32_mulacc.c",
+        "sha256": "3eaa8f29af2d79383f7e6b3f0946a89642d7e6c4fa63d6eae52c932608d7d4ec"
+      },
+      {
+        "source": "src/int/i32_muladd.c",
+        "target": "peer_crypto/src/int/i32_muladd.c",
+        "sha256": "ebc8df327b21cfeedd2e1c6728d067cf750dac2ec22f128950aee38ec72a1ac2"
+      },
+      {
+        "source": "src/int/i32_ninv32.c",
+        "target": "peer_crypto/src/int/i32_ninv32.c",
+        "sha256": "82361c3719c5d332758414e0a81bad4d698f201f3031ae54e8a3a368e7fa121c"
+      },
+      {
+        "source": "src/int/i32_reduce.c",
+        "target": "peer_crypto/src/int/i32_reduce.c",
+        "sha256": "5b648ea7d7ec726d1b65edfa170ad110df81ab6980e4fb49aa82cfc7030e56ad"
+      },
+      {
+        "source": "src/int/i32_sub.c",
+        "target": "peer_crypto/src/int/i32_sub.c",
+        "sha256": "0a4fff2a30a8a5c0f26a1d57c91465140fc53ac9cd9d5981fe88ec1edc55058c"
+      },
+      {
+        "source": "src/int/i32_tmont.c",
+        "target": "peer_crypto/src/int/i32_tmont.c",
+        "sha256": "e84dd358405be475382098a82f18df9b70282c9db35cf3fce96a305bb5493e7c"
+      },
+      {
+        "source": "src/int/i62_modpow2.c",
+        "target": "peer_crypto/src/int/i62_modpow2.c",
+        "sha256": "7046d9aef6a7ddb8872709cd6ae36556aff0635f1ecde05b895ae56cd6513af1"
+      },
+      {
+        "source": "src/kdf/hkdf.c",
+        "target": "peer_crypto/src/kdf/hkdf.c",
+        "sha256": "2903e85873a2bf8b4e5f2493919b42bc5603c7aada8e3dc0a634ee6b9f731dcf"
+      },
+      {
+        "source": "src/mac/hmac.c",
+        "target": "peer_crypto/src/mac/hmac.c",
+        "sha256": "2c10c0e19dbfc168acd8493e555b0fdbcca37491cde049007d62bdae6f9ef4ee"
+      },
+      {
+        "source": "src/mac/hmac_ct.c",
+        "target": "peer_crypto/src/mac/hmac_ct.c",
+        "sha256": "3b2e644f1f96e8f46a9751de8de230464c401fcd2d0eee3fc7b79c51eaff87e4"
+      },
+      {
+        "source": "src/rand/aesctr_drbg.c",
+        "target": "peer_crypto/src/rand/aesctr_drbg.c",
+        "sha256": "2d8ed941124d675554a0404b1ef952428a31f52d715868758e7416afc3cef29d"
+      },
+      {
+        "source": "src/rand/hmac_drbg.c",
+        "target": "peer_crypto/src/rand/hmac_drbg.c",
+        "sha256": "f2e1974ee32a591ec8ca4b9194d8ec4fd624549ef688f233bef79634a86bea1b"
+      },
+      {
+        "source": "src/rand/sysrng.c",
+        "target": "peer_crypto/src/rand/sysrng.c",
+        "sha256": "36288b132bc66b60a410d5a6d839bfcc18f6006dd5fbbd6d720cf27948e12f6d"
+      },
+      {
+        "source": "src/rsa/rsa_default_keygen.c",
+        "target": "peer_crypto/src/rsa/rsa_default_keygen.c",
+        "sha256": "ec2f6c87e83ff0b5cf158b81d0e007b7303aad60320eb4a09d2273bf94200d46"
+      },
+      {
+        "source": "src/rsa/rsa_default_modulus.c",
+        "target": "peer_crypto/src/rsa/rsa_default_modulus.c",
+        "sha256": "fa4fc34e8dc3e864dc57a258c28e87996329f443ef967f3636a106fa1186e9f6"
+      },
+      {
+        "source": "src/rsa/rsa_default_oaep_decrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_default_oaep_decrypt.c",
+        "sha256": "518e34e096e62637b1d72725c08ca913b836a4f5d453a164d041e33642839bbe"
+      },
+      {
+        "source": "src/rsa/rsa_default_oaep_encrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_default_oaep_encrypt.c",
+        "sha256": "cbbfe9be31a6580d900495fc3e6cf6c84be037fd7e0dfdccaa307254d6c9c851"
+      },
+      {
+        "source": "src/rsa/rsa_default_pkcs1_sign.c",
+        "target": "peer_crypto/src/rsa/rsa_default_pkcs1_sign.c",
+        "sha256": "4cb80c4b8797e9d2065843a10b626feb0b15735cd10d91ca5aaa0b6088e2e1e8"
+      },
+      {
+        "source": "src/rsa/rsa_default_pkcs1_vrfy.c",
+        "target": "peer_crypto/src/rsa/rsa_default_pkcs1_vrfy.c",
+        "sha256": "4b58a2b84ec9c201b54a086abb0a2714a7cc62de49e8044821145606c609537f"
+      },
+      {
+        "source": "src/rsa/rsa_default_priv.c",
+        "target": "peer_crypto/src/rsa/rsa_default_priv.c",
+        "sha256": "51b7b93788a9d1a767892f8440e6ac5976dbc84a2733f13ae6b5123d768b68c7"
+      },
+      {
+        "source": "src/rsa/rsa_default_privexp.c",
+        "target": "peer_crypto/src/rsa/rsa_default_privexp.c",
+        "sha256": "1600e44930bdd25a306e1bb49721854d4e869913efdbcfeb29d57fab60f18053"
+      },
+      {
+        "source": "src/rsa/rsa_default_pub.c",
+        "target": "peer_crypto/src/rsa/rsa_default_pub.c",
+        "sha256": "b70920484b3697c740b168913b839fd192b5914003c65a72c0cd401e52033c53"
+      },
+      {
+        "source": "src/rsa/rsa_default_pubexp.c",
+        "target": "peer_crypto/src/rsa/rsa_default_pubexp.c",
+        "sha256": "8a55e8c289780416329b07770edf5bc35cb67d91abec4dcf6ffa76555a3b0e75"
+      },
+      {
+        "source": "src/rsa/rsa_i15_keygen.c",
+        "target": "peer_crypto/src/rsa/rsa_i15_keygen.c",
+        "sha256": "747b7d32d8fa67fa0b436f758b36fde9365788b618f3292471732cf5888cb306"
+      },
+      {
+        "source": "src/rsa/rsa_i15_modulus.c",
+        "target": "peer_crypto/src/rsa/rsa_i15_modulus.c",
+        "sha256": "f700ff2116b21eddaaaf31acf1f4138bf88c877a1b853e50e555c43dc3cc3cfc"
+      },
+      {
+        "source": "src/rsa/rsa_i15_oaep_decrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_i15_oaep_decrypt.c",
+        "sha256": "2fae938e16190a320c357d0bdacbe7c48c60c57fcba0c3da15e8b12cda5ef894"
+      },
+      {
+        "source": "src/rsa/rsa_i15_oaep_encrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_i15_oaep_encrypt.c",
+        "sha256": "f3791981970aab7de3e203343d2f89d112e3108216c15c086f7a8a84c849987b"
+      },
+      {
+        "source": "src/rsa/rsa_i15_pkcs1_sign.c",
+        "target": "peer_crypto/src/rsa/rsa_i15_pkcs1_sign.c",
+        "sha256": "7a902de6441e52a8348113fb2b81bf9a599700c40e21db9fad1797838ff77256"
+      },
+      {
+        "source": "src/rsa/rsa_i15_pkcs1_vrfy.c",
+        "target": "peer_crypto/src/rsa/rsa_i15_pkcs1_vrfy.c",
+        "sha256": "ea7de91cf4c3622a855784040b804f7c9f9626cbdde1850d9bc73b01ce71db9c"
+      },
+      {
+        "source": "src/rsa/rsa_i15_priv.c",
+        "target": "peer_crypto/src/rsa/rsa_i15_priv.c",
+        "sha256": "9aef0de027f5a08d7540eb4fee8ee441c0c09ad55d22c06203e859e67a2e282e"
+      },
+      {
+        "source": "src/rsa/rsa_i15_privexp.c",
+        "target": "peer_crypto/src/rsa/rsa_i15_privexp.c",
+        "sha256": "f2e7a80d4dc600e0551ea94ce7dec0c6dbe05b1d109be203d3073bbfa115823b"
+      },
+      {
+        "source": "src/rsa/rsa_i15_pub.c",
+        "target": "peer_crypto/src/rsa/rsa_i15_pub.c",
+        "sha256": "15c33ff90a74ab2228b9ebfb29518aa821f04b04431a435271f4a76d402cc02c"
+      },
+      {
+        "source": "src/rsa/rsa_i15_pubexp.c",
+        "target": "peer_crypto/src/rsa/rsa_i15_pubexp.c",
+        "sha256": "c965305b3a6a411da59b005f1db39abaee1b2240c458895508e41d2d65e0da1f"
+      },
+      {
+        "source": "src/rsa/rsa_i31_keygen.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_keygen.c",
+        "sha256": "fdb5b83951a22ef304c7fb423498885eb40da70ab72c06d530438c544f842e2c"
+      },
+      {
+        "source": "src/rsa/rsa_i31_keygen_inner.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_keygen_inner.c",
+        "sha256": "ce3c96fb4fb54b2f7eb1e4c49e8f6971595d568d92bf64cd6ffd670b86559d60"
+      },
+      {
+        "source": "src/rsa/rsa_i31_modulus.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_modulus.c",
+        "sha256": "99184158df7eaa81f172419dd66d99fdc1d7cede4069d70018a13139044c4733"
+      },
+      {
+        "source": "src/rsa/rsa_i31_oaep_decrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_oaep_decrypt.c",
+        "sha256": "e351a1f650d5db0543ab4583e44ff1a6faf1906ee515caa87fc3e18dcf37b271"
+      },
+      {
+        "source": "src/rsa/rsa_i31_oaep_encrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_oaep_encrypt.c",
+        "sha256": "21033ca7923a6dafd99c12a2b79822532c6786a17696fb9f513fc4b5a62153a7"
+      },
+      {
+        "source": "src/rsa/rsa_i31_pkcs1_sign.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_pkcs1_sign.c",
+        "sha256": "a8e9ba4bfef79e84554197e4f004258cb77f64319a86f4b14abeb901a495af00"
+      },
+      {
+        "source": "src/rsa/rsa_i31_pkcs1_vrfy.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_pkcs1_vrfy.c",
+        "sha256": "aafe58a796d9388652b7d86aa09453b789f98c7d5a1e0ebb0b2a18677ccd8677"
+      },
+      {
+        "source": "src/rsa/rsa_i31_priv.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_priv.c",
+        "sha256": "f4755814fc081deaaba6ba84000cd04558018da71e718df438c85b65572a595a"
+      },
+      {
+        "source": "src/rsa/rsa_i31_privexp.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_privexp.c",
+        "sha256": "1657f4c3da61cbd56d5f49b0e9229b4486dc2752636d3873f88ecf872cc28f60"
+      },
+      {
+        "source": "src/rsa/rsa_i31_pub.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_pub.c",
+        "sha256": "e6514c5c4eba7068a7e6655717d18a20ac8f19524501120ac117d8a859542631"
+      },
+      {
+        "source": "src/rsa/rsa_i31_pubexp.c",
+        "target": "peer_crypto/src/rsa/rsa_i31_pubexp.c",
+        "sha256": "be699532eee4b5db042496a38b1714782a040b173bbd93486a62428365fe4a5c"
+      },
+      {
+        "source": "src/rsa/rsa_i32_oaep_decrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_i32_oaep_decrypt.c",
+        "sha256": "7b4a7f55095c404389f0119b690b225ab7c208b7208bab0ddc5b7e77026b0f58"
+      },
+      {
+        "source": "src/rsa/rsa_i32_oaep_encrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_i32_oaep_encrypt.c",
+        "sha256": "d00cf905450fd202f2a612268ab34b6d2164ff9e22473c6c298e86a9ad2119b3"
+      },
+      {
+        "source": "src/rsa/rsa_i32_pkcs1_sign.c",
+        "target": "peer_crypto/src/rsa/rsa_i32_pkcs1_sign.c",
+        "sha256": "448939ce7ccfed5e43bfe3a7dea6e6fb33d04044e2c387a0fafcfa15a06866b5"
+      },
+      {
+        "source": "src/rsa/rsa_i32_pkcs1_vrfy.c",
+        "target": "peer_crypto/src/rsa/rsa_i32_pkcs1_vrfy.c",
+        "sha256": "72846cfe89f52de05942df8e62189ad4eefd3f0e1299064f093bd40bc26d3ad5"
+      },
+      {
+        "source": "src/rsa/rsa_i32_priv.c",
+        "target": "peer_crypto/src/rsa/rsa_i32_priv.c",
+        "sha256": "d3b73db703e42f7f41d817335c76e6da78374cf73cb13c53753fe33abc0326bf"
+      },
+      {
+        "source": "src/rsa/rsa_i32_pub.c",
+        "target": "peer_crypto/src/rsa/rsa_i32_pub.c",
+        "sha256": "225f2b802877cd51695d11be1fd73d2cbf8b5dc2e817116f169693800bcf52cd"
+      },
+      {
+        "source": "src/rsa/rsa_i62_keygen.c",
+        "target": "peer_crypto/src/rsa/rsa_i62_keygen.c",
+        "sha256": "05548a8c8795251e202b25cfeb87ac6653c92f18b6d48b7656c68919eda3a2e5"
+      },
+      {
+        "source": "src/rsa/rsa_i62_oaep_decrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_i62_oaep_decrypt.c",
+        "sha256": "5e8b8112b96646bb3ad59f8607e8a0b61624e59284680c7247cd6bea5477b86c"
+      },
+      {
+        "source": "src/rsa/rsa_i62_oaep_encrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_i62_oaep_encrypt.c",
+        "sha256": "6bc7e3bca5cbcc6415b1d748925fb7d6939a9ffc45623b9a2385d4a1b026ea45"
+      },
+      {
+        "source": "src/rsa/rsa_i62_pkcs1_sign.c",
+        "target": "peer_crypto/src/rsa/rsa_i62_pkcs1_sign.c",
+        "sha256": "0de0049a6e39b3c24a1c2e7080e55010ad050bd9937fad024a8317e7a69ec4dc"
+      },
+      {
+        "source": "src/rsa/rsa_i62_pkcs1_vrfy.c",
+        "target": "peer_crypto/src/rsa/rsa_i62_pkcs1_vrfy.c",
+        "sha256": "ac6811076649db7dfabdf030dce7a263cf8f34040b67695b563f42b69ef325b4"
+      },
+      {
+        "source": "src/rsa/rsa_i62_priv.c",
+        "target": "peer_crypto/src/rsa/rsa_i62_priv.c",
+        "sha256": "7d8799f8fdf5b0f6ae482b859015ce4f710587a78d19c81d40e8ccd37965ef5a"
+      },
+      {
+        "source": "src/rsa/rsa_i62_pub.c",
+        "target": "peer_crypto/src/rsa/rsa_i62_pub.c",
+        "sha256": "e57925057f8ce794f05efc01b6433b64dcec4ff800c0e00ee16123e2b120e648"
+      },
+      {
+        "source": "src/rsa/rsa_oaep_pad.c",
+        "target": "peer_crypto/src/rsa/rsa_oaep_pad.c",
+        "sha256": "44b7c6c4a9c8be3b7c98db4d8e01510d47bf838dd9ea56e502f85d8589df7566"
+      },
+      {
+        "source": "src/rsa/rsa_oaep_unpad.c",
+        "target": "peer_crypto/src/rsa/rsa_oaep_unpad.c",
+        "sha256": "4830ae1000c131e2d2100b5339a8284bbb46bf396ba524c50f37d038ec4efb55"
+      },
+      {
+        "source": "src/rsa/rsa_pkcs1_sig_pad.c",
+        "target": "peer_crypto/src/rsa/rsa_pkcs1_sig_pad.c",
+        "sha256": "0b1ea86930f5454def4370667a30deb31f577e13287e85a95d5c483290b98eb6"
+      },
+      {
+        "source": "src/rsa/rsa_pkcs1_sig_unpad.c",
+        "target": "peer_crypto/src/rsa/rsa_pkcs1_sig_unpad.c",
+        "sha256": "405dbf4ddc2ee3d91d370634be0a860f25b8c468069a9770b0acfd1d80d6d0a3"
+      },
+      {
+        "source": "src/rsa/rsa_ssl_decrypt.c",
+        "target": "peer_crypto/src/rsa/rsa_ssl_decrypt.c",
+        "sha256": "4b1683b1a82ce083faeda1c54bc5acfae50cf0bb72beaa7c279b1b9488e8f10c"
+      },
+      {
+        "source": "src/ssl/prf.c",
+        "target": "peer_crypto/src/ssl/prf.c",
+        "sha256": "867437aef0117f3eb785047e7bb9c6da4596998c97ed7e1ad775adabf2534981"
+      },
+      {
+        "source": "src/ssl/prf_md5sha1.c",
+        "target": "peer_crypto/src/ssl/prf_md5sha1.c",
+        "sha256": "f268a2aa82be8084e67c27bd16ae7186c81280065e31b16ef5c9e3f346d6d84b"
+      },
+      {
+        "source": "src/ssl/prf_sha256.c",
+        "target": "peer_crypto/src/ssl/prf_sha256.c",
+        "sha256": "c3fa51027b7f6cb5485edc92e8c8900e52e477a4322eb0ddeb543f02e70c33f1"
+      },
+      {
+        "source": "src/ssl/prf_sha384.c",
+        "target": "peer_crypto/src/ssl/prf_sha384.c",
+        "sha256": "932cc53ed0c3ac55580aeadf833a7f70cbd10e4be4ad6c68c10b21f59d03ba6c"
+      },
+      {
+        "source": "src/ssl/ssl_ccert_single_ec.c",
+        "target": "peer_crypto/src/ssl/ssl_ccert_single_ec.c",
+        "sha256": "acba85d45b909698a5c2d38a4c02b11098f2241502c5bbd17bd7ce0c93ec22e5"
+      },
+      {
+        "source": "src/ssl/ssl_ccert_single_rsa.c",
+        "target": "peer_crypto/src/ssl/ssl_ccert_single_rsa.c",
+        "sha256": "ef9c407df4edbd6a29eec0107c5dcf1e6a9badca03a79cbebfc7391dedd8eebc"
+      },
+      {
+        "source": "src/ssl/ssl_client.c",
+        "target": "peer_crypto/src/ssl/ssl_client.c",
+        "sha256": "b68e9b6fbe4abbd1a7fbf7c46bc424fa9ad29088ff03a238323712cd72fb6e64"
+      },
+      {
+        "source": "src/ssl/ssl_client_default_rsapub.c",
+        "target": "peer_crypto/src/ssl/ssl_client_default_rsapub.c",
+        "sha256": "391949702c1f5e6d42016e287f8b3a815d37710fbd0e34e98a6556a44b343b5e"
+      },
+      {
+        "source": "src/ssl/ssl_client_full.c",
+        "target": "peer_crypto/src/ssl/ssl_client_full.c",
+        "sha256": "a978e286257b3f029d591fb38df0665d0ff2539fb63f3597538ea299ee199b74"
+      },
+      {
+        "source": "src/ssl/ssl_engine.c",
+        "target": "peer_crypto/src/ssl/ssl_engine.c",
+        "sha256": "b4ea4424c2915b3c019cbbc50523641bb14239d5fd166c300c3c034dc3a76013"
+      },
+      {
+        "source": "src/ssl/ssl_engine_default_aescbc.c",
+        "target": "peer_crypto/src/ssl/ssl_engine_default_aescbc.c",
+        "sha256": "e27f7606efecb88b2d1f76931649ffcb6cf752e0a996a074e7a218445f855cf5"
+      },
+      {
+        "source": "src/ssl/ssl_engine_default_aesccm.c",
+        "target": "peer_crypto/src/ssl/ssl_engine_default_aesccm.c",
+        "sha256": "cf8f205787bbcead0919a1cfa97a645a1204f6a57fd1560b9427edbd1937ffcc"
+      },
+      {
+        "source": "src/ssl/ssl_engine_default_aesgcm.c",
+        "target": "peer_crypto/src/ssl/ssl_engine_default_aesgcm.c",
+        "sha256": "771396f5ff6316d2934ba9fb2a2febd3aae2fbab5c88886b2bb5a692e7c7d24d"
+      },
+      {
+        "source": "src/ssl/ssl_engine_default_chapol.c",
+        "target": "peer_crypto/src/ssl/ssl_engine_default_chapol.c",
+        "sha256": "a12cd9d1ba1f6771d5dae0cbab963b7f19052df094509c5e6f67a26d725c0377"
+      },
+      {
+        "source": "src/ssl/ssl_engine_default_descbc.c",
+        "target": "peer_crypto/src/ssl/ssl_engine_default_descbc.c",
+        "sha256": "a4a3fa87189d0262e899c16a5b63d01fe5ccf0cc2d4a43bb33df4e166156a7f3"
+      },
+      {
+        "source": "src/ssl/ssl_engine_default_ec.c",
+        "target": "peer_crypto/src/ssl/ssl_engine_default_ec.c",
+        "sha256": "83d4311815fa5a060aca0e64efeb635a76f03436bc49733ea43d6563dbf14e89"
+      },
+      {
+        "source": "src/ssl/ssl_engine_default_ecdsa.c",
+        "target": "peer_crypto/src/ssl/ssl_engine_default_ecdsa.c",
+        "sha256": "bc1c616d697ae52bafc15b3d0bbc6280ba2641e52e8fa575565b87f055abf849"
+      },
+      {
+        "source": "src/ssl/ssl_engine_default_rsavrfy.c",
+        "target": "peer_crypto/src/ssl/ssl_engine_default_rsavrfy.c",
+        "sha256": "2f91481f578810cef824369f10cc9dcfb3a835dac7e1fa58cf4c05999129ca9b"
+      },
+      {
+        "source": "src/ssl/ssl_hashes.c",
+        "target": "peer_crypto/src/ssl/ssl_hashes.c",
+        "sha256": "aefee06efef4ce44bc8d02e67b449157e04c7c230dab9a07857d188142415c2f"
+      },
+      {
+        "source": "src/ssl/ssl_hs_client.c",
+        "target": "peer_crypto/src/ssl/ssl_hs_client.c",
+        "sha256": "bd72590912b493ae9d80ef20e5bcc320952500327ef42d1fd68595a9932f1920"
+      },
+      {
+        "source": "src/ssl/ssl_hs_server.c",
+        "target": "peer_crypto/src/ssl/ssl_hs_server.c",
+        "sha256": "717031c057386d09a3bdc8d81178568e54474d808904243a4ccc7fb11ef377b1"
+      },
+      {
+        "source": "src/ssl/ssl_io.c",
+        "target": "peer_crypto/src/ssl/ssl_io.c",
+        "sha256": "d5b6608001012a576bc596b494c4accd420c40d8398b2a1e42fe67606b798ad6"
+      },
+      {
+        "source": "src/ssl/ssl_keyexport.c",
+        "target": "peer_crypto/src/ssl/ssl_keyexport.c",
+        "sha256": "22ec930836b4b2de449727627d37543911c6b387711bf5ea68c84c6a6182f613"
+      },
+      {
+        "source": "src/ssl/ssl_lru.c",
+        "target": "peer_crypto/src/ssl/ssl_lru.c",
+        "sha256": "569183d9dfe689cd6fdd9d0cd3e324df6438b43240042e2d79518f11c8b8d1d2"
+      },
+      {
+        "source": "src/ssl/ssl_rec_cbc.c",
+        "target": "peer_crypto/src/ssl/ssl_rec_cbc.c",
+        "sha256": "c2717551ba558b0e5c1e18b4cbef666e4dff29f0296ba864274744891a296198"
+      },
+      {
+        "source": "src/ssl/ssl_rec_ccm.c",
+        "target": "peer_crypto/src/ssl/ssl_rec_ccm.c",
+        "sha256": "7ee9e5c8f1138dd2b2400366509b73926e629600e6d2fd25e614f37b679913e6"
+      },
+      {
+        "source": "src/ssl/ssl_rec_chapol.c",
+        "target": "peer_crypto/src/ssl/ssl_rec_chapol.c",
+        "sha256": "b0504b12d0b0adeb5e4640c1965b867ee41d6ec05b2a89f3cc95cbbaeb91fd32"
+      },
+      {
+        "source": "src/ssl/ssl_rec_gcm.c",
+        "target": "peer_crypto/src/ssl/ssl_rec_gcm.c",
+        "sha256": "f46d2afb21e7f0e376c8c01ee7db3594031e45653c9e2549d69a8c9575757d34"
+      },
+      {
+        "source": "src/ssl/ssl_scert_single_ec.c",
+        "target": "peer_crypto/src/ssl/ssl_scert_single_ec.c",
+        "sha256": "6f7982da8d0513e9e22195742697ad08b027924a0660a0f9a8280bfd8b4b9de8"
+      },
+      {
+        "source": "src/ssl/ssl_scert_single_rsa.c",
+        "target": "peer_crypto/src/ssl/ssl_scert_single_rsa.c",
+        "sha256": "b71335bbfeee4e25ff420676939b352dea43c745f1d5b88cad05ceaf27176107"
+      },
+      {
+        "source": "src/ssl/ssl_server.c",
+        "target": "peer_crypto/src/ssl/ssl_server.c",
+        "sha256": "9b89543d9db38368e44f32dd77731bbd2e05ad08d8cd8a640cb5b8cac03ae0ed"
+      },
+      {
+        "source": "src/ssl/ssl_server_full_ec.c",
+        "target": "peer_crypto/src/ssl/ssl_server_full_ec.c",
+        "sha256": "cdcca2e0f959465ec5a4f42f823fc6fa8e6ab8de89b72fff2627114d8279b477"
+      },
+      {
+        "source": "src/ssl/ssl_server_full_rsa.c",
+        "target": "peer_crypto/src/ssl/ssl_server_full_rsa.c",
+        "sha256": "725c3f915f90606f6f08ee52a76c061a6fe0af96e24bb02ded781885ce42c781"
+      },
+      {
+        "source": "src/ssl/ssl_server_mine2c.c",
+        "target": "peer_crypto/src/ssl/ssl_server_mine2c.c",
+        "sha256": "218df8f0594c86f4418e270606e2827e08c89f1d779215c692ab82c8276f8c0f"
+      },
+      {
+        "source": "src/ssl/ssl_server_mine2g.c",
+        "target": "peer_crypto/src/ssl/ssl_server_mine2g.c",
+        "sha256": "c657ce3a13569b82d4760102683726a9643cacdf69193b7c1e3d857938e53b21"
+      },
+      {
+        "source": "src/ssl/ssl_server_minf2c.c",
+        "target": "peer_crypto/src/ssl/ssl_server_minf2c.c",
+        "sha256": "5da743396fd2e3fb16a0c55417e3ad0d44032b24dbc1d7d8f468284b10204478"
+      },
+      {
+        "source": "src/ssl/ssl_server_minf2g.c",
+        "target": "peer_crypto/src/ssl/ssl_server_minf2g.c",
+        "sha256": "e5bc109aaabd545f56b770868849a83ce2a1ba30742ca28ae2f7dc866ec4bb50"
+      },
+      {
+        "source": "src/ssl/ssl_server_minr2g.c",
+        "target": "peer_crypto/src/ssl/ssl_server_minr2g.c",
+        "sha256": "42187469ac4a048e98a19c8762ab70619fff1d02c8d6d4ca5354da38ca2f3c26"
+      },
+      {
+        "source": "src/ssl/ssl_server_minu2g.c",
+        "target": "peer_crypto/src/ssl/ssl_server_minu2g.c",
+        "sha256": "ff6969195c97aa8983b4a88cde670810834f433e967ea3b74d6a9d98c955dd60"
+      },
+      {
+        "source": "src/ssl/ssl_server_minv2g.c",
+        "target": "peer_crypto/src/ssl/ssl_server_minv2g.c",
+        "sha256": "4f95cf2a983bc6c552ee065f97e551c51e1a8ee2780cefbe7947ad3ae0b0df71"
+      },
+      {
+        "source": "src/symcipher/aes_big_cbcdec.c",
+        "target": "peer_crypto/src/symcipher/aes_big_cbcdec.c",
+        "sha256": "489a439bbc181165e76a798a77ca7faded91554d3049969b853f72099bca9d21"
+      },
+      {
+        "source": "src/symcipher/aes_big_cbcenc.c",
+        "target": "peer_crypto/src/symcipher/aes_big_cbcenc.c",
+        "sha256": "39872fefa8e1552a375de0240a99bb1383017781abcbf55ddc46dd4067648a99"
+      },
+      {
+        "source": "src/symcipher/aes_big_ctr.c",
+        "target": "peer_crypto/src/symcipher/aes_big_ctr.c",
+        "sha256": "322e88528f64344b9aed7b1acf7bc74c7cabb750b576ec89ef6d49545a321442"
+      },
+      {
+        "source": "src/symcipher/aes_big_ctrcbc.c",
+        "target": "peer_crypto/src/symcipher/aes_big_ctrcbc.c",
+        "sha256": "bf066e50ef5e5fe0421047710e81da10ea25ff0593e492b5b5620d79dc126e35"
+      },
+      {
+        "source": "src/symcipher/aes_big_dec.c",
+        "target": "peer_crypto/src/symcipher/aes_big_dec.c",
+        "sha256": "d1ff64ebefbf0dd9b37bd79e1667a2117abd670ed693b20adaa92b700d7f5c87"
+      },
+      {
+        "source": "src/symcipher/aes_big_enc.c",
+        "target": "peer_crypto/src/symcipher/aes_big_enc.c",
+        "sha256": "2a639cc0522d94d5a5edd450d069fbb9cd8ebab92e6aa9da305bf989f8d31854"
+      },
+      {
+        "source": "src/symcipher/aes_common.c",
+        "target": "peer_crypto/src/symcipher/aes_common.c",
+        "sha256": "a45a99f8f1d77308e4d5629bc8aceeac09f8984263a2e282d9e0bf8f54aaaa11"
+      },
+      {
+        "source": "src/symcipher/aes_ct.c",
+        "target": "peer_crypto/src/symcipher/aes_ct.c",
+        "sha256": "673c1c82e9a62ba349b806674249b62ed3116482f06f433f6ce71decd9413f0c"
+      },
+      {
+        "source": "src/symcipher/aes_ct64.c",
+        "target": "peer_crypto/src/symcipher/aes_ct64.c",
+        "sha256": "755144aacacfb0eb9434876661655d16b91caa4f54fa46351dc626a56d9048f1"
+      },
+      {
+        "source": "src/symcipher/aes_ct64_cbcdec.c",
+        "target": "peer_crypto/src/symcipher/aes_ct64_cbcdec.c",
+        "sha256": "58b6378ac6d3712bf4a9fcd52c986376393810ed10f9ecd9909bb9e322885559"
+      },
+      {
+        "source": "src/symcipher/aes_ct64_cbcenc.c",
+        "target": "peer_crypto/src/symcipher/aes_ct64_cbcenc.c",
+        "sha256": "424416a36533b4e0a0af26fa2fcb778b9d77a992c743f70857d9ec2dfd4e384e"
+      },
+      {
+        "source": "src/symcipher/aes_ct64_ctr.c",
+        "target": "peer_crypto/src/symcipher/aes_ct64_ctr.c",
+        "sha256": "713a6e5afafa06f9bd608d5552abba5d38f5790a7d58f2c397c9257904a2943f"
+      },
+      {
+        "source": "src/symcipher/aes_ct64_ctrcbc.c",
+        "target": "peer_crypto/src/symcipher/aes_ct64_ctrcbc.c",
+        "sha256": "88d1740993f7f89ae6b949e92b0d50f55f95941802a47dcfb18373ab2edb1598"
+      },
+      {
+        "source": "src/symcipher/aes_ct64_dec.c",
+        "target": "peer_crypto/src/symcipher/aes_ct64_dec.c",
+        "sha256": "0774524980e1d53496556771c328af4f8d3a0dd9274aaa963601c688cac9a142"
+      },
+      {
+        "source": "src/symcipher/aes_ct64_enc.c",
+        "target": "peer_crypto/src/symcipher/aes_ct64_enc.c",
+        "sha256": "3e2b380ddbc0f5d9bd3f8622d552e052a6361948ecc4077486a17273fa0148c4"
+      },
+      {
+        "source": "src/symcipher/aes_ct_cbcdec.c",
+        "target": "peer_crypto/src/symcipher/aes_ct_cbcdec.c",
+        "sha256": "dd0d74cfc3db5adce1fec4e089816f0fdea7692ee87e07cb4c984614ea7d17cc"
+      },
+      {
+        "source": "src/symcipher/aes_ct_cbcenc.c",
+        "target": "peer_crypto/src/symcipher/aes_ct_cbcenc.c",
+        "sha256": "04dbba4141bbc380ff183e5d80192ef9a30987968434b620c1c7c5176581dcef"
+      },
+      {
+        "source": "src/symcipher/aes_ct_ctr.c",
+        "target": "peer_crypto/src/symcipher/aes_ct_ctr.c",
+        "sha256": "24daa62d8b2da192b02b8b208be08d92d77ff7c4818953bcf6a2dd0069010654"
+      },
+      {
+        "source": "src/symcipher/aes_ct_ctrcbc.c",
+        "target": "peer_crypto/src/symcipher/aes_ct_ctrcbc.c",
+        "sha256": "5c804255741af0a1fa02acd8557e08be392bc6dff377fe86cfd81b59f4dc4e52"
+      },
+      {
+        "source": "src/symcipher/aes_ct_dec.c",
+        "target": "peer_crypto/src/symcipher/aes_ct_dec.c",
+        "sha256": "1b1f6c3aa363f119d88c7d5c2dab583a01d55dc3ee2226f08af9a0451cb7291b"
+      },
+      {
+        "source": "src/symcipher/aes_ct_enc.c",
+        "target": "peer_crypto/src/symcipher/aes_ct_enc.c",
+        "sha256": "71c32d29383af46ef103359210773f4f76c3529f8abc38c0d35b074dc10130bd"
+      },
+      {
+        "source": "src/symcipher/aes_pwr8.c",
+        "target": "peer_crypto/src/symcipher/aes_pwr8.c",
+        "sha256": "8f013acfd74c8366442659072a6ca0f91059563fa5f2bfef75067dffa1249b3b"
+      },
+      {
+        "source": "src/symcipher/aes_pwr8_cbcdec.c",
+        "target": "peer_crypto/src/symcipher/aes_pwr8_cbcdec.c",
+        "sha256": "bf93ea996936d0314892fee878851ce426003bc06230ce76a45ee7149b631be1"
+      },
+      {
+        "source": "src/symcipher/aes_pwr8_cbcenc.c",
+        "target": "peer_crypto/src/symcipher/aes_pwr8_cbcenc.c",
+        "sha256": "3bb0b733e91a69a27fec77cd5ab8ad799ff4e607e13326e750faf9bfd0d6ac2f"
+      },
+      {
+        "source": "src/symcipher/aes_pwr8_ctr.c",
+        "target": "peer_crypto/src/symcipher/aes_pwr8_ctr.c",
+        "sha256": "6cd8eb8484f5ccba8afbc09e2074d50296eba7c631a144811c0544e787d13e57"
+      },
+      {
+        "source": "src/symcipher/aes_pwr8_ctrcbc.c",
+        "target": "peer_crypto/src/symcipher/aes_pwr8_ctrcbc.c",
+        "sha256": "9d76b53a173a85731a7ebf5a6a7a27b6c5824cf46e0b8adce229b77ef95893f6"
+      },
+      {
+        "source": "src/symcipher/aes_small_cbcdec.c",
+        "target": "peer_crypto/src/symcipher/aes_small_cbcdec.c",
+        "sha256": "80a45c74f2db5df431c09d32154145c892a615d5fbc8bdb4735fd4acf0f3fd88"
+      },
+      {
+        "source": "src/symcipher/aes_small_cbcenc.c",
+        "target": "peer_crypto/src/symcipher/aes_small_cbcenc.c",
+        "sha256": "14e3021be1e61eb356d66c4e0094d221fff95f90ab11d81fbef24118e21d1fcc"
+      },
+      {
+        "source": "src/symcipher/aes_small_ctr.c",
+        "target": "peer_crypto/src/symcipher/aes_small_ctr.c",
+        "sha256": "7a998fe955c41cfd2436b5885f4f56069fe6a3b89da0d4e87c00816b681cb1e6"
+      },
+      {
+        "source": "src/symcipher/aes_small_ctrcbc.c",
+        "target": "peer_crypto/src/symcipher/aes_small_ctrcbc.c",
+        "sha256": "17abe7c3106b5ce3ee8f3986e70400f8a8ddf69afb447ae9d0f96222cd8f1ef9"
+      },
+      {
+        "source": "src/symcipher/aes_small_dec.c",
+        "target": "peer_crypto/src/symcipher/aes_small_dec.c",
+        "sha256": "9bf1307797cd2a34bc14776a71e5b517c3ab5f63add574382ba586835513d0f6"
+      },
+      {
+        "source": "src/symcipher/aes_small_enc.c",
+        "target": "peer_crypto/src/symcipher/aes_small_enc.c",
+        "sha256": "02f62e5057bbf2e84071d0e63a3e7c1302afc9887a42a14727007f1759c37f99"
+      },
+      {
+        "source": "src/symcipher/aes_x86ni.c",
+        "target": "peer_crypto/src/symcipher/aes_x86ni.c",
+        "sha256": "22d6a00145c86407752103e75f1b5a31defef8d0a9821192a6f0808e656d454a"
+      },
+      {
+        "source": "src/symcipher/aes_x86ni_cbcdec.c",
+        "target": "peer_crypto/src/symcipher/aes_x86ni_cbcdec.c",
+        "sha256": "a41763e7cb15efcf92dcd0e8f169c9d20f9ffc52d877a0345396f3bbc5b8ea17"
+      },
+      {
+        "source": "src/symcipher/aes_x86ni_cbcenc.c",
+        "target": "peer_crypto/src/symcipher/aes_x86ni_cbcenc.c",
+        "sha256": "12ff85ced0127dc9c9051d3a24f898eaed1f200b4a37dd806db6348d2c928b27"
+      },
+      {
+        "source": "src/symcipher/aes_x86ni_ctr.c",
+        "target": "peer_crypto/src/symcipher/aes_x86ni_ctr.c",
+        "sha256": "cbc622657b5663024591631592822b82605deea91704714e98584d7ad9456518"
+      },
+      {
+        "source": "src/symcipher/aes_x86ni_ctrcbc.c",
+        "target": "peer_crypto/src/symcipher/aes_x86ni_ctrcbc.c",
+        "sha256": "c0a04c0ea50fbc02d119e810451053628a6bc6152be4dde2636c56d812f63464"
+      },
+      {
+        "source": "src/symcipher/chacha20_ct.c",
+        "target": "peer_crypto/src/symcipher/chacha20_ct.c",
+        "sha256": "ec2c50c90741f565b75a9d24c2eb0ce2e41a65c5c67258f294942e6592d1b1bc"
+      },
+      {
+        "source": "src/symcipher/chacha20_sse2.c",
+        "target": "peer_crypto/src/symcipher/chacha20_sse2.c",
+        "sha256": "b20a96080a465eb79406a6ed12dfe520f0a08e50b81fc692f83da1e9ed712811"
+      },
+      {
+        "source": "src/symcipher/des_ct.c",
+        "target": "peer_crypto/src/symcipher/des_ct.c",
+        "sha256": "dd729da8cc3aa8266724f0d1a3d4bd7dd68d4906fbca3e8c9555a74b8897dac6"
+      },
+      {
+        "source": "src/symcipher/des_ct_cbcdec.c",
+        "target": "peer_crypto/src/symcipher/des_ct_cbcdec.c",
+        "sha256": "34087feb58ff81e2a5f2b34c0e3e32dafd834152a7e7b6187537c7098b4ec7ea"
+      },
+      {
+        "source": "src/symcipher/des_ct_cbcenc.c",
+        "target": "peer_crypto/src/symcipher/des_ct_cbcenc.c",
+        "sha256": "300ad665ed68edb945d0e3155d637257e3416b58e66ed781bd45728f0f74ceb6"
+      },
+      {
+        "source": "src/symcipher/des_support.c",
+        "target": "peer_crypto/src/symcipher/des_support.c",
+        "sha256": "ee6c335c1d3de96d7347ffe61a48d0ea9af25d8d473fa1f60592fff3c9f11d2d"
+      },
+      {
+        "source": "src/symcipher/des_tab.c",
+        "target": "peer_crypto/src/symcipher/des_tab.c",
+        "sha256": "b3c33ef51acb6c148485d7bbe8c5d653d8188f4ea567436fd7c371ae2f273269"
+      },
+      {
+        "source": "src/symcipher/des_tab_cbcdec.c",
+        "target": "peer_crypto/src/symcipher/des_tab_cbcdec.c",
+        "sha256": "b536d4e75e47b02def6c5ee7b341bff7ede5243398f51346a9f98ca89528db82"
+      },
+      {
+        "source": "src/symcipher/des_tab_cbcenc.c",
+        "target": "peer_crypto/src/symcipher/des_tab_cbcenc.c",
+        "sha256": "7e2c29c7b4444008f6bba75906c42f9dc7202a35138b754badb57338ef7b665f"
+      },
+      {
+        "source": "src/symcipher/poly1305_ctmul.c",
+        "target": "peer_crypto/src/symcipher/poly1305_ctmul.c",
+        "sha256": "f0b18538c97cda02b68d6eab02368e0a3be57e0c8ec642805013be498c22ee28"
+      },
+      {
+        "source": "src/symcipher/poly1305_ctmul32.c",
+        "target": "peer_crypto/src/symcipher/poly1305_ctmul32.c",
+        "sha256": "cc8cf1f0d5d34116d81ae31ae30d55ec72d1e53d70038cc6418f22cf27f06c51"
+      },
+      {
+        "source": "src/symcipher/poly1305_ctmulq.c",
+        "target": "peer_crypto/src/symcipher/poly1305_ctmulq.c",
+        "sha256": "79156b2d5e40d8cee5c5820be38d97e7ca40b477710828e536e8f65b613b9fe3"
+      },
+      {
+        "source": "src/symcipher/poly1305_i15.c",
+        "target": "peer_crypto/src/symcipher/poly1305_i15.c",
+        "sha256": "09cb3649245b4486e17f4ef98a1241d2813ee7734546ab023df9ef0391a444b8"
+      },
+      {
+        "source": "src/x509/asn1enc.c",
+        "target": "peer_crypto/src/x509/asn1enc.c",
+        "sha256": "5d0976acdfd4495a26f14c1fb0f54a1b25f780daaa685fcc6608591594707b6b"
+      },
+      {
+        "source": "src/x509/encode_ec_pk8der.c",
+        "target": "peer_crypto/src/x509/encode_ec_pk8der.c",
+        "sha256": "1d9553032741d7e06f8c1bb65cc4b3d0479375af57bcf1cd0e6e1ccbffad1003"
+      },
+      {
+        "source": "src/x509/encode_ec_rawder.c",
+        "target": "peer_crypto/src/x509/encode_ec_rawder.c",
+        "sha256": "3a66c96e0f4e0779c1a732e827ff709b6c10eca7fdfa05dbfdc3ee1b1a162920"
+      },
+      {
+        "source": "src/x509/encode_rsa_pk8der.c",
+        "target": "peer_crypto/src/x509/encode_rsa_pk8der.c",
+        "sha256": "5726e83690941b18e6962f3a60267791a6e4f8d173ae53313f39926b2c4fb889"
+      },
+      {
+        "source": "src/x509/encode_rsa_rawder.c",
+        "target": "peer_crypto/src/x509/encode_rsa_rawder.c",
+        "sha256": "ea0e5269e16cd7f6946801645a206b07ce430b5ef1bf1d2bc05423b06104dff8"
+      },
+      {
+        "source": "src/x509/skey_decoder.c",
+        "target": "peer_crypto/src/x509/skey_decoder.c",
+        "sha256": "477a4a85fdfe3a2ef1d34a69fae28fa193b7ea6041ef0ac8b2560cb81b7f27a4"
+      },
+      {
+        "source": "src/x509/x509_decoder.c",
+        "target": "peer_crypto/src/x509/x509_decoder.c",
+        "sha256": "8966a4f8c5efcdc3faab2848a50cceab9bc8a434f668dff5c9774eae4c4a579b"
+      },
+      {
+        "source": "src/x509/x509_knownkey.c",
+        "target": "peer_crypto/src/x509/x509_knownkey.c",
+        "sha256": "da6533ed5620ba56f46b1b7286ce98eb30cb7edaaaa5320c6b88a65e5a228562"
+      },
+      {
+        "source": "src/x509/x509_minimal.c",
+        "target": "peer_crypto/src/x509/x509_minimal.c",
+        "sha256": "f417f3a98517d466b588acd789525f7e0febd30dd0438407a45372e963fc99da"
+      },
+      {
+        "source": "src/x509/x509_minimal_full.c",
+        "target": "peer_crypto/src/x509/x509_minimal_full.c",
+        "sha256": "f222404b193da3f0022ec8cfd107820f7e96515bd3b6f1d5a94b019ded275d8f"
+      }
+    ]
+  },
+  {
+    "name": "miniz",
+    "archive_url": "https://codeload.github.com/richgel999/miniz/tar.gz/d10b03cc73475af673df40f06e5cefd1d5f940d9",
+    "files": [
+      {
+        "source": "ChangeLog.md",
+        "target": "peer_miniz/ChangeLog.md",
+        "sha256": "35063588bdc46851719c45aea02b1bdeb770b85527c9a017643c796b89ef7e0f"
+      },
+      {
+        "source": "miniz.c",
+        "target": "peer_miniz/miniz.c",
+        "sha256": "6a0314b68c9b804f33e27d89aa3144ef7724fd787043ba8c95d1b19be2d64afd"
+      },
+      {
+        "source": "miniz.h",
+        "target": "peer_miniz/miniz.h",
+        "sha256": "0c85210868066516ecc76a9c9cbf77c69bb085ade34ab78177bb3acaf8c1a6d7"
+      },
+      {
+        "source": "miniz_common.h",
+        "target": "peer_miniz/miniz_common.h",
+        "sha256": "fa5bf07d72efa51640f9d8ee11431fd2538e6218aea9e9328905edeb54187997"
+      },
+      {
+        "source": "miniz_tdef.h",
+        "target": "peer_miniz/miniz_tdef.h",
+        "sha256": "13574142e909c529c3c08bbd76be8ac23939370e08fdc9837e635b2e00b4883d"
+      },
+      {
+        "source": "miniz_tinfl.c",
+        "target": "peer_miniz/miniz_tinfl.c",
+        "sha256": "ced7aa650454250544a02f107fad4790c76924cce68d19e9496dcd25588e89b5"
+      },
+      {
+        "source": "miniz_tinfl.h",
+        "target": "peer_miniz/miniz_tinfl.h",
+        "sha256": "ef18f995b0151095a0e9ed718114bd03437c607b302ee979a9d371f157bacf8a"
+      },
+      {
+        "source": "miniz_zip.c",
+        "target": "peer_miniz/miniz_zip.c",
+        "sha256": "1ab94b269cd6021b006dac0fa78a42c73e1559676d086a16059fb98e21830606"
+      },
+      {
+        "source": "miniz_zip.h",
+        "target": "peer_miniz/miniz_zip.h",
+        "sha256": "eff19da6bcd7e127bb4447bf67a6093a6e589ee496fd251a444ec3b58c1d86f4"
+      },
+      {
+        "source": "readme.md",
+        "target": "peer_miniz/readme.md",
+        "sha256": "0f2f6bbd6a2344a03470c881926e87ef8c39dec8d9cca4969786adcf468a2679"
+      }
+    ]
+  }
+]

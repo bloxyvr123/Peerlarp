@@ -1,0 +1,25 @@
+{
+  "tag_name": "v1.0.477-4",
+  "html_url": "https://gitlab.com/darkkiritov/peerslop/-/releases/v1.0.477-4",
+  "description": "PeerSlop v1.0.477-4\nBy DarkLimbo. Installer version: 1.0.477.\n\n- Added a first-boot introduction with setup and recovery guidance.\n- Improved plugin loading on consoles where HDD startup timing caused plugins to be skipped.\n- Added offline USB updates, progress indicators, and automatic installation.\n- Added scrollable release notes.\n- Added installer UI visibility controls and button icons.\n- Added the local IP display and fixed passive FTP.\n- Fixed various UI and update issues.\n\nUse the included DashLaunch application for PeerSlop settings.\nKeep your original system backup outside the console.\n\nDirected and hardware-tested by DarkLimbo, with substantial AI assistance in coding, debugging, and documentation.\nBuilt on work by Grimdoomer, cOz, and other credited contributors.\nThis independent project is not supported or endorsed by the original contributors or Microsoft.\n",
+  "assets": [
+    {
+      "name": "PeerSlop-v1.0.477-4-Installer.zip",
+      "browser_download_url": "https://gitlab.com/darkkiritov/peerslop/-/raw/main/downloads/PeerSlop-v1.0.477-4-Installer.zip?inline=false",
+      "size": 307320159,
+      "digest": "sha256:a90d135b641f5dd509e379d7be794e21290a8c59aa76f170e9bc1a5598af0c87"
+    },
+    {
+      "name": "SoftmodData.zip",
+      "browser_download_url": "https://gitlab.com/darkkiritov/peerslop/-/raw/main/downloads/SoftmodData.zip?inline=false",
+      "size": 17437745,
+      "digest": "sha256:e0950286f179ca795448654a64f4eb1e4fa687b619dd026730591403b358760e"
+    },
+    {
+      "name": "PeerSlop-v1.0.477-4-UpdateInstaller.xex",
+      "browser_download_url": "https://gitlab.com/darkkiritov/peerslop/-/raw/main/downloads/PeerSlop-v1.0.477-4-UpdateInstaller.xex?inline=false",
+      "size": 1019904,
+      "digest": "sha256:e497173d76f9b1114cbc47a56958177e2ec7540635e1ffefb300de684cb046a2"
+    }
+  ]
+}
