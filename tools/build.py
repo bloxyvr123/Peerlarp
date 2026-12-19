@@ -29,9 +29,14 @@ def compile_components(sdk,tool):
  from prepare_dependencies import prepare
  prepare(stage)
  objects=OUT/'obj';objects.mkdir(exist_ok=True)
+ # The build pins the Jul12 Compiler Tech Preview headers. Some XDK installs do
+ # not have them; fall back to the stock XDK headers when that folder is absent.
+ jul12=sdk/'TechPreview/Jul12Compiler/include/xbox'
+ techprev=[jul12] if jul12.is_dir() else []
+ if not techprev:print('NOTE: Jul12 Compiler Tech Preview headers not found; using stock XDK headers only. Hardware testing is mandatory for the resulting binaries.')
  def compile_one(source,includes,defines=(),name=None):
   stem=name or source.relative_to(stage).as_posix().replace('/','_');obj=objects/(stem+'.obj')
-  run([sdk/'bin/win32/cl.exe','/nologo','/showIncludes','/c','/O1','/Gy','/GS-','/GF','/MT','/D_XBOX','/DXBOX','/DNDEBUG',*['/D'+d for d in defines],'/I'+str(sdk/'include/xbox'),'/I'+str(sdk/'TechPreview/Jul12Compiler/include/xbox'),*['/I'+str(p) for p in includes],'/Fo'+str(obj),source],stem)
+  run([sdk/'bin/win32/cl.exe','/nologo','/showIncludes','/c','/O1','/Gy','/GS-','/GF','/MT','/D_XBOX','/DXBOX','/DNDEBUG',*['/D'+d for d in defines],'/I'+str(sdk/'include/xbox'),*['/I'+str(p) for p in techprev],*['/I'+str(p) for p in includes],'/Fo'+str(obj),source],stem)
   return obj
  def project_objects(project,includes,defines=()):
   return [compile_one(project.parent/item.attrib['Include'].replace('\\','/'),includes,defines) for item in ET.parse(project).findall('.//m:ClCompile[@Include]',NS)]
@@ -47,7 +52,7 @@ def compile_components(sdk,tool):
   module=re.search(r'DLL name\s*:\s*(\S+)',headers).group(1)
   path=stage/'xkelib'/folder/(name+'21256.0.def');path.write_text(re.sub(r'^LIBRARY[^\n]*','LIBRARY '+module,path.read_text(),count=1))
   run([sdk/'bin/win32/lib.exe','/nologo','/machine:ppcbe','/def:'+str(path),'/out:'+str(OUT/(name+'.lib'))],name+'-imports')
- crypto=stage/'peer_crypto';inc=[stage/'crt_compat',crypto/'inc',crypto/'src',sdk/'TechPreview/Jul12Compiler/include/xbox',sdk/'include/xbox']
+ crypto=stage/'peer_crypto';inc=[stage/'crt_compat',crypto/'inc',crypto/'src',*techprev,sdk/'include/xbox']
  def crypto_compile(source):
   name='crypto_'+source.stem;obj=objects/(name+'.obj')
   run([sdk/'bin/win32/cl.exe','/nologo','/showIncludes','/c','/O1','/Os','/Oi','/MT','/GS-','/Gy','/TC','/D_XBOX','/Dinline=__inline','/DBR_USE_WIN32_RAND=0','/DBR_USE_WIN32_TIME=1',*['/I'+str(p) for p in inc],'/Fo'+str(obj),source],name)
@@ -55,7 +60,7 @@ def compile_components(sdk,tool):
  with ThreadPoolExecutor(max_workers=4) as pool:crypto_objects=list(pool.map(crypto_compile,sorted((crypto/'src').rglob('*.c'))))
  for name in ['miniz.c','miniz_tinfl.c','miniz_zip.c']:
   source=stage/'peer_miniz'/name;obj=objects/(name+'.obj')
-  run([sdk/'bin/win32/cl.exe','/nologo','/showIncludes','/c','/O1','/MT','/GS-','/Gy','/TC','/D_XBOX','/DMINIZ_NO_ARCHIVE_WRITING_APIS','/DMINIZ_NO_DEFLATE_APIS','/DMINIZ_NO_TIME','/I'+str(stage/'crt_compat'),'/I'+str(sdk/'TechPreview/Jul12Compiler/include/xbox'),'/I'+str(sdk/'include/xbox'),'/Fo'+str(obj),source],name)
+  run([sdk/'bin/win32/cl.exe','/nologo','/showIncludes','/c','/O1','/MT','/GS-','/Gy','/TC','/D_XBOX','/DMINIZ_NO_ARCHIVE_WRITING_APIS','/DMINIZ_NO_DEFLATE_APIS','/DMINIZ_NO_TIME','/I'+str(stage/'crt_compat'),*['/I'+str(p) for p in techprev],'/I'+str(sdk/'include/xbox'),'/Fo'+str(obj),source],name)
   crypto_objects.append(obj)
  rsp=OUT/'crypto.rsp';rsp.write_text('\n'.join('"'+str(p)+'"' for p in crypto_objects));run([sdk/'bin/win32/lib.exe','/nologo','/machine:ppcbe','/out:'+str(OUT/'peer_tls.lib'),'@'+str(rsp)],'crypto-library')
  runtime=project_objects(stage/'dll/launch.vcxproj',[stage/'xkelib',stage/'dll'])
