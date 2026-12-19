@@ -108,7 +108,7 @@ def package(components,pins,xexmenu=None):
  demo='Content/0000000000000000/5841122D/000D0000/DD774F20C36263F22AFD0A8B6FD742AC9E400B0A58';outer[demo]=(ROOT/'inputs'/PureWindowsPath(demo).name).read_bytes()
  outer.update({'BadUpdatePayload/SoftmodData.zip':data,'BadUpdatePayload/ChangeLog.txt':members['ChangeLog.txt'],'Licenses-and-Attribution.md':(ROOT/'Licenses-and-Attribution.md').read_bytes()})
  assert sha(outer['BadUpdatePayload/default.xex'])==pins['assets/bootstrap/default.xex']
- archive=OUT/('PeerSlop-'+TAG+'-Installer.zip');archive.write_bytes(zip_bytes(outer));shutil.copy2(components['UpdateInstaller.xex'],OUT/('PeerSlop-'+TAG+'-UpdateInstaller.xex'))
+ archive=OUT/('Peerlarp-'+TAG+'-Installer.zip');archive.write_bytes(zip_bytes(outer));shutil.copy2(components['UpdateInstaller.xex'],OUT/('Peerlarp-'+TAG+'-UpdateInstaller.xex'))
  with zipfile.ZipFile(archive) as z:assert z.testzip() is None;verify_payload(z.read('BadUpdatePayload/SoftmodData.zip'))
  optional=None
  if xexmenu:
@@ -116,7 +116,7 @@ def package(components,pins,xexmenu=None):
   if sha(xe)!=expected:raise ValueError('Optional XeXMenu content hash differs')
   extra=dict(outer);extra['Extras/Content/0000000000000000/C0DE9999/00080000/C0DE99990F586558']=xe
   extra['notices/XeXMenu-README.txt']=(ROOT/'notices/XeXMenu-README.txt').read_bytes()
-  optional=OUT/('PeerSlop-'+TAG+'-Installer-XeXMenu.zip');optional.write_bytes(zip_bytes(extra))
+  optional=OUT/('Peerlarp-'+TAG+'-Installer-XeXMenu.zip');optional.write_bytes(zip_bytes(extra))
   with zipfile.ZipFile(optional) as z:
    assert z.testzip() is None;assert sha(z.read('Extras/Content/0000000000000000/C0DE9999/00080000/C0DE99990F586558'))==expected
    for name,data in outer.items():assert z.read(name)==data,name

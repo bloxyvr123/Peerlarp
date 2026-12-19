@@ -9,6 +9,31 @@
 
 Requirements: Windows, Python 3.10+, `pip install -r requirements.txt`, a separately obtained Xbox 360 SDK, and XexTool.
 
+The build targets a specific XDK generation: it needs the **July 2012 Compiler Tech Preview**
+(`<SDK>\TechPreview\Jul12Compiler\include\xbox`) and links against the **21256-era** kernel/XAM
+exports (`tools/manifest` def files). Use that generation — not simply the newest XDK.
+
+## Building the Peerlarp release (checklist)
+
+1. On the Windows machine with the XDK, clone the fork and check out the branch with the
+   Peerlarp changes:
+   ```powershell
+   git clone https://github.com/bloxyvr123/Peerlarp.git
+   cd Peerlarp
+   git checkout claude/magical-maxwell-lg2tnu
+   ```
+2. `pip install -r requirements.txt` and make sure XexTool is available.
+3. Import the demo input (see below) from an existing upstream installer ZIP.
+4. Run the **full build** (compiles the fork's source changes). Do **not** use `--package-only`
+   for a Peerlarp release — that only repackages the upstream component binaries and would ship
+   none of the rebranding, Homebrew Extras, or intro changes.
+5. Run `python tools/audit_release.py`.
+6. **Hardware-test on a real console** before publishing. This touches NAND/boot; keep your
+   system backup.
+
+Outputs are named `Peerlarp-<tag>-Installer.zip`, `Peerlarp-<tag>-Installer-XeXMenu.zip`,
+`SoftmodData.zip`, and `Peerlarp-<tag>-UpdateInstaller.xex` (tag from `release.json`).
+
 > **Release packages.** The installable ZIPs (`downloads/*.zip`) are build outputs and are not
 > vendored in this repository. They are produced by the build below, or taken from a release.
 > The retained component binaries and `.xex` files under `assets/` and `downloads/` are kept.
@@ -25,7 +50,8 @@ Compile the runtime, DashLaunch UI and updater, then assemble the installer:
 python tools/build.py --sdk "C:\path\XDK" --xextool "C:\path\XexTool.exe"
 ```
 
-To assemble packages using the supplied tested component binaries:
+To assemble packages using the supplied tested component binaries (upstream binaries only —
+this does **not** include the Peerlarp source changes, so it is not a Peerlarp release build):
 
 ```powershell
 python tools/build.py --package-only

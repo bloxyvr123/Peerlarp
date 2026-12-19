@@ -22,7 +22,7 @@ def main():
    assert not any('/Recovery/' in n for n in nested.namelist())
    for n in names:
     if '/Recovery/' not in n and n!='softmod.manifest':assert nested.read(n)==z.read(n),n
- with zipfile.ZipFile(ROOT/'build'/('PeerSlop-'+release.TAG+'-Installer.zip')) as z:
+ with zipfile.ZipFile(ROOT/'build'/('Peerlarp-'+release.TAG+'-Installer.zip')) as z:
   assert z.testzip() is None
   assert release.sha(z.read('BadUpdatePayload/default.xex'))==pins['assets/bootstrap/default.xex']
   assert z.read('BadUpdatePayload/default.xex')!=z.read('BadUpdatePayload/SoftmodData.zip')
