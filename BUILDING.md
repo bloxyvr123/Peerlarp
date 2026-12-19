@@ -9,6 +9,10 @@
 
 Requirements: Windows, Python 3.10+, `pip install -r requirements.txt`, a separately obtained Xbox 360 SDK, and XexTool.
 
+> **Release packages.** The installable ZIPs (`downloads/*.zip`) are build outputs and are not
+> vendored in this repository. They are produced by the build below, or taken from a release.
+> The retained component binaries and `.xex` files under `assets/` and `downloads/` are kept.
+
 Import the pinned Rock Band Blitz demo from an existing installer ZIP:
 
 ```powershell

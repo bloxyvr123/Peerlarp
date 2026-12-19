@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 /dependencies/
 /.cache/
+
+# Release packages are not vendored in the fork; build per BUILDING.md
+# or obtain from a release. (Upstream tracked these via Git LFS.)
+/downloads/*.zip
