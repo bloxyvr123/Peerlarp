@@ -12,6 +12,9 @@ the new name on-console (see BUILDING.md).
   `HomebrewExtras\extras.ini`, generalizing the old single-entry XeXMenu Extras step.
 - Updated rebuildable UI display strings (first-boot intro, settings label, installer title)
   to read "Peerlarp". Functional paths and update-source strings left unchanged for accuracy.
+- Reworked the first-boot introduction for clarity: friendlier "Welcome to Peerlarp" title,
+  a dedicated Homebrew Extras page, clearer Sync-button recovery steps, and a plain-language
+  backup/anti-piracy note (9 pages; page indicator updates automatically).
 - Preserved all upstream licenses and attribution verbatim.
 
 # Peer Slop v1.0.477-4 (upstream baseline)
