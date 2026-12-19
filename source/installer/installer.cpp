@@ -927,9 +927,9 @@ VOID InstallerMain::SetTitleText(VOID)
 {
 	WCHAR titlTemp[128];
 #ifdef RELEASE_IS_BETA
-	wsprintfW(titlTemp, L"DashLaunch for Peer Slop V%d.%02d BETA", VER_MAJ, VER_MIN, VER_SVN);
+	wsprintfW(titlTemp, L"DashLaunch for Peerlarp V%d.%02d BETA", VER_MAJ, VER_MIN, VER_SVN);
 #else
-	wsprintfW(titlTemp, L"DashLaunch for Peer Slop V%d.%02d (%d)", VER_MAJ, VER_MIN, VER_SVN);
+	wsprintfW(titlTemp, L"DashLaunch for Peerlarp V%d.%02d (%d)", VER_MAJ, VER_MIN, VER_SVN);
 #endif
 	m_TitleText.SetText(titlTemp);
 }
@@ -990,7 +990,7 @@ VOID InstallerMain::UpdateHardware(VOID)
 	m_HwBoard.SetText(outTemp);
 	wsprintfW(outTemp, L"Flash: %s", Nand::GetInstance().GetFlashModelWchar());
 	m_HwFlash.SetText(outTemp);
-	wsprintfW(outTemp, L"Type: %s", L"Peer Slop");
+	wsprintfW(outTemp, L"Type: %s", L"Peerlarp");
 	m_HwType.SetText(outTemp);
 }
 

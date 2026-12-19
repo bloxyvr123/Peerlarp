@@ -1,4 +1,12 @@
-# Peer Slop — Licenses and Attribution
+# Peerlarp — Licenses and Attribution
+
+Peerlarp is a community fork of [Peer Slop](https://gitlab.com/darkkiritov/peerslop) (© 2026
+DarkLimbo), which extends Grimdoomer's Peer Pressure softmod. All upstream licenses and
+attribution below are preserved **verbatim** and continue to apply to the combined distribution,
+including DashLaunch's GNU General Public License version 3. Peerlarp adds its own original
+contributions (documentation, the Homebrew Extras design, and rebranding) under the MIT license
+in the "Peerlarp — MIT license for fork contributions" section below. Peer Slop's own original
+contributions remain under DarkLimbo's MIT license, reproduced unchanged.
 
 ## Attribution
 
@@ -21,6 +29,38 @@ Peer Pressure uses icons from the following creators:
 - [kmg design](https://www.flaticon.com/free-icon/folder_3735161)
 - [FauzIDEA](https://www.flaticon.com/free-icon/xls-file_2656499)
 - [Hilmy Abiyyu A.](https://www.flaticon.com/free-icon/hdd_4854229)
+
+## Peerlarp — MIT license for fork contributions
+
+```text
+MIT License
+
+Copyright (c) 2026 Peerlarp contributors
+
+This license applies to original contributions made in the Peerlarp fork
+(documentation, the Homebrew Extras design, and rebranding). Peer Slop's and
+all upstream components remain under their respective licenses reproduced below.
+The combined distribution must also comply with those licenses, including
+DashLaunch's GNU General Public License version 3.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
 
 ## Peer Slop — MIT license for original contributions
 

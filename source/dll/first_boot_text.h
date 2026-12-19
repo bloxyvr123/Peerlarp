@@ -4,12 +4,13 @@ static const wchar_t PeerSlopIntroTitle[]=L"First Boot Introduction";
 // Keep every word and the system dialog's normal font. One Q&A per page
 // leaves room for the navigation controls without clipping the recovery text.
 static const wchar_t* const PeerSlopIntroPages[]={
-L"Welcome to Peer Slop!\n\n"
-L"Please read every Q&A before continuing. These answers explain how to use Peer Slop, recover from common problems, and avoid changes that could damage your console.\n\n"
+L"Welcome to Peerlarp!\n\n"
+L"Please read every Q&A before continuing. These answers explain how to use Peerlarp, recover from common problems, and avoid changes that could damage your console.\n\n"
+L"Peerlarp is for homebrew and software you own. It is not for piracy.\n\n"
 L"Q. Where are the softmod settings?\n"
 L"A. All softmod settings are in the included DashLaunch application.",
 L"Q. How do I open DashLaunch?\n"
-L"A. The base package does not include a file explorer or launcher. Supply your own, or download the XeXMenu package. Open DashLaunch.xex in the DashLaunch folder on your HDD.",
+L"A. The base package does not include a file explorer or launcher. Add legal homebrew through Homebrew Extras (for example XeXMenu), or use the installer build with XeXMenu included. Open DashLaunch.xex in the DashLaunch folder on your HDD.",
 L"Q. What if my console boot-loops, freezes at startup, or has a bad plugin?\n"
 L"A. Hold the console's Sync button while pressing Power to boot into Retail Mode. To enter Recovery Mode, hold Sync while pressing Eject. Recovery runs the softmod without loading the DashLaunch configuration or plugins.",
 L"Q. Can I install another version of DashLaunch?\n"
@@ -23,9 +24,9 @@ L"Offline updates: Put SoftmodData.zip in the root of a USB drive, then open the
 L"Configuration priority: DashLaunch checks USB drives for launch.ini before checking the HDD.\n"
 L"Recovery priority: Recovery looks for valid softmod files on USB before using the console's HDD.",
 L"About this project\n"
-L"Peer Slop is directed and hardware-tested by DarkLimbo, with substantial AI assistance in coding, debugging, and documentation.\n"
-L"Peer Slop is an independent project. It is not supported or endorsed by Grimdoomer, cOz, Microsoft, or the other original contributors.\n"
-L"Built on work by Grimdoomer, cOz, and other credited contributors."
+L"Peerlarp is an independent community fork of Peer Slop, which extends Grimdoomer's Peer Pressure softmod.\n"
+L"It is not supported or endorsed by DarkLimbo, Grimdoomer, cOz, Microsoft, or the other original contributors.\n"
+L"Built on work by Grimdoomer, cOz, DarkLimbo, and other credited contributors. For homebrew use only."
 };
 typedef char PeerSlopIntroTextCountMatches[
     sizeof(PeerSlopIntroPages)/sizeof(PeerSlopIntroPages[0])==PEERSLOP_INTRO_PAGE_COUNT?1:-1];

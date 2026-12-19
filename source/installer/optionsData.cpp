@@ -60,7 +60,7 @@ VOID OptionsData::InitShowOptsList(VOID)
 	{
 		opm.optCategory = i|OPT_IS_CATEGORY;
 		opm.wname = Strings::GetInstance().Lookup(catLookup[i]);
-		if(i == OPT_CAT_PEERSLOP) opm.wname = L"PeerSlop Settings";
+		if(i == OPT_CAT_PEERSLOP) opm.wname = L"Peerlarp Settings";
 		LPCWSTR inf = XuiLookupStringTable(hInfo, catLookup[i]);
 		if(inf == NULL)
 			inf = XuiLookupStringTable(hInfo, L"oopsie");
@@ -68,7 +68,7 @@ VOID OptionsData::InitShowOptsList(VOID)
 			opm.wdesc = L"No Info!";
 		else
 			opm.wdesc = inf;
-		if(i == OPT_CAT_PEERSLOP) opm.wdesc = L"Peer Slop settings. Dashboard uses [Paths] Default in launch.ini.";
+		if(i == OPT_CAT_PEERSLOP) opm.wdesc = L"Peerlarp settings. Dashboard uses [Paths] Default in launch.ini.";
 		m_optsShow.push_back(opm);
 		m_localList.InsertItems(i, 1);
 	}

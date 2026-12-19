@@ -1,5 +1,12 @@
 # Release build
 
+> **Peerlarp note.** This is a fork of Peer Slop. The rebranding to "Peerlarp" is applied to
+> documentation and to rebuildable source display strings (first-boot intro, settings label,
+> installer title). The on-console name and the `Hdd:\PeerSlop\` folder layout only change once
+> the affected components are recompiled here and re-verified on real hardware. The signed
+> `softmod.manifest` and the reverse-engineered exploit payloads are **not** rebuilt by this
+> project and are reused as-is. Newly compiled binaries require hardware testing before release.
+
 Requirements: Windows, Python 3.10+, `pip install -r requirements.txt`, a separately obtained Xbox 360 SDK, and XexTool.
 
 Import the pinned Rock Band Blitz demo from an existing installer ZIP:
