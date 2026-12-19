@@ -15,6 +15,7 @@
 #include "peer_pending_settings.h"
 #include "editor_launch_data.h"
 #include "theme_file_format.h"
+#include "peer_extras.h"
 static PeerPendingSettings pendingSettings;
 DWORD PeerSlopReadPending(DWORD key,void* data,DWORD* size){return pendingSettings.Read(key,data,size);}
 void PeerSlopDiscardPending(){pendingSettings.loaded=false;}
@@ -228,7 +229,7 @@ void PeerSlopSelectAnimation(DWORD device,const char* path)
 }
 void PeerSlopAddSettingsRows(std::vector<OPTS_LIST>& rows)
 {
-    const char* names[]={"ps_boot","ps_theme","ps_editor","ps_update","ps_nand"};
+    const char* names[]={"ps_boot","ps_theme","ps_editor","ps_extras","ps_update","ps_nand"};
     for(DWORD i=0;i<sizeof(names)/sizeof(names[0]);++i) {
         OPTS_LIST row;ZeroMemory(&row,sizeof(row));strcpy(row.optName,names[i]);
         row.optType=!strcmp(names[i],"ps_nand")?DL_OPT_TYPE_BOOL:DL_OPT_TYPE_DWORD;row.optCategory=OPT_CAT_PEERSLOP;
@@ -258,6 +259,7 @@ bool PeerSlopSettingsDisplay(OPTS_SHOWN* row,const char* name)
         }
     }
     else if(!strcmp(name,"ps_editor")){row->wname=L"Theme Editor";row->wdesc=L"Edit 9199 materials/textures or Kinect lighting/final-glow colors. The 9199 editor returns to DashLaunch when opened here.";}
+    else if(!strcmp(name,"ps_extras")){row->wname=L"Install Homebrew Extras";row->wdesc=L"Install legal homebrew you place in HomebrewExtras\\ on USB (file managers, dashboards, emulators, media players). See HOMEBREW-EXTRAS.md. Not for piracy.";}
     else if(!strcmp(name,"ps_info")){row->wname=L"System Information";row->wdesc=L"Open the existing DashLaunch system-information page.";}
     else if(!strcmp(name,"ps_update")){row->wname=L"Update Settings";row->wdesc=L"Check darkkiritov/peerslop releases and configure background startup notifications. No automatic NAND writes.";if(!PeerSlopCheckingRelease)row->wval=L"";
         else {LONG progress=PeerSlopUpdateProgress();wchar_t value[64];
@@ -277,6 +279,7 @@ int PeerSlopHandleSettings(const char* name)
     if(!strcmp(name,"ps_boot"))return AnimationMode();
     else if(!strcmp(name,"ps_theme"))AnimationTheme();
     else if(!strcmp(name,"ps_info"))return 2;
+    else if(!strcmp(name,"ps_extras"))return PeerSlopInstallHomebrewExtras();
     else if(!strcmp(name,"ps_update"))AutoUpdate();
     else if(!strcmp(name,"ps_startup"))Message(L"Power: normal Peer Slop boot.\nSync + Power: retail.\nEject: XeLL.\nSync + Eject: recovery, preferring USB files. Missing recovery files reboot into retail.\n\nUse the Sync button on the console.");
     else if(!strcmp(name,"ps_nand")) {

@@ -10,10 +10,12 @@ own. See the anti-piracy note in [README.md](README.md).
 
 ## How it works
 
-At install time (and during offline updates), the installer looks for a `HomebrewExtras` folder
-on the **USB root**, reads its `extras.ini`, presents each entry as a checkbox in the Extras
-step, and copies the checked entries to the HDD. Optionally it can register one entry as the
-default dashboard in your DashLaunch configuration.
+Open the included DashLaunch application and choose **Peerlarp Settings → Install Homebrew
+Extras**. Peerlarp scans your USB drives for a `HomebrewExtras` folder, reads its `extras.ini`,
+and offers each entry one at a time with its name and description. For each one you choose
+Install or Skip; installing copies that entry's folder to the HDD. If an entry is marked
+`SetAsDashboard`, Peerlarp shows you the exact launch path to set as your DashLaunch default
+dashboard (it never silently changes your boot path).
 
 ```
 USB root/
@@ -82,10 +84,11 @@ subfolder by name and copying it to a same-named HDD folder (no dashboard regist
 
 ## Setting a default dashboard
 
-If you check an entry with `SetAsDashboard = true`, the installer offers to write its launch path
-as the DashLaunch default dashboard (the `[Paths] Default` value consumed from `launch.ini`). You
-can always change this later in DashLaunch → Peerlarp Settings. A USB `launch.ini` overrides the
-HDD configuration, so a bad choice is easy to recover from.
+If you install an entry with `SetAsDashboard = true`, Peerlarp shows you the full launch path
+(`Hdd:\<Destination>\<Launch>`). To boot that app as your dashboard, open DashLaunch, set
+**Paths → default** to that path, and save `launch.ini`. Peerlarp deliberately does not rewrite
+your boot path for you. A USB `launch.ini` overrides the HDD configuration, so a bad choice is
+easy to recover from.
 
 ## Where to get legal homebrew
 
@@ -96,8 +99,12 @@ lawfully, is yours.
 
 ## Implementation status
 
-The `HomebrewExtras` / `extras.ini` convention above is the Peerlarp design. The installer-side
-code that enumerates `extras.ini` and renders the checklist is a source change in
-`source/installer/` and must be compiled on a Windows + Xbox 360 SDK toolchain and verified on
-real hardware before a release build behaves exactly as documented here. Until then, the upstream
-single-entry XeXMenu Extras path continues to work as before. See [BUILDING.md](BUILDING.md).
+The Homebrew Extras flow is implemented in `source/installer/peer_extras.cpp` /
+`peer_extras.h`, wired into the "Peerlarp Settings" list in `source/installer/peer_settings.cpp`
+(the `ps_extras` row), and added to `installer.vcxproj` so it builds. It reuses the project's
+bundled SimpleIni parser, the standard XDK file APIs, and the same USB mass-storage mounting the
+offline updater uses.
+
+Because this is an Xbox 360 target, it must be compiled on a Windows + Xbox 360 SDK toolchain and
+the resulting installer must be verified on real hardware before release — nothing here is built
+or hardware-tested in the repository. See [BUILDING.md](BUILDING.md).
